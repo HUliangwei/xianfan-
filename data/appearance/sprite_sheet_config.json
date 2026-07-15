@@ -1,0 +1,399 @@
+{
+  "description": "仙凡三国 角色外观配置。定义每个角色的立绘、头像路径及装备层叠加规则。精灵表动画已废弃。",
+  "frame_size": {
+    "w": 320,
+    "h": 720
+  },
+  "frames_per_action": 4,
+  "actions": [
+    "idle",
+    "walk",
+    "attack",
+    "ride",
+    "interact"
+  ],
+  "characters": {
+    "youth_male_1": {
+      "label": "少年男1",
+      "age_group": "youth",
+      "gender": "male",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "youth_male_2": {
+      "label": "少年男2",
+      "age_group": "youth",
+      "gender": "male",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "youth_female_1": {
+      "label": "少年女1",
+      "age_group": "youth",
+      "gender": "female",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "youth_female_2": {
+      "label": "少年女2",
+      "age_group": "youth",
+      "gender": "female",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "adult_male_1": {
+      "label": "成年男1",
+      "age_group": "adult",
+      "gender": "male",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "adult_male_2": {
+      "label": "成年男2",
+      "age_group": "adult",
+      "gender": "male",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "adult_female_1": {
+      "label": "成年女1",
+      "age_group": "adult",
+      "gender": "female",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "adult_female_2": {
+      "label": "成年女2",
+      "age_group": "adult",
+      "gender": "female",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "elder_male_1": {
+      "label": "老年男1",
+      "age_group": "elder",
+      "gender": "male",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "elder_male_2": {
+      "label": "老年男2",
+      "age_group": "elder",
+      "gender": "male",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "elder_female_1": {
+      "label": "老年女1",
+      "age_group": "elder",
+      "gender": "female",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    },
+    "elder_female_2": {
+      "label": "老年女2",
+      "age_group": "elder",
+      "gender": "female",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "sprites": {
+        "idle": "",
+        "walk": "",
+        "attack": "",
+        "ride": "",
+        "interact": ""
+      },
+      "equipment_layers": {
+        "helmet": null,
+        "armor": null,
+        "weapon_override": null,
+        "accessory": null
+      }
+    }
+  },
+  "equipment_layer_rules": {
+    "description": "装备层叠加规则：当角色穿戴装备时，对应的装备精灵表会叠加在身体精灵表之上。",
+    "layers": [
+      {
+        "slot": "helmet",
+        "z_index": 10,
+        "description": "头盔/帽子，覆盖头部区域"
+      },
+      {
+        "slot": "armor",
+        "z_index": 5,
+        "description": "防具/铠甲，覆盖躯干区域"
+      },
+      {
+        "slot": "weapon_override",
+        "z_index": 8,
+        "description": "武器覆盖层，替换或叠加在手持武器上"
+      },
+      {
+        "slot": "accessory",
+        "z_index": 12,
+        "description": "饰品（披风、翅膀等），最顶层"
+      }
+    ],
+    "compatible_actions": {
+      "helmet": [
+        "idle",
+        "walk",
+        "attack",
+        "interact"
+      ],
+      "armor": [
+        "idle",
+        "walk",
+        "attack",
+        "interact"
+      ],
+      "weapon_override": [
+        "idle",
+        "walk",
+        "attack",
+        "interact"
+      ],
+      "accessory": [
+        "idle",
+        "walk",
+        "ride",
+        "interact"
+      ]
+    }
+  },
+  "mounts": {
+    "description": "坐骑精灵表配置。骑乘时，人物精灵叠加在坐骑精灵之上。",
+    "types": {
+      "horse": {
+        "label": "战马",
+        "sprites": {
+          "idle": "",
+          "walk": "",
+          "gallop": "",
+          "rear": "",
+          "interact": ""
+        }
+      },
+      "qilin_steed": {
+        "label": "麒麟坐骑",
+        "sprites": {
+          "idle": "",
+          "walk": "",
+          "gallop": "",
+          "rear": "",
+          "interact": ""
+        }
+      }
+    },
+    "ride_action_map": {
+      "idle": "idle",
+      "walk": "walk",
+      "attack": "rear",
+      "interact": "interact"
+    },
+    "mount_z_index": -1,
+    "rider_offset": {
+      "x": 0,
+      "y": -40
+    }
+  },
+  "extensible_actions": {
+    "description": "可扩展动作列表，后续可继续添加新动作。",
+    "planned": [
+      {
+        "id": "run",
+        "label": "奔跑",
+        "frames": 6
+      },
+      {
+        "id": "cast",
+        "label": "施法",
+        "frames": 6
+      },
+      {
+        "id": "hurt",
+        "label": "受击",
+        "frames": 4
+      },
+      {
+        "id": "die",
+        "label": "死亡",
+        "frames": 6
+      },
+      {
+        "id": "dance",
+        "label": "舞蹈",
+        "frames": 8
+      },
+      {
+        "id": "sit",
+        "label": "坐下",
+        "frames": 4
+      },
+      {
+        "id": "kneel",
+        "label": "跪拜",
+        "frames": 4
+      },
+      {
+        "id": "carry",
+        "label": "搬运",
+        "frames": 4
+      },
+      {
+        "id": "craft",
+        "label": "制作",
+        "frames": 6
+      },
+      {
+        "id": "fish",
+        "label": "钓鱼",
+        "frames": 6
+      }
+    ]
+  }
+}

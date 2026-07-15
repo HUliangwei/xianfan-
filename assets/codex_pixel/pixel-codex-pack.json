@@ -1,0 +1,267 @@
+{
+  "input": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\codex_pixel\\pixel_codex_icon_pack.png",
+  "rows": 2,
+  "cols": 3,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "largest",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "yellow-dog",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 73939,
+      "selected_component_bbox": [
+        94,
+        79,
+        383,
+        469
+      ],
+      "crop_bbox": [
+        94,
+        79,
+        383,
+        469
+      ],
+      "padded_crop_bbox": [
+        86,
+        71,
+        391,
+        477
+      ],
+      "edge_touch": false,
+      "output_size": [
+        305,
+        406
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\codex_pixel\\extracted\\yellow-dog\\prop.png"
+    },
+    {
+      "index": 1,
+      "label": "green-fox",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "largest",
+      "component_count": 4,
+      "selected_component_area": 101443,
+      "selected_component_bbox": [
+        34,
+        67,
+        407,
+        501
+      ],
+      "crop_bbox": [
+        34,
+        67,
+        407,
+        501
+      ],
+      "padded_crop_bbox": [
+        26,
+        59,
+        415,
+        504
+      ],
+      "edge_touch": false,
+      "output_size": [
+        389,
+        445
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\codex_pixel\\extracted\\green-fox\\prop.png"
+    },
+    {
+      "index": 2,
+      "label": "crane-chick",
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "component_mode": "largest",
+      "component_count": 5,
+      "selected_component_area": 57642,
+      "selected_component_bbox": [
+        65,
+        88,
+        392,
+        478
+      ],
+      "crop_bbox": [
+        65,
+        88,
+        392,
+        478
+      ],
+      "padded_crop_bbox": [
+        57,
+        80,
+        400,
+        486
+      ],
+      "edge_touch": false,
+      "output_size": [
+        343,
+        406
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\codex_pixel\\extracted\\crane-chick\\prop.png"
+    },
+    {
+      "index": 3,
+      "label": "body-forging",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 122671,
+      "selected_component_bbox": [
+        68,
+        23,
+        452,
+        434
+      ],
+      "crop_bbox": [
+        68,
+        23,
+        452,
+        434
+      ],
+      "padded_crop_bbox": [
+        60,
+        15,
+        460,
+        442
+      ],
+      "edge_touch": false,
+      "output_size": [
+        400,
+        427
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\codex_pixel\\extracted\\body-forging\\prop.png"
+    },
+    {
+      "index": 4,
+      "label": "minor-heal",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 125451,
+      "selected_component_bbox": [
+        27,
+        39,
+        423,
+        440
+      ],
+      "crop_bbox": [
+        27,
+        39,
+        423,
+        440
+      ],
+      "padded_crop_bbox": [
+        19,
+        31,
+        431,
+        448
+      ],
+      "edge_touch": false,
+      "output_size": [
+        412,
+        417
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\codex_pixel\\extracted\\minor-heal\\prop.png"
+    },
+    {
+      "index": 5,
+      "label": "fire-talisman",
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "component_mode": "largest",
+      "component_count": 6,
+      "selected_component_area": 105193,
+      "selected_component_bbox": [
+        23,
+        12,
+        387,
+        463
+      ],
+      "crop_bbox": [
+        23,
+        12,
+        387,
+        463
+      ],
+      "padded_crop_bbox": [
+        15,
+        4,
+        395,
+        471
+      ],
+      "edge_touch": false,
+      "output_size": [
+        380,
+        467
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\codex_pixel\\extracted\\fire-talisman\\prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

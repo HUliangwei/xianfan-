@@ -1,0 +1,33 @@
+{
+  "id": "location.scene",
+  "system": "location",
+  "feature": "scene",
+  "name": "地点小场景",
+  "description": "玩家进入城镇或村庄后的现场交互层，显示地点信息栏和功能卡片。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "location_scene",
+  "route": "location.scene",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "entry_sources": ["world.enter_location", "intel.location_overview"],
+  "service_files": [
+    "res://scripts/location/location_scene_card_service.gd",
+    "res://scripts/location/location_info_bar_service.gd",
+    "res://scripts/location/location_market_summary_service.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/location_scene_page.gd",
+    "res://scenes/location/location_scene.tscn"
+  ],
+  "design_doc": "res://data/foundation/features/location/scene/DESIGN.md",
+  "acceptance_criteria": [
+    "顶部信息栏显示地点名称、类型、归属、户口、市场、驻军、食物、日期和倍速",
+    "城镇显示城主府、NPC住宅、玩家府邸、市场、停留、招募、交易行、产业、酒馆、关闭",
+    "村庄显示村长家、NPC住宅、玩家府邸、市场、停留、招募、抓宠、资源、郊外、关闭",
+    "卡片只发 action，不直接打开页面"
+  ],
+  "display_name": "地点小场景"
+}

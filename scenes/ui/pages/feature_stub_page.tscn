@@ -1,0 +1,84 @@
+[gd_scene load_steps=3 format=3 uid="uid://stub_page_foundation"]
+
+[ext_resource type="Script" path="res://scripts/ui/pages/feature_stub_page.gd" id="1_stub"]
+
+[node name="FeatureStubPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_stub")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="StubTitle" type="RichTextLabel" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 40)
+theme_override_font_sizes/normal_size = 20
+bbcode_enabled = true
+fit_content = true
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/VBox"]
+layout_mode = 2
+
+[node name="StubReason" type="RichTextLabel" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 30)
+theme_override_font_sizes/normal_size = 14
+
+[node name="StubDetail" type="RichTextLabel" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 60)
+theme_override_font_sizes/normal_size = 12
+bbcode_enabled = true
+fit_content = true
+
+[node name="InfoPanel" type="PanelContainer" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="VBoxInfo" type="VBoxContainer" parent="CenterContainer/VBox/InfoPanel"]
+layout_mode = 2
+
+[node name="InfoLabel" type="RichTextLabel" parent="CenterContainer/VBox/InfoPanel/VBoxInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+
+[node name="DebugPanel" type="PanelContainer" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+
+[node name="VBoxDebug" type="VBoxContainer" parent="CenterContainer/VBox/DebugPanel"]
+layout_mode = 2
+
+[node name="DebugInfo" type="RichTextLabel" parent="CenterContainer/VBox/DebugPanel/VBoxDebug"]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+
+[node name="BackButton" type="Button" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 40)
+text = "返回"
+
+[connection signal="pressed" from="CenterContainer/VBox/BackButton" to="." method="_on_back_button_pressed"]

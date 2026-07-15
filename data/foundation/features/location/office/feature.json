@@ -1,0 +1,30 @@
+{
+  "id": "location.office",
+  "system": "location",
+  "feature": "office",
+  "name": "城主府/村长家",
+  "description": "从地点卡片进入的城管/村管办事界面，左侧为专属办事 NPC，占位对话，右侧为地点管理页签。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "location_service",
+  "route": "location.office",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "default_context": {"mode": "office", "sub_panel": "overview"},
+  "entry_sources": ["location.scene", "location.town_office_card", "location.village_head_house_card"],
+  "service_files": ["res://scripts/location/location_permission_service.gd"],
+  "ui_files": [
+    "res://scripts/ui/pages/location_service_page.gd",
+    "res://scenes/ui/pages/location_service_page.tscn"
+  ],
+  "design_doc": "res://data/foundation/features/location/office/DESIGN.md",
+  "acceptance_criteria": [
+    "城镇城主府卡片进入城管办事",
+    "村庄村长家卡片进入村管办事",
+    "右侧显示概览、市场盈亏、户口分配、仓库、驻军、税收、商队",
+    "无管理权限时显示只读提示"
+  ],
+  "display_name": "城主府/村长家"
+}

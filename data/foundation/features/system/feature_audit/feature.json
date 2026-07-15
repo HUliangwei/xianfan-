@@ -1,0 +1,38 @@
+{
+  "id": "system.feature_audit",
+  "system": "system",
+  "feature": "feature_audit",
+  "name": "检查功能登记",
+  "description": "运行 Foundation FeatureAudit，检查所有功能路由、元数据、实现状态的完整性和一致性。",
+  "visible_in_concept": false,
+  "visible_to_player": false,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "system",
+  "route": "system.feature_audit",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "system_page"
+  ],
+  "entry_points": [
+    "系统页面"
+  ],
+  "service_files": [
+    "res://scripts/foundation/feature/feature_audit_service.gd"
+  ],
+  "ui_files": [],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/system/feature_audit/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从系统页面点击\"检查功能登记\"按钮。",
+    "what_it_does": "检查所有功能是否正确登记、是否缺少实现、feature.json 是否完整。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能从系统页面触发审计",
+    "审计结果以通知形式显示",
+    "错误和警告条目可识别"
+  ],
+  "display_name": "检查功能登记"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kingdom.info",
+  "system": "kingdom",
+  "feature": "info",
+  "name": "王国信息",
+  "description": "查看王国信息、官职、政策等。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "kingdom",
+  "route": "kingdom.info",
+  "required_context": [
+    "kingdom_id"
+  ],
+  "permission_rule": "",
+  "entry_sources": [
+    "底栏",
+    "系统页面"
+  ],
+  "entry_points": [
+    "底部导航",
+    "王国按钮"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/kingdom_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/kingdom/info/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从底部导航栏点击\"王国\"。",
+    "what_it_does": "查看王国信息、官职、政策、外交等。",
+    "requirements": [
+      "需要王国 ID"
+    ]
+  },
+  "acceptance_criteria": [
+    "能从底部导航打开王国页面",
+    "能显示王国信息",
+    "能查看官职和政策"
+  ],
+  "display_name": "王国信息"
+}

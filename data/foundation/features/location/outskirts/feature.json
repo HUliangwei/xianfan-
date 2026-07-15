@@ -1,0 +1,29 @@
+{
+  "id": "location.outskirts",
+  "system": "location",
+  "feature": "outskirts",
+  "name": "村庄郊外",
+  "description": "村庄郊外大富翁式探索界面，包含 16 格棋盘、投骰子、玩家位置和事件日志。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "minimum",
+  "page_id": "village_outskirts",
+  "route": "location.outskirts",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "entry_sources": ["location.scene", "location.outskirts_card"],
+  "service_files": ["res://scripts/location/outskirts_board_service.gd"],
+  "ui_files": [
+    "res://scripts/ui/pages/village_outskirts_page.gd",
+    "res://scenes/location/village_outskirts_page.tscn"
+  ],
+  "design_doc": "res://data/foundation/features/location/outskirts/DESIGN.md",
+  "acceptance_criteria": [
+    "村庄显示郊外卡片",
+    "郊外页面显示 16 格棋盘",
+    "投骰子后移动并写入事件日志",
+    "返回村口能回到地点小场景"
+  ],
+  "display_name": "村庄郊外"
+}

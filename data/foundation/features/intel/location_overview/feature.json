@@ -1,0 +1,42 @@
+{
+  "system_id": "intel",
+  "feature_id": "location_overview",
+  "full_id": "intel.location_overview",
+  "name": "地点一览",
+  "category": "情报系统",
+  "summary": "在情报系统中查看地点列表。",
+  "description": "以只读方式展示已知地点，并可通过 Foundation 进入地点相关管理功能。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "implemented",
+  "page_id": "intel",
+  "route": "intel.location_overview",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "intel.concept"
+  ],
+  "service_files": [
+    "res://scripts/world/world_query_service.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/intel_page.gd",
+    "res://scenes/ui/pages/intel_page.tscn"
+  ],
+  "data_files": [
+    "res://data/locations/locations_base.json"
+  ],
+  "design_doc": "res://data/foundation/features/intel/location_overview/DESIGN.md",
+  "player_help": {
+    "how_to_open": "打开情报页面，选择地点一览。",
+    "what_it_does": "查看地点信息。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "route 已登记",
+    "page_id 已注册",
+    "概念百科能显示"
+  ],
+  "display_name": "地点一览"
+}

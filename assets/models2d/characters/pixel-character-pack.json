@@ -1,0 +1,397 @@
+{
+  "input": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\pixel_character_model_pack.png",
+  "rows": 3,
+  "cols": 3,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "largest",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "player-xu-xuan",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        418,
+        418
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 27858,
+      "selected_component_bbox": [
+        163,
+        58,
+        315,
+        350
+      ],
+      "crop_bbox": [
+        163,
+        58,
+        315,
+        350
+      ],
+      "padded_crop_bbox": [
+        155,
+        50,
+        323,
+        358
+      ],
+      "edge_touch": false,
+      "output_size": [
+        168,
+        308
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\player-xu-xuan\\prop.png"
+    },
+    {
+      "index": 1,
+      "label": "tavern-boss-du",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        418,
+        0,
+        836,
+        418
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 25868,
+      "selected_component_bbox": [
+        147,
+        63,
+        259,
+        359
+      ],
+      "crop_bbox": [
+        147,
+        63,
+        259,
+        359
+      ],
+      "padded_crop_bbox": [
+        139,
+        55,
+        267,
+        367
+      ],
+      "edge_touch": false,
+      "output_size": [
+        128,
+        312
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\tavern-boss-du\\prop.png"
+    },
+    {
+      "index": 2,
+      "label": "merchant-lu",
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        836,
+        0,
+        1254,
+        418
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 32686,
+      "selected_component_bbox": [
+        62,
+        60,
+        241,
+        354
+      ],
+      "crop_bbox": [
+        62,
+        60,
+        241,
+        354
+      ],
+      "padded_crop_bbox": [
+        54,
+        52,
+        249,
+        362
+      ],
+      "edge_touch": false,
+      "output_size": [
+        195,
+        310
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\merchant-lu\\prop.png"
+    },
+    {
+      "index": 3,
+      "label": "doctor-hua",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        418,
+        418,
+        836
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 25426,
+      "selected_component_bbox": [
+        182,
+        29,
+        317,
+        307
+      ],
+      "crop_bbox": [
+        182,
+        29,
+        317,
+        307
+      ],
+      "padded_crop_bbox": [
+        174,
+        21,
+        325,
+        315
+      ],
+      "edge_touch": false,
+      "output_size": [
+        151,
+        294
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\doctor-hua\\prop.png"
+    },
+    {
+      "index": 4,
+      "label": "steward-xu",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        418,
+        418,
+        836,
+        836
+      ],
+      "component_mode": "largest",
+      "component_count": 2,
+      "selected_component_area": 25100,
+      "selected_component_bbox": [
+        135,
+        27,
+        270,
+        307
+      ],
+      "crop_bbox": [
+        135,
+        27,
+        270,
+        307
+      ],
+      "padded_crop_bbox": [
+        127,
+        19,
+        278,
+        315
+      ],
+      "edge_touch": false,
+      "output_size": [
+        151,
+        296
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\steward-xu\\prop.png"
+    },
+    {
+      "index": 5,
+      "label": "clerk-zheng",
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        836,
+        418,
+        1254,
+        836
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 23227,
+      "selected_component_bbox": [
+        82,
+        31,
+        199,
+        308
+      ],
+      "crop_bbox": [
+        82,
+        31,
+        199,
+        308
+      ],
+      "padded_crop_bbox": [
+        74,
+        23,
+        207,
+        316
+      ],
+      "edge_touch": false,
+      "output_size": [
+        133,
+        293
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\clerk-zheng\\prop.png"
+    },
+    {
+      "index": 6,
+      "label": "taoist-qingpao",
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        836,
+        418,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 29647,
+      "selected_component_bbox": [
+        166,
+        0,
+        309,
+        292
+      ],
+      "crop_bbox": [
+        166,
+        0,
+        309,
+        292
+      ],
+      "padded_crop_bbox": [
+        158,
+        0,
+        317,
+        300
+      ],
+      "edge_touch": true,
+      "output_size": [
+        159,
+        300
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\taoist-qingpao\\prop.png"
+    },
+    {
+      "index": 7,
+      "label": "generic-male",
+      "grid": [
+        2,
+        1
+      ],
+      "source_box": [
+        418,
+        836,
+        836,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 25029,
+      "selected_component_bbox": [
+        141,
+        0,
+        267,
+        287
+      ],
+      "crop_bbox": [
+        141,
+        0,
+        267,
+        287
+      ],
+      "padded_crop_bbox": [
+        133,
+        0,
+        275,
+        295
+      ],
+      "edge_touch": true,
+      "output_size": [
+        142,
+        295
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\generic-male\\prop.png"
+    },
+    {
+      "index": 8,
+      "label": "generic-female",
+      "grid": [
+        2,
+        2
+      ],
+      "source_box": [
+        836,
+        836,
+        1254,
+        1254
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 24332,
+      "selected_component_bbox": [
+        90,
+        0,
+        211,
+        284
+      ],
+      "crop_bbox": [
+        90,
+        0,
+        211,
+        284
+      ],
+      "padded_crop_bbox": [
+        82,
+        0,
+        219,
+        292
+      ],
+      "edge_touch": true,
+      "output_size": [
+        137,
+        292
+      ],
+      "status": "accepted",
+      "image": "D:\\Desktop\\TRAE\\xianfan-sanguo\\godot\\project\\assets\\models2d\\characters\\extracted\\generic-female\\prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [
+    "taoist-qingpao",
+    "generic-male",
+    "generic-female"
+  ]
+}

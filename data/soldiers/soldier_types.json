@@ -1,0 +1,75 @@
+{
+  "recruit": {
+    "village_recruit_cost": 18,
+    "households_per_soldier": 1,
+    "default_count": 10
+  },
+  "morale": {
+    "base": 80,
+    "monthly_food_shortage_penalty": 18,
+    "monthly_wage_shortage_penalty": 22,
+    "battle_loss_penalty": 25,
+    "battle_win_bonus": 8
+  },
+  "types": {
+    "villager": {
+      "id": "villager",
+      "name": "村民",
+      "tier": 0,
+      "hp": 35,
+      "martial": 12,
+      "speed": 72,
+      "range": 28,
+      "salary": 1,
+      "food": 1,
+      "equipment": ["farm_tools"],
+      "can_upgrade_to": ["archer", "infantry", "cavalry"],
+      "cultivator_ready": false
+    },
+    "archer": {
+      "id": "archer",
+      "name": "射手",
+      "tier": 1,
+      "hp": 42,
+      "martial": 22,
+      "speed": 76,
+      "range": 260,
+      "salary": 3,
+      "food": 1,
+      "upgrade_cost": 55,
+      "equipment": ["short_bow", "leather_armor"],
+      "can_upgrade_to": [],
+      "cultivator_ready": false
+    },
+    "infantry": {
+      "id": "infantry",
+      "name": "步足",
+      "tier": 1,
+      "hp": 72,
+      "martial": 28,
+      "speed": 62,
+      "range": 34,
+      "salary": 3,
+      "food": 2,
+      "upgrade_cost": 60,
+      "equipment": ["iron_sword", "leather_armor"],
+      "can_upgrade_to": [],
+      "cultivator_ready": false
+    },
+    "cavalry": {
+      "id": "cavalry",
+      "name": "骑兵",
+      "tier": 1,
+      "hp": 58,
+      "martial": 34,
+      "speed": 125,
+      "range": 42,
+      "salary": 5,
+      "food": 3,
+      "upgrade_cost": 95,
+      "equipment": ["iron_sword", "war_horse"],
+      "can_upgrade_to": [],
+      "cultivator_ready": false
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "system.save_load",
+  "system": "system",
+  "feature": "save_load",
+  "name": "存读档",
+  "description": "保存和读取游戏进度。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "save_load",
+  "route": "system.save_load",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "system_page"
+  ],
+  "entry_points": [
+    "系统页面"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/save_load_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/system/save_load/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从系统页面点击\"存读档\"按钮。",
+    "what_it_does": "保存当前进度或读取之前的存档。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能从系统页面打开存读档",
+    "能保存游戏",
+    "能读取存档"
+  ],
+  "display_name": "存读档"
+}

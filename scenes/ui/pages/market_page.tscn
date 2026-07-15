@@ -1,0 +1,196 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/pages/market_page.gd" id="1_market"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFrame"]
+bg_color = Color(0.13, 0.086, 0.059, 0.95)
+border_color = Color(0.608, 0.427, 0.208, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 24.0
+content_margin_top = 20.0
+content_margin_right = 24.0
+content_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxButton"]
+bg_color = Color(0.208, 0.133, 0.086, 0.9)
+border_color = Color(0.463, 0.314, 0.169, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxButtonHover"]
+bg_color = Color(0.286, 0.188, 0.114, 0.95)
+border_color = Color(0.82, 0.604, 0.294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxTabNormal"]
+bg_color = Color(0.208, 0.133, 0.086, 0.9)
+border_color = Color(0.463, 0.314, 0.169, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxTabSelected"]
+bg_color = Color(0.286, 0.188, 0.114, 0.95)
+border_color = Color(0.82, 0.604, 0.294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+
+[node name="MarketPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_market")
+
+[node name="Dim" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035, 0.027, 0.021, 0.88)
+
+[node name="Frame" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -520.0
+offset_top = -300.0
+offset_right = 520.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFrame")
+
+[node name="Margin" type="MarginContainer" parent="Frame"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="Layout" type="VBoxContainer" parent="Frame/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Frame/Margin/Layout"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="Frame/Margin/Layout/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.82, 0.604, 0.294, 1)
+text = "市场"
+
+[node name="ConfirmButton" type="Button" parent="Frame/Margin/Layout/Header"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 16
+text = "成交"
+
+[node name="CloseButton" type="Button" parent="Frame/Margin/Layout/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(100, 40)
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 14
+text = "关闭"
+
+[node name="TabBar" type="TabBar" parent="Frame/Margin/Layout"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_selected_color = Color(0.82, 0.604, 0.294, 1)
+theme_override_colors/font_unselected_color = Color(0.784, 0.722, 0.588, 1)
+theme_override_styles/tab_selected = SubResource("StyleBoxTabSelected")
+theme_override_styles/tab_unselected = SubResource("StyleBoxTabNormal")
+theme_override_styles/tab_hovered = SubResource("StyleBoxTabSelected")
+tab_count = 7
+tab_0/title = "全部"
+tab_1/title = "粮食"
+tab_2/title = "防具与武器"
+tab_3/title = "坐骑与宠物"
+tab_4/title = "原材料"
+tab_5/title = "其他商品"
+tab_6/title = "特殊商品"
+
+[node name="StatusLabel" type="Label" parent="Frame/Margin/Layout"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+autowrap_mode = 2
+text = "市场金库：0｜可用金币：0"
+
+[node name="Divider" type="HSeparator" parent="Frame/Margin/Layout"]
+layout_mode = 2
+
+[node name="ItemsScroll" type="ScrollContainer" parent="Frame/Margin/Layout"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+vertical_scroll_mode = 1
+
+[node name="ItemsList" type="VBoxContainer" parent="Frame/Margin/Layout/ItemsScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4

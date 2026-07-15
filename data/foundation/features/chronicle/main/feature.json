@@ -1,0 +1,14 @@
+{
+  "id": "main",
+  "name": "史记",
+  "system_id": "chronicle",
+  "description": "世界编年史与重大事件记录界面。",
+  "route": "chronicle.main",
+  "permissions": ["all"],
+  "dependencies": [],
+  "ui": {
+    "page_id": "chronicle",
+    "title": "史记"
+  },
+  "status": "implemented"
+}

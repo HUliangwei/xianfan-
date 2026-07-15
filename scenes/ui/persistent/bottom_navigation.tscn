@@ -1,0 +1,67 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/persistent/bottom_navigation.gd" id="1_nav"]
+
+[node name="BottomNavigation" type="PanelContainer"]
+offset_left = 180.0
+offset_top = 0.0
+offset_right = 1100.0
+offset_bottom = 52.0
+mouse_filter = 0
+script = ExtResource("1_nav")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 6
+
+[node name="Buttons" type="HBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Character" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "角色"
+
+[node name="Team" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "队伍"
+
+[node name="Inventory" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "背包"
+
+[node name="Pet" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "宠物"
+
+[node name="Intel" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "情报"
+
+[node name="Market" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "市场"
+
+[node name="Family" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "家族"
+
+[node name="Kingdom" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "王国"
+
+[node name="System" type="Button" parent="Margin/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "系统"

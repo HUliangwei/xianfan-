@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/components/page_shell.tscn" id="1_shell"]
+
+[node name="WarBattleScreen" instance=ExtResource("1_shell")]
+page_id = &"war_battle"
+cache_policy = 3
+page_title = "战争"
+page_summary = "战争界面每次开战实例化，结算后释放，避免旧战斗状态残留。"
+section_titles = PackedStringArray("战场", "我方", "敌方", "战报")
+detail_lines = PackedStringArray("双方兵力、士气和阵型", "回合速度与指挥命令", "伤亡、战利品和战后结算")
+action_labels = PackedStringArray("开始战斗", "撤退")

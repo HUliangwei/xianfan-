@@ -1,0 +1,29 @@
+{
+  "id": "location.palace",
+  "system": "location",
+  "feature": "palace",
+  "name": "王宫界面",
+  "description": "首都地点的王宫小场景，展示文官、武官、中庭对话和最低可用王国命令入口。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "minimum",
+  "page_id": "palace_scene",
+  "route": "location.palace",
+  "required_context": ["location_id", "kingdom_id"],
+  "permission_rule": "enter_palace",
+  "entry_sources": ["location.scene", "location.palace_card"],
+  "service_files": ["res://scripts/location/palace_scene_service.gd"],
+  "ui_files": [
+    "res://scripts/ui/pages/palace_scene_page.gd",
+    "res://scenes/location/palace_scene.tscn"
+  ],
+  "design_doc": "res://data/foundation/features/location/palace/DESIGN.md",
+  "acceptance_criteria": [
+    "首都地点显示王宫卡片",
+    "王宫页面显示文官、武官、中庭和命令按钮",
+    "在首都的官员按钮可点击，不在首都的官员按钮禁用",
+    "准奏、启奏、不准、任免、问国、召回、宣见、国库都有反馈或入口"
+  ],
+  "display_name": "王宫界面"
+}

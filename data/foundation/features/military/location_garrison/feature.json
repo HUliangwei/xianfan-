@@ -1,0 +1,49 @@
+{
+  "system_id": "military",
+  "feature_id": "location_garrison",
+  "full_id": "military.location_garrison",
+  "id": "military.location_garrison",
+  "system": "military",
+  "feature": "location_garrison",
+  "name": "地点驻军管理",
+  "category": "军事系统",
+  "summary": "查看和调配城镇或村庄驻军。",
+  "description": "地点驻军通过 MilitaryTransferPage 打开，并预置地点驻军、玩家队伍和解散等面板。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "military_transfer",
+  "route": "military.location_garrison",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "entry_sources": ["location.office", "location.service"],
+  "default_context": {
+    "left_type": "location_garrison",
+    "right_type": "player_team",
+    "allowed_panels": ["location_garrison", "player_team", "disband"]
+  },
+  "service_files": [
+    "res://scripts/military/transfer/transfer_panel_resolver.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/military_transfer_page.gd",
+    "res://scenes/ui/pages/military_transfer_page.tscn"
+  ],
+  "data_files": [
+    "res://data/locations/locations_base.json"
+  ],
+  "design_doc": "res://data/foundation/features/military/location_garrison/DESIGN.md",
+  "player_help": {
+    "how_to_open": "进入城主府或村长家后点击驻军。",
+    "what_it_does": "查看地点驻军，并在有权限时调入或调出士兵。",
+    "requirements": ["需要 location_id"]
+  },
+  "acceptance_criteria": [
+    "location_garrison feature.json 新旧字段兼容",
+    "route 指向 military_transfer",
+    "默认打开地点驻军相关面板",
+    "无权限时只读或由页面禁用调整"
+  ],
+  "display_name": "地点驻军管理"
+}

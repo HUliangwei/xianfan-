@@ -1,0 +1,47 @@
+{
+  "id": "location.villages",
+  "system": "location",
+  "feature": "villages",
+  "name": "地点下辖村庄",
+  "description": "查看地点下辖的村庄列表和村庄信息。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "location_service",
+  "route": "location.villages",
+  "required_context": [
+    "location_id"
+  ],
+  "permission_rule": "",
+  "entry_sources": [
+    "location.service",
+    "location.info"
+  ],
+  "entry_points": [
+    "地点服务",
+    "地点信息"
+  ],
+  "default_context": {
+    "sub_panel": "villages"
+  },
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/location_service_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/location/villages/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从地点服务界面点击\"下辖村庄\"标签。",
+    "what_it_does": "查看地点下辖的村庄列表和村庄信息。",
+    "requirements": [
+      "需要地点 ID"
+    ]
+  },
+  "acceptance_criteria": [
+    "能从地点服务打开村庄列表",
+    "能显示村庄信息",
+    "缺少 location_id 时进入 FeatureStub"
+  ],
+  "display_name": "地点下辖村庄"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "economy.industry",
+  "system": "economy",
+  "feature": "industry",
+  "name": "产业管理",
+  "description": "查看和管理产业，包括蓝图、产线升级、管家 AI 等。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "industry",
+  "route": "economy.industry",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "底栏",
+    "系统页面"
+  ],
+  "entry_points": [
+    "底部导航",
+    "产业按钮"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/industry_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/economy/industry/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从底部导航栏点击\"产业\"。",
+    "what_it_does": "查看产业信息、蓝图、产线升级和管家 AI 配置。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能从底部导航打开产业页面",
+    "能显示产业列表",
+    "能查看产业详情"
+  ],
+  "display_name": "产业管理"
+}

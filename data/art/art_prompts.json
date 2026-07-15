@@ -1,0 +1,110 @@
+[
+  {
+    "id": "scene_tavern_pingyuan_interior_base",
+    "type": "map_scene_base",
+    "target_path": "res://assets/scenes/tavern_pingyuan_base.png",
+    "prompt": "东汉末年北方城镇酒馆室内，俯视略带2.5D角度，木地板、泥墙、梁柱、暖色油灯、右侧出入口、后方长吧台区域、桌椅位置留空用于运行时摆放，foundation-only game background, no characters, no UI, no text, no watermark, clean readable painterly RPG style"
+  },
+  {
+    "id": "scene_tavern_pingyuan_props_pack",
+    "type": "map_prop_pack",
+    "target_path": "res://assets/props/tavern/tavern_props_pack.png",
+    "prompt": "solid #FF00FF background, 3x3 compact prop pack for a Han dynasty tavern, separate transparent-ready props: wooden table, bench, wine jar, food tray, oil lamp, folded screen, notice board, low stool, small storage chest, clean hand-painted RPG prop style, each prop centered with safe padding, no text"
+  },
+  {
+    "id": "location_pingyuan_city",
+    "type": "background",
+    "target_path": "res://assets/scenes/town_pingyuan_background.png",
+    "prompt": "东汉末年北方平原小城，城门、土墙、官道交汇、南市摊位、酒旗、远处官署，乱世但仍有秩序，2.5D strategy RPG background, painterly realistic, muted colors, clean readable composition, no text, no watermark"
+  },
+  {
+    "id": "location_heyang_city",
+    "type": "background",
+    "target_path": "res://assets/scenes/town_heyang_background.png",
+    "prompt": "东汉末年河港城镇，水运码头、粮仓、船只、石桥、集市、低矮屋舍，2.5D strategy RPG background, painterly realistic, no text, no watermark"
+  },
+  {
+    "id": "location_qingxi_village",
+    "type": "background",
+    "target_path": "res://assets/scenes/village_qingxi_background.png",
+    "prompt": "东汉末年山脚村庄，溪流、麻田、草药架、猎户木屋、远处青山和山路，清晨薄雾，2.5D RPG location background, readable paths, no characters, no text"
+  },
+  {
+    "id": "location_misty_valley",
+    "type": "background",
+    "target_path": "res://assets/scenes/misty_valley_background.png",
+    "prompt": "雾隐山谷入口，奇异淡青色灵光、石径、枯树、山壁裂隙、远处云雾遮挡的仙门线索，Chinese historical fantasy RPG background, mysterious but readable, no characters, no text"
+  },
+  {
+    "id": "location_qingyun_gate",
+    "type": "background",
+    "target_path": "res://assets/scenes/qingyun_gate_background.png",
+    "prompt": "隐世青云山门，石阶、古松、云雾、山门牌楼、远处仙峰，凡人与修仙边界感，Chinese xianxia RPG background, no text, no watermark"
+  },
+  {
+    "id": "portrait_player_xu_xuan",
+    "type": "portrait",
+    "target_path": "res://assets/portraits/player_001.png",
+    "prompt": "young Han dynasty clan leader, early twenties, plain scholar-warrior robe, calm determined expression, Chinese historical fantasy portrait, bust view, clean background, painterly realistic, no text"
+  },
+  {
+    "id": "portrait_tavern_boss_du",
+    "type": "portrait",
+    "target_path": "res://assets/portraits/tavern_boss_du.png",
+    "prompt": "Han dynasty tavern proprietress, confident woman in her thirties, practical dark red robe, hair pinned neatly, warm but sharp eyes, wine jars and wooden interior softly behind her, Chinese historical fantasy portrait, bust view, no text"
+  },
+  {
+    "id": "portrait_doctor_hua",
+    "type": "portrait",
+    "target_path": "res://assets/portraits/npc_doctor_hua_001.png",
+    "prompt": "female traveling doctor, medicine satchel, calm alert eyes, simple robe, dried herbs in background, Chinese historical fantasy portrait, bust view, no text"
+  },
+  {
+    "id": "portrait_merchant_lu",
+    "type": "portrait",
+    "target_path": "res://assets/portraits/npc_merchant_lu_001.png",
+    "prompt": "Han dynasty traveling merchant, clever expression, practical layered robe, account slips and small cargo bundle, road dust, Chinese historical fantasy portrait, bust view, no text"
+  },
+  {
+    "id": "codex_pet_yellow_dog",
+    "type": "codex_icon",
+    "target_path": "res://assets/codex/pets/yellow_dog.png",
+    "prompt": "small codex icon, loyal yellow village dog, three-quarter view, hand-painted Chinese RPG style, transparent background, readable at 96x96, no text"
+  },
+  {
+    "id": "codex_pet_green_fox",
+    "type": "codex_icon",
+    "target_path": "res://assets/codex/pets/green_fox.png",
+    "prompt": "small codex icon, young green spirit fox with subtle teal glow, three-quarter view, Chinese xianxia RPG style, transparent background, readable at 96x96, no text"
+  },
+  {
+    "id": "codex_spell_body_forging",
+    "type": "codex_icon",
+    "target_path": "res://assets/codex/spells/body_forging.png",
+    "prompt": "small spell codex icon, warm breath circulation and simple human silhouette meditation motif, Chinese xianxia UI icon, transparent background, readable at 96x96, no text"
+  },
+  {
+    "id": "codex_spell_fire_talisman",
+    "type": "codex_icon",
+    "target_path": "res://assets/codex/spells/fire_talisman.png",
+    "prompt": "small spell codex icon, burning paper talisman with red-orange flame and ink strokes, Chinese xianxia UI icon, transparent background, readable at 96x96, no text"
+  },
+  {
+    "id": "sprite_player_topdown_walk",
+    "type": "sprite_sheet",
+    "target_path": "res://assets/sprites/player/player_walk_4dir.png",
+    "prompt": "solid #FF00FF background, 4x4 top-down RPG walk sheet, young Han dynasty clan leader in plain robe, four directions, four frames each, body centered in every cell, consistent scale, feet anchor stable, no weapons, no text"
+  },
+  {
+    "id": "sprite_npc_tavern_boss_idle",
+    "type": "sprite_sheet",
+    "target_path": "res://assets/sprites/npcs/tavern_boss_idle.png",
+    "prompt": "solid #FF00FF background, 2x2 idle animation sheet, Han dynasty tavern proprietress, compact top-down 3/4 RPG sprite, centered body, consistent scale, safe padding, no text"
+  },
+  {
+    "id": "model_player",
+    "type": "model",
+    "target_path": "res://assets/models/player/player_xu_xuan.glb",
+    "prompt": "low poly Han dynasty young clan leader, plain robe, scholar-warrior, game-ready character, neutral T-pose, clean topology, muted colors, no weapons attached, glb"
+  }
+]

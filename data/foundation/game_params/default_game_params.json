@@ -1,0 +1,18 @@
+{
+	"world.time.days_per_month": 30,
+	"world.time.months_per_year": 12,
+	"world.time.default_speed": 1.0,
+	"economy.market.base_price_multiplier": 1.0,
+	"economy.tax.default_location_tax_rate": 0.1,
+	"economy.tax.default_kingdom_tax_rate": 0.1,
+	"caravan.default_speed": 1.0,
+	"caravan.default_food_consumption": 1.0,
+	"caravan.default_guard_capacity": 10,
+	"military.soldier.default_militia_attack": 3,
+	"military.soldier.default_militia_defense": 2,
+	"military.soldier.default_militia_maintenance": 1.0,
+	"character.default_lifespan": 70,
+	"character.default_birth_rate": 0.05,
+	"event.default_trigger_multiplier": 1.0,
+	"cultivation.event_trigger_chance": 0.01
+}

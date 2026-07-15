@@ -1,0 +1,295 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/pages/settings_page.gd" id="1_settings"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/player.png" id="2_icon_player"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/intel.png" id="3_icon_intel"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/system.png" id="4_icon_system"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/quest.png" id="5_icon_quest"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFrame"]
+bg_color = Color(0.13, 0.086, 0.059, 0.95)
+border_color = Color(0.608, 0.427, 0.208, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 24.0
+content_margin_top = 20.0
+content_margin_right = 24.0
+content_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxButton"]
+bg_color = Color(0.208, 0.133, 0.086, 0.9)
+border_color = Color(0.463, 0.314, 0.169, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxButtonHover"]
+bg_color = Color(0.286, 0.188, 0.114, 0.95)
+border_color = Color(0.82, 0.604, 0.294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxSliderGrabber"]
+bg_color = Color(0.608, 0.427, 0.208, 1)
+border_color = Color(0.82, 0.604, 0.294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxSliderArea"]
+bg_color = Color(0.29, 0.2, 0.133, 1)
+border_color = Color(0.463, 0.314, 0.169, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="SettingsPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_settings")
+
+[node name="Dim" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035, 0.027, 0.021, 0.88)
+
+[node name="Frame" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 56.0
+offset_top = 36.0
+offset_right = -56.0
+offset_bottom = -36.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFrame")
+
+[node name="Margin" type="MarginContainer" parent="Frame"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="Layout" type="VBoxContainer" parent="Frame/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="Frame/Margin/Layout"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="Frame/Margin/Layout/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.82, 0.604, 0.294, 1)
+text = "设置"
+
+[node name="CloseButton" type="Button" parent="Frame/Margin/Layout/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(100, 40)
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 14
+text = "关闭"
+
+[node name="Divider" type="HSeparator" parent="Frame/Margin/Layout"]
+layout_mode = 2
+
+[node name="VolumeSection" type="VBoxContainer" parent="Frame/Margin/Layout"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="VolumeTitle" type="Label" parent="Frame/Margin/Layout/VolumeSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.784, 0.722, 0.588, 1)
+text = "音量设置"
+
+[node name="UiVolumeRow" type="HBoxContainer" parent="Frame/Margin/Layout/VolumeSection"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="UiVolumeLabel" type="Label" parent="Frame/Margin/Layout/VolumeSection/UiVolumeRow"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "UI 音量"
+
+[node name="UiVolumeSlider" type="HSlider" parent="Frame/Margin/Layout/VolumeSection/UiVolumeRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 0.8
+theme_override_icons/grabber = null
+theme_override_styles/grabber_area = SubResource("StyleBoxSliderGrabber")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxSliderGrabber")
+theme_override_styles/slider = SubResource("StyleBoxSliderArea")
+
+[node name="UiVolumeValue" type="Label" parent="Frame/Margin/Layout/VolumeSection/UiVolumeRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "80%"
+horizontal_alignment = 2
+
+[node name="SfxVolumeRow" type="HBoxContainer" parent="Frame/Margin/Layout/VolumeSection"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SfxVolumeLabel" type="Label" parent="Frame/Margin/Layout/VolumeSection/SfxVolumeRow"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "音效音量"
+
+[node name="SfxVolumeSlider" type="HSlider" parent="Frame/Margin/Layout/VolumeSection/SfxVolumeRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 0.8
+theme_override_styles/grabber_area = SubResource("StyleBoxSliderGrabber")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxSliderGrabber")
+theme_override_styles/slider = SubResource("StyleBoxSliderArea")
+
+[node name="SfxVolumeValue" type="Label" parent="Frame/Margin/Layout/VolumeSection/SfxVolumeRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "80%"
+horizontal_alignment = 2
+
+[node name="Divider2" type="HSeparator" parent="Frame/Margin/Layout"]
+layout_mode = 2
+
+[node name="AdvancedSection" type="VBoxContainer" parent="Frame/Margin/Layout"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="AdvancedTitle" type="Label" parent="Frame/Margin/Layout/AdvancedSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.784, 0.722, 0.588, 1)
+text = "高级设置"
+
+[node name="ButtonContainer" type="VBoxContainer" parent="Frame/Margin/Layout/AdvancedSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="AiDialogueButton" type="Button" parent="Frame/Margin/Layout/AdvancedSection/ButtonContainer"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 16
+text = "专攻对话代入感的 AI 模型"
+icon = ExtResource("2_icon_player")
+expand_icon = true
+
+[node name="AiEventButton" type="Button" parent="Frame/Margin/Layout/AdvancedSection/ButtonContainer"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 16
+text = "专攻事件判定的 AI 模型"
+icon = ExtResource("3_icon_intel")
+expand_icon = true
+
+[node name="EnvSettingsButton" type="Button" parent="Frame/Margin/Layout/AdvancedSection/ButtonContainer"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 16
+text = "游戏环境参数"
+icon = ExtResource("4_icon_system")
+expand_icon = true
+
+[node name="AiPromptsButton" type="Button" parent="Frame/Margin/Layout/AdvancedSection/ButtonContainer"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 16
+text = "AI 提示词修改"
+icon = ExtResource("5_icon_quest")
+expand_icon = true
+
+[node name="Spacer" type="Control" parent="Frame/Margin/Layout"]
+layout_mode = 2
+size_flags_vertical = 3

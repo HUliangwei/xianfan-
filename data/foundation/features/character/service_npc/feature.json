@@ -1,0 +1,42 @@
+{
+  "id": "character.service_npc",
+  "system": "character",
+  "feature": "service_npc",
+  "name": "专属 NPC 互动",
+  "description": "与专属 NPC 互动，包括任务、送礼、武斗、智斗等。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "service_npc",
+  "route": "character.service_npc",
+  "required_context": [
+    "npc_id"
+  ],
+  "permission_rule": "",
+  "entry_sources": [
+    "character.detail"
+  ],
+  "entry_points": [
+    "角色详情"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/service_npc_panel.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/character/service_npc/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从角色详情点击 NPC 互动按钮。",
+    "what_it_does": "与专属 NPC 互动，包括任务、送礼、武斗、智斗等。",
+    "requirements": [
+      "需要 npc_id"
+    ]
+  },
+  "acceptance_criteria": [
+    "能从角色详情打开 NPC 互动",
+    "能显示 NPC 互动选项",
+    "缺少 npc_id 时进入 FeatureStub"
+  ],
+  "display_name": "专属 NPC 互动"
+}

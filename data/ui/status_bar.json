@@ -1,0 +1,17 @@
+[
+  {
+    "id": "money",
+    "label": "钱",
+    "resource_id": "money"
+  },
+  {
+    "id": "food",
+    "label": "粮",
+    "resource_id": "food"
+  },
+  {
+    "id": "reputation",
+    "label": "声望",
+    "resource_id": "reputation"
+  }
+]

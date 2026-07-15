@@ -1,0 +1,49 @@
+{
+  "system_id": "economy",
+  "feature_id": "location_tax",
+  "full_id": "economy.location_tax",
+  "id": "economy.location_tax",
+  "system": "economy",
+  "feature": "location_tax",
+  "name": "地点税收",
+  "category": "经济系统",
+  "summary": "查看和管理地点税收策略。",
+  "description": "地点税收通过地点服务页的税收子面板呈现，玩家有管理权限时可以调整本地覆盖税率。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "location_service",
+  "route": "economy.location_tax",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "entry_sources": ["location.office", "location.service"],
+  "default_context": {
+    "mode": "office",
+    "sub_panel": "tax"
+  },
+  "service_files": [
+    "res://scripts/location/location_permission_service.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/location_service_page.gd",
+    "res://scripts/ui/pages/location_tax_controller.gd",
+    "res://scenes/ui/pages/location_service_page.tscn"
+  ],
+  "data_files": [
+    "res://data/locations/locations_base.json"
+  ],
+  "design_doc": "res://data/foundation/features/economy/location_tax/DESIGN.md",
+  "player_help": {
+    "how_to_open": "进入城主府或村长家后点击税收。",
+    "what_it_does": "查看王国税率和本地税率，具备权限时调整地点税收。",
+    "requirements": ["需要 location_id"]
+  },
+  "acceptance_criteria": [
+    "location_tax feature.json 新旧字段兼容",
+    "route 指向 location_service",
+    "默认打开税收子面板",
+    "无权限时只读"
+  ],
+  "display_name": "地点税收"
+}

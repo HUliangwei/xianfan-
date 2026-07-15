@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "actions": ["idle", "walk", "attack", "block", "ride", "cast"],
+  "render_layers": [
+    "hair_back",
+    "body",
+    "face",
+    "eyes",
+    "brows",
+    "nose",
+    "mouth",
+    "underwear",
+    "clothes",
+    "armor",
+    "gloves",
+    "shoes",
+    "accessory",
+    "hair_front",
+    "helmet",
+    "weapon"
+  ],
+  "body_templates": {
+    "male_slim": {"name": "男·清瘦", "gender": "男", "height": 1.02, "weight": 0.86, "shoulder": 0.92, "waist": 0.82, "chest": 0.88, "hip": 0.86, "leg_length": 1.06},
+    "male_normal": {"name": "男·均衡", "gender": "男", "height": 1.0, "weight": 1.0, "shoulder": 1.04, "waist": 0.92, "chest": 1.02, "hip": 0.96, "leg_length": 1.0},
+    "male_strong": {"name": "男·壮硕", "gender": "男", "height": 1.04, "weight": 1.18, "shoulder": 1.20, "waist": 1.04, "chest": 1.22, "hip": 1.08, "leg_length": 0.98},
+    "female_slim": {"name": "女·纤细", "gender": "女", "height": 0.94, "weight": 0.82, "shoulder": 0.80, "waist": 0.70, "chest": 0.86, "hip": 0.96, "leg_length": 1.06},
+    "female_normal": {"name": "女·均衡", "gender": "女", "height": 0.96, "weight": 0.92, "shoulder": 0.86, "waist": 0.74, "chest": 0.96, "hip": 1.02, "leg_length": 1.04},
+    "female_curvy": {"name": "女·丰盈", "gender": "女", "height": 0.97, "weight": 1.06, "shoulder": 0.90, "waist": 0.82, "chest": 1.10, "hip": 1.12, "leg_length": 1.02}
+  },
+  "palettes": {
+    "skin": ["#d8b184", "#c79261", "#f0c8a0", "#9b6542"],
+    "hair": ["#18120e", "#2a1b12", "#4a2c1c", "#f0f0e6"],
+    "cloth": ["#c58b45", "#7d342b", "#344b3a", "#d1b06a", "#3a4858"]
+  },
+  "face_parts": {
+    "face_shape": ["face_oval", "face_square", "face_long", "face_round"],
+    "eyes": ["eyes_calm", "eyes_sharp", "eyes_kind", "eyes_narrow"],
+    "brows": ["brows_straight", "brows_sword", "brows_soft", "brows_thick"],
+    "nose": ["nose_small", "nose_straight", "nose_high"],
+    "mouth": ["mouth_neutral", "mouth_smile", "mouth_thin", "mouth_firm"],
+    "beard": ["none", "short_beard", "goatee", "moustache"],
+    "scar": ["none", "scar_eye", "scar_cheek"],
+    "spirit_mark": ["none", "forehead_dot", "brow_flame", "cheek_cloud"]
+  },
+  "hair_parts": {
+    "front": ["hair_front_simple", "hair_front_scholar", "hair_front_hero", "hair_front_taoist"],
+    "back": ["hair_back_short", "hair_back_long", "hair_back_bun", "hair_back_tail"]
+  },
+  "visual_equipment_slots": {
+    "helmet": ["", "cloth_headband", "scholar_cap", "leather_helmet"],
+    "clothes": ["underwear_plain", "robe_common_01", "robe_scholar_01", "robe_taoist_01"],
+    "armor": ["", "leather_armor_01", "lamellar_armor_01"],
+    "gloves": ["", "cloth_gloves_01", "leather_gloves_01"],
+    "shoes": ["cloth_shoes_01", "leather_boots_01"],
+    "accessory": ["", "jade_pendant_01", "cloth_sash_01"],
+    "weapon": ["", "ring_pommel_sword_01", "short_bow_01", "wood_staff_01"]
+  },
+  "default_appearance": {
+    "body_template": "male_normal",
+    "gender": "男",
+    "height": 1.0,
+    "weight": 1.0,
+    "shoulder": 1.04,
+    "waist": 0.92,
+    "chest": 1.02,
+    "hip": 0.96,
+    "leg_length": 1.0,
+    "arm_length": 1.0,
+    "skin_color": "#d8b184",
+    "face": {
+      "shape": "face_oval",
+      "eyes": "eyes_calm",
+      "brows": "brows_sword",
+      "nose": "nose_straight",
+      "mouth": "mouth_neutral",
+      "beard": "none",
+      "scar": "none",
+      "spirit_mark": "none",
+      "eye_offset_x": 0,
+      "eye_offset_y": 0,
+      "mouth_offset_y": 0
+    },
+    "hair": {
+      "front": "hair_front_scholar",
+      "back": "hair_back_bun",
+      "color": "#18120e"
+    },
+    "equipment_visual": {
+      "helmet": "",
+      "clothes": "robe_common_01",
+      "armor": "",
+      "gloves": "",
+      "shoes": "cloth_shoes_01",
+      "accessory": "",
+      "weapon": "ring_pommel_sword_01"
+    },
+    "preview_action": "idle"
+  }
+}

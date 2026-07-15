@@ -1,0 +1,27 @@
+{
+  "id": "location.info",
+  "system": "location",
+  "feature": "info",
+  "name": "地点信息",
+  "description": "查看城镇/村庄基本信息、下辖村庄、所属角色、产业、驻军规模等。",
+  "implemented": true,
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implementation_status": "done",
+  "page_id": "location_service",
+  "route": "location.info",
+  "required_context": [
+    "location_id"
+  ],
+  "permission_rule": "",
+  "entry_sources": [
+    "location.scene",
+    "location.service",
+    "location.office"
+  ],
+  "entry_points": [
+    "地点服务"
+  ],
+  "design_doc": "res://data/foundation/features/location/info/DESIGN.md",
+  "display_name": "地点信息"
+}

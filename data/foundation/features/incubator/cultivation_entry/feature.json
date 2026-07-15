@@ -1,0 +1,30 @@
+{
+  "id": "incubator.cultivation_entry",
+  "system": "incubator",
+  "feature": "cultivation_entry",
+  "name": "修仙入口",
+  "description": "修仙系统入口（尚未接入）。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": false,
+  "implementation_status": "planned",
+  "page_id": "",
+  "route": "incubator.cultivation_entry",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [],
+  "entry_points": [],
+  "service_files": [],
+  "ui_files": [],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/incubator/cultivation_entry/DESIGN.md",
+  "player_help": {
+    "how_to_open": "该功能尚未接入。",
+    "what_it_does": "修仙系统入口。",
+    "requirements": [
+      "待定"
+    ]
+  },
+  "acceptance_criteria": [],
+  "display_name": "修仙入口"
+}

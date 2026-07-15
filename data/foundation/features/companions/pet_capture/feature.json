@@ -1,0 +1,43 @@
+{
+  "id": "companions.pet_capture",
+  "system": "companions",
+  "feature": "pet_capture",
+  "name": "宠物捕捉",
+  "description": "捕捉野外宠物。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "pet",
+  "route": "companions.pet_capture",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "location.scene",
+    "intel.concept"
+  ],
+  "entry_points": [
+    "野外场景",
+    "宠物图鉴"
+  ],
+  "default_context": {
+    "action": "pet_capture"
+  },
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/pet_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/companions/pet_capture/DESIGN.md",
+  "player_help": {
+    "how_to_open": "在野外场景触发宠物捕捉事件，或从宠物图鉴进入。",
+    "what_it_does": "捕捉野外宠物。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能从野外场景触发宠物捕捉",
+    "能显示宠物捕捉界面",
+    "能成功捕捉宠物"
+  ],
+  "display_name": "宠物捕捉"
+}

@@ -1,0 +1,74 @@
+{
+  "monthly_limit": 3,
+  "min_species_value": 60,
+  "plans": [
+    {
+      "id": "rough_rope",
+      "name": "粗绳诱捕",
+      "cost": 8000,
+      "flips": 18,
+      "species_value_power": 0.35,
+      "grade_probabilities": {"普通": 82, "优秀": 14, "稀有": 3, "传说": 1}
+    },
+    {
+      "id": "fine_food",
+      "name": "精食诱捕",
+      "cost": 22000,
+      "flips": 14,
+      "species_value_power": 0.85,
+      "grade_probabilities": {"普通": 62, "优秀": 26, "稀有": 10, "传说": 2}
+    },
+    {
+      "id": "spirit_bait",
+      "name": "灵饵诱捕",
+      "cost": 60000,
+      "flips": 10,
+      "species_value_power": 1.65,
+      "grade_probabilities": {"普通": 38, "优秀": 34, "稀有": 22, "传说": 6}
+    }
+  ],
+  "grades": {
+    "普通": {"multiplier": 1.0, "stat_exp_bonus": 0},
+    "优秀": {"multiplier": 1.18, "stat_exp_bonus": 8},
+    "稀有": {"multiplier": 1.42, "stat_exp_bonus": 18},
+    "传说": {"multiplier": 1.8, "stat_exp_bonus": 35}
+  },
+  "areas": [
+    {
+      "id": "grass",
+      "name": "草丛",
+      "description": "村边草丛有家犬、山猫和野兔留下的痕迹。",
+      "encounters": [
+        {"item_id": "pet_yellow_dog", "weight": 55, "rarity": "common", "base_chance": 0.62},
+        {"item_id": "pet_mountain_cat", "weight": 30, "rarity": "common", "base_chance": 0.48},
+        {"item_id": "mount_qingcong", "weight": 8, "rarity": "rare", "base_chance": 0.22}
+      ]
+    },
+    {
+      "id": "creek",
+      "name": "溪边",
+      "description": "溪边能发现饮水的幼兽，也可能撞见灵禽。",
+      "encounters": [
+        {"item_id": "pet_yellow_dog", "weight": 30, "rarity": "common", "base_chance": 0.56},
+        {"item_id": "pet_crane_chick", "weight": 18, "rarity": "rare", "base_chance": 0.28},
+        {"item_id": "mount_spirit_deer", "weight": 3, "rarity": "legendary", "base_chance": 0.08}
+      ],
+      "spirit_bonus_encounters": [
+        {"item_id": "pet_green_fox", "weight": 10, "rarity": "rare", "base_chance": 0.25}
+      ]
+    },
+    {
+      "id": "woods",
+      "name": "林影",
+      "description": "林影深处更危险，但更容易遇到灵性强的异兽。",
+      "encounters": [
+        {"item_id": "pet_mountain_cat", "weight": 28, "rarity": "common", "base_chance": 0.46},
+        {"item_id": "pet_green_fox", "weight": 12, "rarity": "rare", "base_chance": 0.24},
+        {"item_id": "mount_wuzhui", "weight": 3, "rarity": "legendary", "base_chance": 0.07}
+      ],
+      "spirit_bonus_encounters": [
+        {"item_id": "mount_spirit_deer", "weight": 4, "rarity": "legendary", "base_chance": 0.09}
+      ]
+    }
+  ]
+}

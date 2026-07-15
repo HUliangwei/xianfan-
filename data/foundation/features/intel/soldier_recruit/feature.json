@@ -1,0 +1,44 @@
+{
+  "id": "intel.soldier_recruit",
+  "system": "intel",
+  "feature": "soldier_recruit",
+  "name": "士兵招募情报",
+  "description": "查看士兵招募信息和相关情报。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "intel",
+  "route": "intel.soldier_recruit",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "entry_sources": [
+    "location.scene",
+    "intel.concept"
+  ],
+  "entry_points": [
+    "情报页"
+  ],
+  "default_context": {
+    "action": "soldier_recruit"
+  },
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/intel_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/intel/soldier_recruit/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从情报页选择\"士兵招募\"。",
+    "what_it_does": "查看士兵招募信息和相关情报。",
+    "requirements": [
+      "需要世界初始化完成"
+    ]
+  },
+  "acceptance_criteria": [
+    "能从情报页打开士兵招募",
+    "能显示招募信息",
+    "无世界时进入 FeatureStub"
+  ],
+  "display_name": "士兵招募情报"
+}

@@ -1,0 +1,478 @@
+[
+  {
+    "id": "scene_tavern_pingyuan_interior_base",
+    "target_path": "res://assets/scenes/tavern_pingyuan_base.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34eb751a7c8197aad6b772c91ea716.png"
+  },
+  {
+    "id": "location_pingyuan_city",
+    "target_path": "res://assets/scenes/town_pingyuan_background.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ebc1d9f8819792122877118d4b0e.png"
+  },
+  {
+    "id": "location_heyang_city",
+    "target_path": "res://assets/scenes/town_heyang_background.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ec03b2948197a981103eb4f842b4.png"
+  },
+  {
+    "id": "location_qingxi_village",
+    "target_path": "res://assets/scenes/village_qingxi_background.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ec4089288197acb914acf3832b40.png"
+  },
+  {
+    "id": "location_misty_valley",
+    "target_path": "res://assets/scenes/misty_valley_background.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ec804f808197a44d9826c2a8f93c.png"
+  },
+  {
+    "id": "location_qingyun_gate",
+    "target_path": "res://assets/scenes/qingyun_gate_background.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ecbc5d848197adc50300e6533266.png"
+  },
+  {
+    "id": "scene_tavern_pingyuan_props_pack",
+    "target_path": "res://assets/props/tavern/tavern_props_pack.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ecfab9348197850ca4529a5c245f.png",
+    "processed_manifest": "res://assets/props/tavern/prop-pack.json"
+  },
+  {
+    "id": "portrait_player_xu_xuan",
+    "target_path": "res://assets/portraits/player_001.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ed4168ec8197ae20794e38600bc5.png"
+  },
+  {
+    "id": "portrait_tavern_boss_du",
+    "target_path": "res://assets/portraits/npc_tavern_boss_pingyuan_001.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34eddd05d48197a45380ab5a4709ba.png"
+  },
+  {
+    "id": "portrait_doctor_hua",
+    "target_path": "res://assets/portraits/npc_doctor_hua_001.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ee25aa748197b8b096bc60ed9cb0.png"
+  },
+  {
+    "id": "portrait_merchant_lu",
+    "target_path": "res://assets/portraits/npc_merchant_lu_001.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ef16fae88197bce7e1dd0f75ef2d.png"
+  },
+  {
+    "id": "codex_pet_yellow_dog",
+    "target_path": "res://assets/codex/pets/yellow_dog.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ef52c984819796e1e5e46a30ed42.png"
+  },
+  {
+    "id": "codex_pet_green_fox",
+    "target_path": "res://assets/codex/pets/green_fox.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34ef91c2388197984a8ee344221f40.png"
+  },
+  {
+    "id": "codex_spell_body_forging",
+    "target_path": "res://assets/codex/spells/body_forging.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34efd1e7008197b6474d3f1b760fe1.png"
+  },
+  {
+    "id": "codex_spell_fire_talisman",
+    "target_path": "res://assets/codex/spells/fire_talisman.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34f019cc40819794e80821ea88f527.png"
+  },
+  {
+    "id": "sprite_player_topdown_walk",
+    "target_path": "res://assets/sprites/player/player_walk_4dir.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34f05e08e481978de7b0e5099ae616.png",
+    "processed_dir": "res://assets/sprites/player/player_walk_4dir_processed"
+  },
+  {
+    "id": "sprite_npc_tavern_boss_idle",
+    "target_path": "res://assets/sprites/npcs/tavern_boss_idle.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34f0b0ef048197aa4738f6615fc208.png",
+    "processed_dir": "res://assets/sprites/npcs/tavern_boss_idle_processed"
+  },
+  {
+    "id": "codex_pet_crane_chick",
+    "target_path": "res://assets/codex/pets/crane_chick.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34f7f896588197932c55ef84a1aee4.png"
+  },
+  {
+    "id": "codex_spell_minor_heal",
+    "target_path": "res://assets/codex/spells/minor_heal.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34f84a187081978aa846eec79cf161.png"
+  },
+  {
+    "id": "pixel_character_model_pack",
+    "target_path": "res://assets/models2d/characters/pixel_character_model_pack.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34fbc3b6bc81978f2d19ddac65b44c.png",
+    "processed_manifest": "res://assets/models2d/characters/pixel-character-pack.json"
+  },
+  {
+    "id": "pixel_codex_icon_pack",
+    "target_path": "res://assets/codex_pixel/pixel_codex_icon_pack.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0e963108869ef8c9016a34fc7ea1488197b9e9dd86c6e0e0f5.png",
+    "processed_manifest": "res://assets/codex_pixel/pixel-codex-pack.json"
+  },
+  {
+    "id": "world_map_three_kingdoms",
+    "target_path": "res://assets/maps/world_map_three_kingdoms.png",
+    "source_png": "C:/Users/30360/.codex/generated_images/019edd86-231c-72b0-9849-4d7b2ef3e062/ig_0366f0ebe3f0face016a35486c9c0481958cadd81a7342dfb5.png",
+    "prompt_path": "res://assets/maps/world_map_three_kingdoms.prompt.txt"
+  },
+  {
+    "id": "ui_foundation_player",
+    "target_path": "res://assets/ui/icons/player.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_character",
+    "target_path": "res://assets/ui/icons/character.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_party",
+    "target_path": "res://assets/ui/icons/party.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_backpack",
+    "target_path": "res://assets/ui/icons/backpack.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_pet",
+    "target_path": "res://assets/ui/icons/pet.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_family",
+    "target_path": "res://assets/ui/icons/family.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_kingdom",
+    "target_path": "res://assets/ui/icons/kingdom.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_kingdom_coin",
+    "target_path": "res://assets/ui/icons/kingdom_coin.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_personal_coin",
+    "target_path": "res://assets/ui/icons/personal_coin.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_warehouse",
+    "target_path": "res://assets/ui/icons/warehouse.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_grain",
+    "target_path": "res://assets/ui/icons/grain.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_reputation",
+    "target_path": "res://assets/ui/icons/reputation.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_awakening",
+    "target_path": "res://assets/ui/icons/awakening.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_quest",
+    "target_path": "res://assets/ui/icons/quest.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_intel",
+    "target_path": "res://assets/ui/icons/intel.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_system",
+    "target_path": "res://assets/ui/icons/system.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_town_icon",
+    "target_path": "res://assets/locations/town_icon.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_village_icon",
+    "target_path": "res://assets/locations/village_icon.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_sect_icon",
+    "target_path": "res://assets/locations/sect_icon.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_mystery_icon",
+    "target_path": "res://assets/locations/mystery_icon.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_estate_icon",
+    "target_path": "res://assets/locations/estate_icon.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_residence",
+    "target_path": "res://assets/cards/residence.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_market",
+    "target_path": "res://assets/cards/market.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_tavern",
+    "target_path": "res://assets/cards/tavern.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_home",
+    "target_path": "res://assets/cards/home.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_industry_park",
+    "target_path": "res://assets/cards/industry_park.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_leave",
+    "target_path": "res://assets/cards/leave.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_magistrate_office",
+    "target_path": "res://assets/cards/magistrate_office.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_auction",
+    "target_path": "res://assets/cards/auction.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_village_head_home",
+    "target_path": "res://assets/cards/village_head_home.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_pet_capture",
+    "target_path": "res://assets/cards/pet_capture.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_village_production",
+    "target_path": "res://assets/cards/village_production.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_grain",
+    "target_path": "res://assets/items/grain.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_wheat",
+    "target_path": "res://assets/items/wheat.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_rice",
+    "target_path": "res://assets/items/rice.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_herb",
+    "target_path": "res://assets/items/herb.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_hemp",
+    "target_path": "res://assets/items/hemp.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_wine",
+    "target_path": "res://assets/items/wine.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_linen",
+    "target_path": "res://assets/items/linen.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_leather_armor",
+    "target_path": "res://assets/items/leather_armor.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_iron_sword",
+    "target_path": "res://assets/items/iron_sword.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_short_bow",
+    "target_path": "res://assets/items/short_bow.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_horse",
+    "target_path": "res://assets/items/horse.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_war_horse",
+    "target_path": "res://assets/items/war_horse.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_spirit_jade",
+    "target_path": "res://assets/items/spirit_jade.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_ancient_scroll",
+    "target_path": "res://assets/items/ancient_scroll.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_timber",
+    "target_path": "res://assets/items/timber.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_iron_ore",
+    "target_path": "res://assets/items/iron_ore.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_charcoal",
+    "target_path": "res://assets/items/charcoal.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_leather",
+    "target_path": "res://assets/items/leather.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_raw_silk",
+    "target_path": "res://assets/items/raw_silk.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_silk_cloth",
+    "target_path": "res://assets/items/silk_cloth.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_paper",
+    "target_path": "res://assets/items/paper.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_salt",
+    "target_path": "res://assets/items/salt.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_tea",
+    "target_path": "res://assets/items/tea.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_ceramic",
+    "target_path": "res://assets/items/ceramic.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_wound_medicine",
+    "target_path": "res://assets/items/wound_medicine.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_farm_tools",
+    "target_path": "res://assets/items/farm_tools.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_river_freight_token",
+    "target_path": "res://assets/items/river_freight_token.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  },
+  {
+    "id": "ui_foundation_escort_contract",
+    "target_path": "res://assets/items/escort_contract.png",
+    "source": "AI-generated UI foundation sheets, cropped and polished",
+    "processed_from": "res://assets/art_direction/generated_*_sheet.jpg"
+  }
+]

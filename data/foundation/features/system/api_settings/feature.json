@@ -1,0 +1,36 @@
+{
+  "id": "system.api_settings",
+  "system": "system",
+  "feature": "api_settings",
+  "name": "API 设置",
+  "description": "DeepSeek / AI 模型配置，包括 API Key、模型参数、AI 接口配置。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": false,
+  "implementation_status": "planned",
+  "page_id": "settings",
+  "route": "system.api_settings",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "system_page"
+  ],
+  "entry_points": [
+    "系统页面"
+  ],
+  "service_files": [],
+  "ui_files": [],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/system/api_settings/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从系统页面选择 AI 设置相关选项。",
+    "what_it_does": "配置 DeepSeek API Key、模型选择、温度参数等。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能配置 API Key",
+    "能选择模型",
+    "能调整模型参数"
+  ],
+  "display_name": "API 设置"
+}

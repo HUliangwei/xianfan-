@@ -1,0 +1,14 @@
+{
+  "id": "main",
+  "name": "任务",
+  "system_id": "task",
+  "description": "玩家任务追踪与管理界面。",
+  "route": "task.main",
+  "permissions": ["all"],
+  "dependencies": [],
+  "ui": {
+    "page_id": "task",
+    "title": "任务"
+  },
+  "status": "implemented"
+}

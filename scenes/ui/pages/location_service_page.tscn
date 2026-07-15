@@ -1,0 +1,65 @@
+[gd_scene load_steps=2 format=3 uid="uid://location_service_page"]
+
+[ext_resource type="Script" path="res://scripts/ui/pages/location_service_page.gd" id="1"]
+
+[node name="LocationServicePage" type="Control"]
+script = ExtResource("1")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.035, 0.027, 0.021, 0.88)
+mouse_filter = 2
+
+[node name="Frame" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -380.0
+offset_top = -280.0
+offset_right = 380.0
+offset_bottom = 280.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Frame"]
+layout_mode = 2
+
+[node name="TitleRow" type="HBoxContainer" parent="Frame/VBox"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="Frame/VBox/TitleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseButton" type="Button" parent="Frame/VBox/TitleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "关闭"
+
+[node name="HSeparator" type="HSeparator" parent="Frame/VBox"]
+layout_mode = 2
+
+[node name="ContentContainer" type="ScrollContainer" parent="Frame/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="Content" type="VBoxContainer" parent="Frame/VBox/ContentContainer"]
+layout_mode = 2
+size_flags_horizontal = 3

@@ -1,0 +1,2256 @@
+[
+  {
+    "id": "town_pingyuan_001",
+    "name": "平原",
+    "type": "town",
+    "description": "青州、冀州之间的平原国旧治，靠近黄河下游与河北粮道。",
+    "background": "res://assets/scenes/town_pingyuan_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      960,
+      260
+    ],
+    "visible": true,
+    "discovery_radius": 180,
+    "sort_order": 10,
+    "households": 860,
+    "market_gold": 4200,
+    "garrison": 350,
+    "grain": 2600,
+    "detail": {
+      "terrain": "平原官道交汇处",
+      "specialty": [
+        "浊酒",
+        "麻布衣",
+        "环首刀",
+        "金疮药",
+        "护送契约"
+      ],
+      "public_order": "中等",
+      "build_power": 120,
+      "note": "平原城是平原国的政治与商业中心，南市聚集行商，官署控制税粮，陈氏与刘氏势力在城内较强。"
+    },
+    "kingdom_id": "kingdom_pingyuan_001",
+    "kingdom_name": "平原国",
+    "owner_family_id": "family_ruler_pingyuan_001",
+    "nearby_town_id": "town_pingyuan_001",
+    "market_goods": {
+      "grain": 600,
+      "wheat": 260,
+      "herb": 80,
+      "hemp": 120,
+      "timber": 70,
+      "iron_ore": 35,
+      "charcoal": 80,
+      "iron_sword": 12,
+      "short_bow": 6,
+      "farm_tools": 16,
+      "linen": 80,
+      "leather": 40,
+      "leather_armor": 10,
+      "wine": 160,
+      "paper": 80,
+      "wound_medicine": 22,
+      "escort_contract": 8,
+      "pet_yellow_dog": 3,
+      "pet_mountain_cat": 1
+    },
+    "prices": {
+      "grain": 2,
+      "wheat": 3,
+      "herb": 8,
+      "hemp": 4,
+      "timber": 5,
+      "iron_ore": 12,
+      "charcoal": 9,
+      "iron_sword": 80,
+      "short_bow": 70,
+      "farm_tools": 42,
+      "linen": 20,
+      "leather": 14,
+      "leather_armor": 90,
+      "wine": 5,
+      "paper": 16,
+      "wound_medicine": 28,
+      "escort_contract": 48
+    },
+    "auction_goods": {
+      "spirit_jade": 2,
+      "ancient_scroll": 1,
+      "horse": 2,
+      "pet_green_fox": 1
+    },
+    "auction_prices": {
+      "spirit_jade": 300,
+      "ancient_scroll": 500,
+      "horse": 240,
+      "pet_green_fox": 360
+    },
+    "roads": [
+      {
+        "to": "village_qingxi_001",
+        "speed_bonus": 1.8
+      },
+      {
+        "to": "village_heyang_001",
+        "speed_bonus": 1.3
+      }
+    ],
+    "tags": [
+      "城镇",
+      "市集",
+      "官府",
+      "酒馆",
+      "历史地名"
+    ],
+    "history": "平原城原是汉末郡县旧城，黄巾余波后由刘氏平原宗控制。官府仍以汉制征粮记户，但城内豪族已经开始用产业、商队和私兵重新划分权力。",
+    "historical_npcs": [
+      "npc_pingyuan_lord_001",
+      "npc_clerk_zheng_001",
+      "npc_historical_liubei_001"
+    ],
+    "story_hooks": [
+      "许氏能否在陈氏和官府夹缝中站稳",
+      "平原兵器管制与黑市流通",
+      "青溪山异光是否会改变平原商路"
+    ],
+    "image_notes": "使用平原城专属背景图，表现平原官道、市集和城楼。",
+    "text_background": "平原。青州、冀州之间的平原国旧治，靠近黄河下游与河北粮道。刘氏宗室、地方豪族和行商在此争夺粮道与兵器流通。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_heyang_001",
+    "name": "河阳",
+    "type": "town",
+    "description": "洛阳北面的黄河津渡，连接河内、洛阳和河北道路。",
+    "background": "res://assets/scenes/town_heyang_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      740,
+      385
+    ],
+    "visible": false,
+    "discovery_radius": 180,
+    "sort_order": 15,
+    "households": 720,
+    "market_gold": 3600,
+    "garrison": 260,
+    "grain": 4200,
+    "detail": {
+      "terrain": "河港与水田",
+      "specialty": [
+        "稻米",
+        "盐",
+        "粗茶",
+        "绢帛",
+        "水运契票",
+        "驽马",
+        "战马"
+      ],
+      "public_order": "较稳",
+      "build_power": 160,
+      "note": "河阳城依靠水运和粮仓维持国力，粮价通常低于内陆城镇，马坊与水运脚行是当地重要产业。"
+    },
+    "kingdom_id": "kingdom_heyang_001",
+    "kingdom_name": "河阳国",
+    "owner_family_id": "family_ruler_heyang_001",
+    "nearby_town_id": "town_heyang_001",
+    "market_goods": {
+      "grain": 1000,
+      "rice": 600,
+      "herb": 120,
+      "hemp": 160,
+      "raw_silk": 70,
+      "silk_cloth": 22,
+      "salt": 180,
+      "tea": 90,
+      "paper": 50,
+      "wine": 90,
+      "ceramic": 45,
+      "horse": 8,
+      "war_horse": 1,
+      "linen": 50,
+      "river_freight_token": 14,
+      "mount_qingcong": 2,
+      "pet_crane_chick": 1
+    },
+    "prices": {
+      "grain": 1,
+      "rice": 4,
+      "herb": 7,
+      "hemp": 4,
+      "raw_silk": 18,
+      "silk_cloth": 52,
+      "salt": 10,
+      "tea": 11,
+      "paper": 16,
+      "wine": 6,
+      "ceramic": 18,
+      "horse": 120,
+      "war_horse": 500,
+      "linen": 20,
+      "river_freight_token": 36
+    },
+    "auction_goods": {
+      "spirit_jade": 1,
+      "ancient_scroll": 2,
+      "iron_sword": 3,
+      "mount_wuzhui": 1
+    },
+    "auction_prices": {
+      "spirit_jade": 360,
+      "ancient_scroll": 480,
+      "iron_sword": 160,
+      "mount_wuzhui": 1200
+    },
+    "roads": [
+      {
+        "to": "village_heyang_001",
+        "speed_bonus": 1.8
+      },
+      {
+        "to": "town_pingyuan_001",
+        "speed_bonus": 1.3
+      }
+    ],
+    "tags": [
+      "城镇",
+      "粮仓",
+      "水运",
+      "酒馆",
+      "历史地名"
+    ],
+    "history": "河阳城因河港和粮仓兴起，赵氏河阳宗以粮仓换取独立空间。它不擅长正面扩张，却能用粮食、水运和契票影响周边势力。",
+    "historical_npcs": [
+      "npc_heyang_lord_001",
+      "npc_boatman_wang_001"
+    ],
+    "story_hooks": [
+      "河阳低粮价吸引商队",
+      "赵氏想以粮换兵",
+      "王氏水运账册可能牵出走私线"
+    ],
+    "image_notes": "使用河阳城专属背景图，表现河港、粮仓和水田。",
+    "text_background": "河阳。洛阳北面的黄河津渡，连接河内、洛阳和河北道路。粮仓、水运和渡口契票支撑地方经济。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_qingxi_001",
+    "name": "高唐",
+    "type": "village",
+    "description": "平原附近的历史县邑与村镇聚落，近河渠、田垄和北方商路。",
+    "background": "res://assets/scenes/village_qingxi_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      1000,
+      305
+    ],
+    "visible": false,
+    "discovery_radius": 160,
+    "sort_order": 20,
+    "households": 180,
+    "market_gold": 380,
+    "garrison": 25,
+    "grain": 760,
+    "detail": {
+      "terrain": "山脚溪谷",
+      "specialty": [
+        "粟米",
+        "麦",
+        "麻",
+        "草药",
+        "木材",
+        "铁矿石",
+        "短弓"
+      ],
+      "public_order": "偏低",
+      "build_power": 60,
+      "note": "青溪村靠近山道，猎户熟悉林地，草药、木材、铁矿和弓作坊都适合发展，也隐藏着通往雾隐谷的线索。"
+    },
+    "kingdom_id": "kingdom_pingyuan_001",
+    "kingdom_name": "平原国",
+    "owner_family_id": "family_common_pingyuan_001",
+    "nearby_town_id": "town_pingyuan_001",
+    "market_goods": {
+      "grain": 220,
+      "wheat": 80,
+      "hemp": 90,
+      "herb": 60,
+      "timber": 160,
+      "iron_ore": 55,
+      "charcoal": 30,
+      "leather": 28,
+      "short_bow": 2,
+      "pet_yellow_dog": 2,
+      "pet_mountain_cat": 1
+    },
+    "prices": {
+      "grain": 1,
+      "wheat": 3,
+      "hemp": 4,
+      "herb": 6,
+      "timber": 4,
+      "iron_ore": 11,
+      "charcoal": 9,
+      "leather": 13,
+      "short_bow": 70
+    },
+    "roads": [
+      {
+        "to": "town_pingyuan_001",
+        "speed_bonus": 1.8
+      },
+      {
+        "to": "mystery_misty_valley_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "村庄",
+      "近山",
+      "灵脉传闻",
+      "历史地名"
+    ],
+    "auction_goods": {},
+    "auction_prices": {},
+    "history": "青溪村原属平原山脚屯落，靠木材、草药和铁矿维持生计。近年山雾异常，猎户开始避开夜路，村中老人说这是旧灵脉复苏的征兆。",
+    "historical_npcs": [
+      "npc_villager_lin_001",
+      "npc_mysterious_taoist_001",
+      "npc_bandit_scout_zhu_001"
+    ],
+    "story_hooks": [
+      "猎户林阿青的山路线索",
+      "朱瘸子知道山贼和雾隐谷外缘",
+      "青袍道人观察灵脉变化"
+    ],
+    "image_notes": "使用青溪村专属背景图，表现山脚、溪谷、草药棚和猎户屋。",
+    "text_background": "高唐。平原附近的历史县邑与村镇聚落，近河渠、田垄和北方商路，提供草药、木材、铁矿和乡勇线索。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_heyang_001",
+    "name": "孟津",
+    "type": "village",
+    "description": "洛阳、河阳之间的黄河津渡聚落，服务粮运、渡船和马坊。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      720,
+      430
+    ],
+    "visible": false,
+    "discovery_radius": 160,
+    "sort_order": 30,
+    "households": 230,
+    "market_gold": 520,
+    "garrison": 32,
+    "grain": 1120,
+    "detail": {
+      "terrain": "河岸农田",
+      "specialty": [
+        "粟米",
+        "稻米",
+        "麻",
+        "生丝",
+        "粗茶",
+        "草药",
+        "驽马"
+      ],
+      "public_order": "中等",
+      "build_power": 70,
+      "note": "河阳村隶属河阳城周边粮区，村民兼营养马、桑茶和草药，能为河阳城提供粮食、轻货和马匹。"
+    },
+    "kingdom_id": "kingdom_heyang_001",
+    "kingdom_name": "河阳国",
+    "owner_family_id": "family_common_heyang_001",
+    "nearby_town_id": "town_heyang_001",
+    "market_goods": {
+      "grain": 360,
+      "rice": 180,
+      "hemp": 100,
+      "raw_silk": 50,
+      "tea": 70,
+      "herb": 40,
+      "wine": 20,
+      "leather": 24,
+      "horse": 2,
+      "mount_qingcong": 1,
+      "pet_yellow_dog": 1
+    },
+    "prices": {
+      "grain": 1,
+      "rice": 4,
+      "hemp": 4,
+      "raw_silk": 18,
+      "tea": 10,
+      "herb": 7,
+      "wine": 5,
+      "leather": 14,
+      "horse": 120
+    },
+    "roads": [
+      {
+        "to": "town_heyang_001",
+        "speed_bonus": 1.8
+      },
+      {
+        "to": "town_pingyuan_001",
+        "speed_bonus": 1.3
+      }
+    ],
+    "tags": [
+      "村庄",
+      "粮食",
+      "草药",
+      "历史地名"
+    ],
+    "auction_goods": {},
+    "auction_prices": {},
+    "history": "河阳村随河阳城粮仓而兴，村民既种稻麦，也替城中马坊、织坊和船户提供原料。赵氏把这里视为河阳国的命脉。",
+    "historical_npcs": [
+      "npc_heyang_lord_001",
+      "npc_heyang_madam_001",
+      "npc_wang_head_001"
+    ],
+    "story_hooks": [
+      "粮仓和马坊的利益分配",
+      "桑茶轻货适合远途贩运",
+      "河阳村可能成为敌军断粮目标"
+    ],
+    "image_notes": "当前使用通用村庄背景，后续应补河岸农田、桑田和马厩专属图。",
+    "text_background": "孟津。洛阳、河阳之间的黄河津渡聚落，服务粮运、渡船和马坊，是河阳市场的重要原料来源。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "sect_qingyun_gate_001",
+    "name": "青云山门",
+    "type": "sect_gate",
+    "description": "隐于山雾中的仙门入口，凡人路过只见荒山石阶，有缘者才能看见山门灯火。",
+    "background": "res://assets/scenes/qingyun_gate_background.png",
+    "icon": "res://assets/locations/sect_icon.png",
+    "position": [
+      420,
+      500
+    ],
+    "visible": false,
+    "discovery_radius": 100,
+    "sort_order": 80,
+    "households": 0,
+    "market_gold": 0,
+    "garrison": 0,
+    "grain": 0,
+    "kingdom_id": "",
+    "kingdom_name": "未知",
+    "owner_family_id": "",
+    "nearby_town_id": "town_pingyuan_001",
+    "market_goods": {},
+    "prices": {},
+    "roads": [],
+    "tags": [
+      "仙门",
+      "隐藏",
+      "修仙入口",
+      "历史地名"
+    ],
+    "auction_goods": {},
+    "auction_prices": {},
+    "history": "青云山门避开王国统治，只在乱世灵气波动时短暂接引凡人。门中童子负责观察山下家族、灵脉和异兽变化。",
+    "historical_npcs": [
+      "npc_qingyun_attendant_001",
+      "npc_mysterious_taoist_001"
+    ],
+    "story_hooks": [
+      "玩家是否有资格进入外门",
+      "灵脉复苏与凡俗产业的冲突",
+      "仙门村为何只向练气者显现"
+    ],
+    "image_notes": "使用青云山门专属背景图，表现山雾、石阶和隐约门楼。",
+    "text_background": "青云山门。隐于山雾中的仙门入口，凡人路过只见荒山石阶，有缘者才能看见山门灯火。 青云山门避开王国统治，只在乱世灵气波动时短暂接引凡人。门中童子负责观察山下家族、灵脉和异兽变化。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_xianmen_001",
+    "name": "青云外村",
+    "type": "sect_village",
+    "description": "依附青云山门的小村，村民替仙门处理草药、杂役和外门往来。凡人难以看见其真貌，练气修士靠近后方能发现。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      455,
+      525
+    ],
+    "visible": false,
+    "requires_cultivation_stage": "练气",
+    "discovery_radius": 130,
+    "sort_order": 82,
+    "households": 90,
+    "market_gold": 1200,
+    "garrison": 12,
+    "grain": 600,
+    "detail": {
+      "terrain": "山门外隐村",
+      "specialty": [
+        "草药",
+        "灵玉",
+        "残破古卷"
+      ],
+      "public_order": "受仙门约束",
+      "build_power": 40,
+      "note": "仙门村服务青云山门，凡人难以发现。练气修士靠近后可见村口阵法和仙门办事处。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "仙门附属",
+    "owner_family_id": "",
+    "nearby_town_id": "sect_qingyun_gate_001",
+    "market_goods": {
+      "herb": 120,
+      "spirit_jade": 2,
+      "ancient_scroll": 1
+    },
+    "prices": {},
+    "roads": [
+      {
+        "to": "sect_qingyun_gate_001",
+        "speed_bonus": 1.5
+      },
+      {
+        "to": "village_qingxi_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "仙门村庄",
+      "隐藏",
+      "仙门办事处",
+      "历史地名"
+    ],
+    "auction_goods": {
+      "mount_spirit_deer": 1
+    },
+    "auction_prices": {
+      "mount_spirit_deer": 1080
+    },
+    "history": "仙门村并非普通村庄，而是山门外的凡俗缓冲地。村中交易灵草、古卷和少量灵玉，也监视山下异动。",
+    "historical_npcs": [
+      "npc_qingyun_attendant_001"
+    ],
+    "story_hooks": [
+      "练气后解锁仙门村市场",
+      "灵鹿和古卷拍卖",
+      "仙门任务从这里发出"
+    ],
+    "image_notes": "当前使用通用村庄背景，后续应补山门隐村、药田和阵法石灯专属图。",
+    "text_background": "仙门村。依附青云山门的小村，村民替仙门处理草药、杂役和外门往来。凡人难以看见其真貌，练气修士靠近后方能发现。 仙门村并非普通村庄，而是山门外的凡俗缓冲地。村中交易灵草、古卷和少量灵玉，也监视山下异动。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "mystery_misty_valley_001",
+    "name": "雾隐谷",
+    "type": "mystery",
+    "description": "青溪村山后的隐秘山谷，雾气终年不散，草木带有微弱灵光，疑有青狐、灵鹿等异兽出没。",
+    "background": "res://assets/scenes/misty_valley_background.png",
+    "icon": "res://assets/locations/mystery_icon.png",
+    "position": [
+      390,
+      555
+    ],
+    "visible": false,
+    "discovery_radius": 120,
+    "sort_order": 90,
+    "households": 0,
+    "market_gold": 0,
+    "garrison": 0,
+    "grain": 0,
+    "kingdom_id": "",
+    "kingdom_name": "无",
+    "owner_family_id": "",
+    "nearby_town_id": "village_qingxi_001",
+    "market_goods": {},
+    "prices": {},
+    "roads": [
+      {
+        "to": "village_qingxi_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "秘境",
+      "隐藏",
+      "灵兽",
+      "历史地名"
+    ],
+    "auction_goods": {},
+    "auction_prices": {},
+    "history": "雾隐谷在旧县志中只被称作迷谷，近年夜间异光重现。山贼、猎户、散修都曾靠近，但能说清谷中道路的人很少。",
+    "historical_npcs": [
+      "npc_mysterious_taoist_001",
+      "npc_bandit_scout_zhu_001"
+    ],
+    "story_hooks": [
+      "青狐踪迹",
+      "灵脉复苏",
+      "古卷和散修传闻"
+    ],
+    "image_notes": "使用雾隐谷专属背景图，表现山雾、溪石和灵光植被。",
+    "text_background": "雾隐谷。青溪村山后的隐秘山谷，雾气终年不散，草木带有微弱灵光，疑有青狐、灵鹿等异兽出没。 雾隐谷在旧县志中只被称作迷谷，近年夜间异光重现。山贼、猎户、散修都曾靠近，但能说清谷中道路的人很少。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_luoyang_historical_001",
+    "name": "洛阳",
+    "type": "town",
+    "description": "东汉旧都，三国乱世中仍是天下名义中心之一。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      760,
+      405
+    ],
+    "visible": true,
+    "discovery_radius": 180,
+    "sort_order": 101,
+    "households": 1200,
+    "market_gold": 6200,
+    "garrison": 600,
+    "grain": 3200,
+    "detail": {
+      "terrain": "伊洛平原",
+      "specialty": [
+        "纸",
+        "陶器",
+        "环首刀",
+        "古卷"
+      ],
+      "public_order": "动荡",
+      "build_power": 210,
+      "note": "洛阳连接关中、河北与中原，是三国历史事件和王国外交的关键节点。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "汉末中原",
+    "owner_family_id": "",
+    "nearby_town_id": "town_luoyang_historical_001",
+    "market_goods": {
+      "grain": 700,
+      "wheat": 420,
+      "paper": 120,
+      "ceramic": 80,
+      "iron_sword": 16,
+      "ancient_scroll": 1
+    },
+    "prices": {},
+    "auction_goods": {
+      "ancient_scroll": 1,
+      "spirit_jade": 1
+    },
+    "auction_prices": {
+      "ancient_scroll": 560,
+      "spirit_jade": 420
+    },
+    "roads": [
+      {
+        "to": "town_changan_historical_001",
+        "speed_bonus": 1.2
+      },
+      {
+        "to": "town_xuchang_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "town_ye_historical_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "旧都",
+      "中原",
+      "魏地",
+      "历史地名"
+    ],
+    "history": "洛阳是东汉旧都，虽经兵火，仍保留天子旧制、宫阙残影和中原士族网络。",
+    "historical_npcs": [
+      "npc_historical_caocao_001",
+      "npc_historical_liubei_001"
+    ],
+    "story_hooks": [
+      "旧都声望",
+      "朝廷名义",
+      "中原商路和古卷拍卖"
+    ],
+    "image_notes": "当前使用通用城镇背景，后续应补旧都宫阙、残城和中原市集专属图。",
+    "text_background": "洛阳。东汉旧都，三国乱世中仍是天下名义中心之一。 洛阳是东汉旧都，虽经兵火，仍保留天子旧制、宫阙残影和中原士族网络。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_changan_historical_001",
+    "name": "长安",
+    "type": "town",
+    "description": "关中重镇，控扼西北、汉中与洛阳之间的道路。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      555,
+      355
+    ],
+    "visible": true,
+    "discovery_radius": 180,
+    "sort_order": 102,
+    "households": 980,
+    "market_gold": 5200,
+    "garrison": 720,
+    "grain": 3600,
+    "detail": {
+      "terrain": "关中盆地",
+      "specialty": [
+        "粟米",
+        "马",
+        "皮甲",
+        "军粮包"
+      ],
+      "public_order": "中等",
+      "build_power": 190,
+      "note": "长安适合发展军粮、马具与关中商路，也是进入汉中的北部门户。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "关中",
+    "owner_family_id": "",
+    "nearby_town_id": "town_changan_historical_001",
+    "market_goods": {
+      "grain": 900,
+      "wheat": 260,
+      "horse": 8,
+      "leather": 80,
+      "leather_armor": 12,
+      "farm_tools": 20
+    },
+    "prices": {},
+    "auction_goods": {
+      "mount_qingcong": 1
+    },
+    "auction_prices": {
+      "mount_qingcong": 620
+    },
+    "roads": [
+      {
+        "to": "town_luoyang_historical_001",
+        "speed_bonus": 1.2
+      },
+      {
+        "to": "town_hanzhong_historical_001",
+        "speed_bonus": 1.1
+      },
+      {
+        "to": "village_wuzhangyuan_historical_001",
+        "speed_bonus": 1.3
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "关中",
+      "魏地",
+      "军粮",
+      "历史地名"
+    ],
+    "history": "长安控扼关中，是军粮、马匹和西北道路的核心节点。",
+    "historical_npcs": [
+      "npc_historical_caocao_001"
+    ],
+    "story_hooks": [
+      "关中军粮",
+      "马匹采购",
+      "汉中入口"
+    ],
+    "image_notes": "当前使用通用城镇背景，后续应补关中城墙、马市和粮仓专属图。",
+    "text_background": "长安。关中重镇，控扼西北、汉中与洛阳之间的道路。 长安控扼关中，是军粮、马匹和西北道路的核心节点。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_xuchang_historical_001",
+    "name": "许昌",
+    "type": "town",
+    "description": "汉末曹魏政治中心之一，近中原官道与粮区。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      820,
+      500
+    ],
+    "visible": true,
+    "discovery_radius": 180,
+    "sort_order": 103,
+    "households": 1050,
+    "market_gold": 5800,
+    "garrison": 680,
+    "grain": 4200,
+    "detail": {
+      "terrain": "颍川平原",
+      "specialty": [
+        "麦",
+        "纸",
+        "环首刀",
+        "护送契约"
+      ],
+      "public_order": "较稳",
+      "build_power": 220,
+      "note": "许昌适合作为中原政策、官府、军需和商队调度中心。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "曹魏中枢",
+    "owner_family_id": "",
+    "nearby_town_id": "town_xuchang_historical_001",
+    "market_goods": {
+      "grain": 760,
+      "wheat": 520,
+      "paper": 160,
+      "iron_sword": 20,
+      "short_bow": 10,
+      "escort_contract": 14
+    },
+    "prices": {},
+    "auction_goods": {
+      "ancient_scroll": 1
+    },
+    "auction_prices": {
+      "ancient_scroll": 520
+    },
+    "roads": [
+      {
+        "to": "town_luoyang_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "town_wancheng_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "village_guandu_historical_001",
+        "speed_bonus": 1.3
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "魏地",
+      "中原",
+      "政治中心",
+      "历史地名"
+    ],
+    "history": "许昌代表曹魏中枢的政治与军需调度能力，适合承接官府、政策和军械剧情。",
+    "historical_npcs": [
+      "npc_historical_caocao_001",
+      "npc_historical_xunyu_001"
+    ],
+    "story_hooks": [
+      "军械征用",
+      "政策卡",
+      "官府任务"
+    ],
+    "image_notes": "当前使用通用城镇背景，后续应补官署、军械库和中原粮区图。",
+    "text_background": "许昌。汉末曹魏政治中心之一，近中原官道与粮区。 许昌代表曹魏中枢的政治与军需调度能力，适合承接官府、政策和军械剧情。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_ye_historical_001",
+    "name": "邺",
+    "type": "town",
+    "description": "河北重镇，连接冀州、并州与中原。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      850,
+      225
+    ],
+    "visible": true,
+    "discovery_radius": 190,
+    "sort_order": 104,
+    "households": 1120,
+    "market_gold": 5600,
+    "garrison": 620,
+    "grain": 5000,
+    "detail": {
+      "terrain": "河北平原",
+      "specialty": [
+        "粟米",
+        "麦",
+        "马",
+        "短弓"
+      ],
+      "public_order": "中等",
+      "build_power": 200,
+      "note": "邺城代表河北粮仓与士族势力，是北方商路与兵源节点。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "河北",
+    "owner_family_id": "",
+    "nearby_town_id": "town_ye_historical_001",
+    "market_goods": {
+      "grain": 1100,
+      "wheat": 500,
+      "horse": 6,
+      "short_bow": 14,
+      "leather": 70
+    },
+    "prices": {},
+    "auction_goods": {
+      "mount_wuzhui": 1
+    },
+    "auction_prices": {
+      "mount_wuzhui": 1200
+    },
+    "roads": [
+      {
+        "to": "town_luoyang_historical_001",
+        "speed_bonus": 1.2
+      },
+      {
+        "to": "town_pingyuan_001",
+        "speed_bonus": 1.3
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "河北",
+      "魏地",
+      "粮仓",
+      "历史地名"
+    ],
+    "history": "邺城代表河北粮仓和士族势力，北方兵源和粮食都从这里牵动中原。",
+    "historical_npcs": [
+      "npc_historical_caocao_001"
+    ],
+    "story_hooks": [
+      "河北粮仓",
+      "北方兵源",
+      "士族外交"
+    ],
+    "image_notes": "当前使用通用城镇背景，后续应补河北平原和高城图。",
+    "text_background": "邺城。河北重镇，连接冀州、并州与中原。 邺城代表河北粮仓和士族势力，北方兵源和粮食都从这里牵动中原。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_wancheng_historical_001",
+    "name": "宛",
+    "type": "town",
+    "description": "南阳要地，北接中原，南通荆襄。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      735,
+      560
+    ],
+    "visible": true,
+    "discovery_radius": 170,
+    "sort_order": 105,
+    "households": 760,
+    "market_gold": 3900,
+    "garrison": 360,
+    "grain": 2500,
+    "detail": {
+      "terrain": "南阳盆地",
+      "specialty": [
+        "麦",
+        "麻",
+        "药材",
+        "护送契约"
+      ],
+      "public_order": "动荡",
+      "build_power": 140,
+      "note": "宛城是中原南下荆州的门户，适合触发战事、商路和家族争夺。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "南阳",
+    "owner_family_id": "",
+    "nearby_town_id": "town_wancheng_historical_001",
+    "market_goods": {
+      "grain": 480,
+      "wheat": 300,
+      "hemp": 110,
+      "herb": 100,
+      "escort_contract": 8
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_xuchang_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "town_xiangyang_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "village_bowangpo_historical_001",
+        "speed_bonus": 1.4
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "南阳",
+      "荆襄门户",
+      "历史地名"
+    ],
+    "history": "宛城是中原南下荆襄的门户，商队、兵灾和药材路线在这里交汇。",
+    "historical_npcs": [
+      "npc_historical_liubei_001"
+    ],
+    "story_hooks": [
+      "南阳药材",
+      "荆襄商道",
+      "战事风险"
+    ],
+    "image_notes": "当前使用通用城镇背景，后续应补南阳盆地、商路关口图。",
+    "text_background": "宛城。南阳要地，北接中原，南通荆襄。 宛城是中原南下荆襄的门户，商队、兵灾和药材路线在这里交汇。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_xiangyang_historical_001",
+    "name": "襄阳",
+    "type": "town",
+    "description": "荆襄重镇，控汉水与南北交通。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      755,
+      640
+    ],
+    "visible": true,
+    "discovery_radius": 180,
+    "sort_order": 106,
+    "households": 900,
+    "market_gold": 4700,
+    "garrison": 520,
+    "grain": 3300,
+    "detail": {
+      "terrain": "汉水城防",
+      "specialty": [
+        "稻米",
+        "纸",
+        "木材",
+        "短弓"
+      ],
+      "public_order": "较稳",
+      "build_power": 180,
+      "note": "襄阳是荆州北部门户，适合发展弓作坊、纸业和水陆联运。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "荆襄",
+    "owner_family_id": "",
+    "nearby_town_id": "town_xiangyang_historical_001",
+    "market_goods": {
+      "rice": 460,
+      "paper": 100,
+      "timber": 180,
+      "short_bow": 16,
+      "river_freight_token": 10
+    },
+    "prices": {},
+    "auction_goods": {
+      "ancient_scroll": 1
+    },
+    "auction_prices": {
+      "ancient_scroll": 500
+    },
+    "roads": [
+      {
+        "to": "town_wancheng_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "town_jiangling_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "village_longzhong_historical_001",
+        "speed_bonus": 1.6
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "荆襄",
+      "水陆枢纽",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：襄阳以城墙、市集、官署和道路为主视觉，地貌参考汉水城防。后续可替换为专属城镇背景图。",
+    "text_background": "襄阳。荆襄重镇，控汉水与南北交通。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_jiangling_historical_001",
+    "name": "江陵",
+    "type": "town",
+    "description": "荆州治所之一，扼守长江中游。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      820,
+      710
+    ],
+    "visible": true,
+    "discovery_radius": 180,
+    "sort_order": 107,
+    "households": 860,
+    "market_gold": 4300,
+    "garrison": 440,
+    "grain": 3600,
+    "detail": {
+      "terrain": "长江中游",
+      "specialty": [
+        "稻米",
+        "木材",
+        "水运契票",
+        "陶器"
+      ],
+      "public_order": "中等",
+      "build_power": 160,
+      "note": "江陵连接巴蜀、荆南与江东，是长江商路和战争转运点。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "荆州",
+    "owner_family_id": "",
+    "nearby_town_id": "town_jiangling_historical_001",
+    "market_goods": {
+      "rice": 520,
+      "timber": 200,
+      "river_freight_token": 16,
+      "ceramic": 60,
+      "grain": 380
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_xiangyang_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "town_wuchang_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "village_yiling_historical_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "荆州",
+      "长江",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：江陵以城墙、市集、官署和道路为主视觉，地貌参考长江中游。后续可替换为专属城镇背景图。",
+    "text_background": "江陵。荆州治所之一，扼守长江中游。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_chengdu_historical_001",
+    "name": "成都",
+    "type": "town",
+    "description": "益州核心城镇，巴蜀盆地富庶之地。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      480,
+      690
+    ],
+    "visible": true,
+    "discovery_radius": 200,
+    "sort_order": 108,
+    "households": 1180,
+    "market_gold": 6500,
+    "garrison": 560,
+    "grain": 6200,
+    "detail": {
+      "terrain": "成都平原",
+      "specialty": [
+        "稻米",
+        "蜀锦",
+        "茶",
+        "金疮药"
+      ],
+      "public_order": "较稳",
+      "build_power": 220,
+      "note": "成都是巴蜀经济与政治中心，适合做蜀地政策、粮仓和高级轻工业节点。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "蜀地",
+    "owner_family_id": "",
+    "nearby_town_id": "town_chengdu_historical_001",
+    "market_goods": {
+      "rice": 1000,
+      "grain": 800,
+      "tea": 180,
+      "raw_silk": 120,
+      "silk_cloth": 36,
+      "wound_medicine": 30
+    },
+    "prices": {},
+    "auction_goods": {
+      "spirit_jade": 1,
+      "mount_spirit_deer": 1
+    },
+    "auction_prices": {
+      "spirit_jade": 460,
+      "mount_spirit_deer": 1280
+    },
+    "roads": [
+      {
+        "to": "town_hanzhong_historical_001",
+        "speed_bonus": 1.1
+      },
+      {
+        "to": "village_dingjunshan_historical_001",
+        "speed_bonus": 1.1
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "蜀地",
+      "粮仓",
+      "丝茶",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：成都以城墙、市集、官署和道路为主视觉，地貌参考成都平原。后续可替换为专属城镇背景图。",
+    "text_background": "成都。益州核心城镇，巴蜀盆地富庶之地。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_hanzhong_historical_001",
+    "name": "汉中",
+    "type": "town",
+    "description": "秦岭与巴蜀之间的山地门户。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      560,
+      570
+    ],
+    "visible": true,
+    "discovery_radius": 170,
+    "sort_order": 109,
+    "households": 620,
+    "market_gold": 3200,
+    "garrison": 420,
+    "grain": 2400,
+    "detail": {
+      "terrain": "山地关隘",
+      "specialty": [
+        "木材",
+        "草药",
+        "马具",
+        "护送契约"
+      ],
+      "public_order": "偏低",
+      "build_power": 110,
+      "note": "汉中是蜀地北伐与关中防线的关键节点，商路收益高但风险也高。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "汉中",
+    "owner_family_id": "",
+    "nearby_town_id": "town_hanzhong_historical_001",
+    "market_goods": {
+      "timber": 220,
+      "herb": 140,
+      "leather": 60,
+      "escort_contract": 12,
+      "grain": 320
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_changan_historical_001",
+        "speed_bonus": 1.1
+      },
+      {
+        "to": "town_chengdu_historical_001",
+        "speed_bonus": 1.1
+      },
+      {
+        "to": "village_dingjunshan_historical_001",
+        "speed_bonus": 1.5
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "蜀地",
+      "山地关隘",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：汉中以城墙、市集、官署和道路为主视觉，地貌参考山地关隘。后续可替换为专属城镇背景图。",
+    "text_background": "汉中。秦岭与巴蜀之间的山地门户。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_jianye_historical_001",
+    "name": "建业",
+    "type": "town",
+    "description": "江东核心城镇，孙吴政权的重要中心。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      1135,
+      720
+    ],
+    "visible": true,
+    "discovery_radius": 190,
+    "sort_order": 110,
+    "households": 1040,
+    "market_gold": 6100,
+    "garrison": 520,
+    "grain": 4600,
+    "detail": {
+      "terrain": "长江下游",
+      "specialty": [
+        "稻米",
+        "水运契票",
+        "绢帛",
+        "纸"
+      ],
+      "public_order": "较稳",
+      "build_power": 210,
+      "note": "建业是江东政治、军需和水运的核心，适合发展贸易协定和水军相关政策。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "江东",
+    "owner_family_id": "",
+    "nearby_town_id": "town_jianye_historical_001",
+    "market_goods": {
+      "rice": 880,
+      "river_freight_token": 24,
+      "raw_silk": 100,
+      "silk_cloth": 28,
+      "paper": 130
+    },
+    "prices": {},
+    "auction_goods": {
+      "ancient_scroll": 1
+    },
+    "auction_prices": {
+      "ancient_scroll": 520
+    },
+    "roads": [
+      {
+        "to": "town_hefei_historical_001",
+        "speed_bonus": 1.2
+      },
+      {
+        "to": "town_wuchang_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "town_kuaiji_historical_001",
+        "speed_bonus": 1.4
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "吴地",
+      "江东",
+      "水运",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：建业以城墙、市集、官署和道路为主视觉，地貌参考长江下游。后续可替换为专属城镇背景图。",
+    "text_background": "建业。江东核心城镇，孙吴政权的重要中心。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_wuchang_historical_001",
+    "name": "武昌",
+    "type": "town",
+    "description": "长江中游江东重镇，连接荆州与建业。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      900,
+      720
+    ],
+    "visible": true,
+    "discovery_radius": 170,
+    "sort_order": 111,
+    "households": 760,
+    "market_gold": 4100,
+    "garrison": 380,
+    "grain": 3300,
+    "detail": {
+      "terrain": "江湖水网",
+      "specialty": [
+        "稻米",
+        "木材",
+        "水运契票",
+        "茶"
+      ],
+      "public_order": "中等",
+      "build_power": 150,
+      "note": "武昌适合承接荆州与江东货流，是赤壁、江陵和建业之间的中继市场。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "江东",
+    "owner_family_id": "",
+    "nearby_town_id": "town_wuchang_historical_001",
+    "market_goods": {
+      "rice": 620,
+      "timber": 150,
+      "river_freight_token": 18,
+      "tea": 100
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_jiangling_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "town_jianye_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "village_chibi_historical_001",
+        "speed_bonus": 1.4
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "吴地",
+      "长江",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：武昌以城墙、市集、官署和道路为主视觉，地貌参考江湖水网。后续可替换为专属城镇背景图。",
+    "text_background": "武昌。长江中游江东重镇，连接荆州与建业。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_hefei_historical_001",
+    "name": "合肥",
+    "type": "town",
+    "description": "淮南军事要地，魏吴对峙的重要前线。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      1020,
+      610
+    ],
+    "visible": true,
+    "discovery_radius": 170,
+    "sort_order": 112,
+    "households": 680,
+    "market_gold": 3600,
+    "garrison": 620,
+    "grain": 2400,
+    "detail": {
+      "terrain": "淮南水陆交界",
+      "specialty": [
+        "军粮包",
+        "环首刀",
+        "皮甲",
+        "护送契约"
+      ],
+      "public_order": "紧张",
+      "build_power": 130,
+      "note": "合肥适合触发军需管制、王国战争和商队风险事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "淮南前线",
+    "owner_family_id": "",
+    "nearby_town_id": "town_hefei_historical_001",
+    "market_goods": {
+      "grain": 420,
+      "iron_sword": 18,
+      "leather_armor": 16,
+      "escort_contract": 18,
+      "wound_medicine": 18
+    },
+    "prices": {},
+    "auction_goods": {
+      "war_horse": 1
+    },
+    "auction_prices": {
+      "war_horse": 820
+    },
+    "roads": [
+      {
+        "to": "town_shouchun_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "town_jianye_historical_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "魏吴前线",
+      "军需",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：合肥以城墙、市集、官署和道路为主视觉，地貌参考淮南水陆交界。后续可替换为专属城镇背景图。",
+    "text_background": "合肥。淮南军事要地，魏吴对峙的重要前线。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_shouchun_historical_001",
+    "name": "寿春",
+    "type": "town",
+    "description": "淮南大城，连接中原、江淮和江东。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      960,
+      560
+    ],
+    "visible": true,
+    "discovery_radius": 170,
+    "sort_order": 113,
+    "households": 820,
+    "market_gold": 4400,
+    "garrison": 480,
+    "grain": 3100,
+    "detail": {
+      "terrain": "江淮平原",
+      "specialty": [
+        "稻米",
+        "盐",
+        "陶器",
+        "护送契约"
+      ],
+      "public_order": "中等",
+      "build_power": 150,
+      "note": "寿春是江淮贸易和前线财政的重要城市，可承接禁运、走私和王国交易事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "淮南",
+    "owner_family_id": "",
+    "nearby_town_id": "town_shouchun_historical_001",
+    "market_goods": {
+      "rice": 520,
+      "salt": 160,
+      "ceramic": 70,
+      "escort_contract": 12,
+      "grain": 360
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_hefei_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "town_xuchang_historical_001",
+        "speed_bonus": 1.1
+      },
+      {
+        "to": "town_xiapi_historical_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "淮南",
+      "江淮",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：寿春以城墙、市集、官署和道路为主视觉，地貌参考江淮平原。后续可替换为专属城镇背景图。",
+    "text_background": "寿春。淮南大城，连接中原、江淮和江东。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_xiapi_historical_001",
+    "name": "下邳",
+    "type": "town",
+    "description": "徐州重镇，连接山东、淮南与中原。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      1085,
+      480
+    ],
+    "visible": true,
+    "discovery_radius": 170,
+    "sort_order": 114,
+    "households": 760,
+    "market_gold": 3900,
+    "garrison": 360,
+    "grain": 3000,
+    "detail": {
+      "terrain": "徐州水陆道",
+      "specialty": [
+        "麦",
+        "盐",
+        "皮革",
+        "短弓"
+      ],
+      "public_order": "动荡",
+      "build_power": 130,
+      "note": "下邳适合连接吕布、徐州和淮南事件，也能作为北方商队南下节点。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "徐州",
+    "owner_family_id": "",
+    "nearby_town_id": "town_xiapi_historical_001",
+    "market_goods": {
+      "wheat": 420,
+      "salt": 120,
+      "leather": 70,
+      "short_bow": 10,
+      "grain": 430
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_shouchun_historical_001",
+        "speed_bonus": 1.2
+      },
+      {
+        "to": "town_ye_historical_001",
+        "speed_bonus": 1.1
+      },
+      {
+        "to": "village_xiaopei_historical_001",
+        "speed_bonus": 1.4
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "徐州",
+      "江淮门户",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：下邳以城墙、市集、官署和道路为主视觉，地貌参考徐州水陆道。后续可替换为专属城镇背景图。",
+    "text_background": "下邳。徐州重镇，连接山东、淮南与中原。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "town_kuaiji_historical_001",
+    "name": "会稽",
+    "type": "town",
+    "description": "江东南部大郡，山海资源丰富。",
+    "background": "res://assets/scenes/town_background.png",
+    "icon": "res://assets/locations/town_icon.png",
+    "position": [
+      1260,
+      785
+    ],
+    "visible": true,
+    "discovery_radius": 170,
+    "sort_order": 115,
+    "households": 720,
+    "market_gold": 3800,
+    "garrison": 260,
+    "grain": 2800,
+    "detail": {
+      "terrain": "东南山海",
+      "specialty": [
+        "茶",
+        "盐",
+        "生丝",
+        "草药"
+      ],
+      "public_order": "较稳",
+      "build_power": 130,
+      "note": "会稽为江东南部资源区，适合扩展盐茶丝药和海贸走私事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "江东",
+    "owner_family_id": "",
+    "nearby_town_id": "town_kuaiji_historical_001",
+    "market_goods": {
+      "tea": 160,
+      "salt": 180,
+      "raw_silk": 80,
+      "herb": 120,
+      "rice": 420
+    },
+    "prices": {},
+    "auction_goods": {
+      "pet_crane_chick": 1
+    },
+    "auction_prices": {
+      "pet_crane_chick": 260
+    },
+    "roads": [
+      {
+        "to": "town_jianye_historical_001",
+        "speed_bonus": 1.4
+      }
+    ],
+    "tags": [
+      "历史城镇",
+      "吴地",
+      "东南",
+      "山海",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：会稽以城墙、市集、官署和道路为主视觉，地貌参考东南山海。后续可替换为专属城镇背景图。",
+    "text_background": "会稽。江东南部大郡，山海资源丰富。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_longzhong_historical_001",
+    "name": "隆中",
+    "type": "village",
+    "description": "襄阳附近山间聚落，后续可作为谋士、隐居和情报事件地点。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      720,
+      670
+    ],
+    "visible": false,
+    "discovery_radius": 140,
+    "sort_order": 151,
+    "households": 120,
+    "market_gold": 260,
+    "garrison": 8,
+    "grain": 380,
+    "detail": {
+      "terrain": "山间田庐",
+      "specialty": [
+        "草药",
+        "纸",
+        "茶"
+      ],
+      "public_order": "清静",
+      "build_power": 36,
+      "note": "隆中用于承载卧龙、策论和管家AI谋略蓝图类事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "荆襄",
+    "owner_family_id": "",
+    "nearby_town_id": "town_xiangyang_historical_001",
+    "market_goods": {
+      "herb": 40,
+      "paper": 18,
+      "tea": 24,
+      "grain": 120
+    },
+    "prices": {},
+    "auction_goods": {
+      "ancient_scroll": 1
+    },
+    "auction_prices": {
+      "ancient_scroll": 520
+    },
+    "roads": [
+      {
+        "to": "town_xiangyang_historical_001",
+        "speed_bonus": 1.6
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "隐居",
+      "荆襄",
+      "谋略",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：隆中以村舍、田垄、山路和地方特产为主视觉，地貌参考山间田庐。后续可替换为专属村庄背景图。",
+    "text_background": "隆中。襄阳附近山间聚落，后续可作为谋士、隐居和情报事件地点。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_guandu_historical_001",
+    "name": "官渡",
+    "type": "village",
+    "description": "中原渡口与战场遗址，适合触发官渡之战和粮道事件。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      830,
+      430
+    ],
+    "visible": false,
+    "discovery_radius": 140,
+    "sort_order": 152,
+    "households": 160,
+    "market_gold": 320,
+    "garrison": 40,
+    "grain": 520,
+    "detail": {
+      "terrain": "黄河南岸渡口",
+      "specialty": [
+        "麦",
+        "护送契约",
+        "军粮包"
+      ],
+      "public_order": "紧张",
+      "build_power": 42,
+      "note": "官渡用于粮草、商队被劫、战场军需和历史强制事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "中原",
+    "owner_family_id": "",
+    "nearby_town_id": "town_xuchang_historical_001",
+    "market_goods": {
+      "wheat": 120,
+      "escort_contract": 6,
+      "grain": 180,
+      "wound_medicine": 8
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_xuchang_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "town_ye_historical_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "战场",
+      "官渡之战",
+      "粮道",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：官渡以村舍、田垄、山路和地方特产为主视觉，地貌参考黄河南岸渡口。后续可替换为专属村庄背景图。",
+    "text_background": "官渡。中原渡口与战场遗址，适合触发官渡之战和粮道事件。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_chibi_historical_001",
+    "name": "赤壁",
+    "type": "village",
+    "description": "长江边渡口与战场遗址，后续承载赤壁之战和水军事件。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      900,
+      755
+    ],
+    "visible": false,
+    "discovery_radius": 140,
+    "sort_order": 153,
+    "households": 150,
+    "market_gold": 360,
+    "garrison": 35,
+    "grain": 420,
+    "detail": {
+      "terrain": "江岸渡口",
+      "specialty": [
+        "水运契票",
+        "木材",
+        "金疮药"
+      ],
+      "public_order": "紧张",
+      "build_power": 44,
+      "note": "赤壁用于水战、火攻、禁运和凡人觉醒度事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "长江中游",
+    "owner_family_id": "",
+    "nearby_town_id": "town_wuchang_historical_001",
+    "market_goods": {
+      "river_freight_token": 8,
+      "timber": 80,
+      "wound_medicine": 8,
+      "rice": 110
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_wuchang_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "town_jiangling_historical_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "战场",
+      "赤壁之战",
+      "长江",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：赤壁以村舍、田垄、山路和地方特产为主视觉，地貌参考江岸渡口。后续可替换为专属村庄背景图。",
+    "text_background": "赤壁。长江边渡口与战场遗址，后续承载赤壁之战和水军事件。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_dingjunshan_historical_001",
+    "name": "定军山",
+    "type": "village",
+    "description": "汉中山地要冲，适合触发山地战和药材采集事件。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      575,
+      610
+    ],
+    "visible": false,
+    "discovery_radius": 130,
+    "sort_order": 154,
+    "households": 110,
+    "market_gold": 240,
+    "garrison": 45,
+    "grain": 260,
+    "detail": {
+      "terrain": "山地关隘",
+      "specialty": [
+        "草药",
+        "木材",
+        "护送契约"
+      ],
+      "public_order": "偏低",
+      "build_power": 32,
+      "note": "定军山用于汉中战事、山路商队风险和稀有草药探索。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "汉中",
+    "owner_family_id": "",
+    "nearby_town_id": "town_hanzhong_historical_001",
+    "market_goods": {
+      "herb": 70,
+      "timber": 90,
+      "escort_contract": 6,
+      "grain": 80
+    },
+    "prices": {},
+    "auction_goods": {
+      "pet_green_fox": 1
+    },
+    "auction_prices": {
+      "pet_green_fox": 420
+    },
+    "roads": [
+      {
+        "to": "town_hanzhong_historical_001",
+        "speed_bonus": 1.5
+      },
+      {
+        "to": "town_chengdu_historical_001",
+        "speed_bonus": 1.1
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "战场",
+      "山地",
+      "草药",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：定军山以村舍、田垄、山路和地方特产为主视觉，地貌参考山地关隘。后续可替换为专属村庄背景图。",
+    "text_background": "定军山。汉中山地要冲，适合触发山地战和药材采集事件。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_wuzhangyuan_historical_001",
+    "name": "五丈原",
+    "type": "village",
+    "description": "关中西南的原野与军屯节点，适合后续北伐事件。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      530,
+      430
+    ],
+    "visible": false,
+    "discovery_radius": 130,
+    "sort_order": 155,
+    "households": 140,
+    "market_gold": 280,
+    "garrison": 55,
+    "grain": 460,
+    "detail": {
+      "terrain": "关中原野",
+      "specialty": [
+        "粟米",
+        "马",
+        "军粮"
+      ],
+      "public_order": "紧张",
+      "build_power": 40,
+      "note": "五丈原用于北伐、军屯、粮草和天命事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "关中",
+    "owner_family_id": "",
+    "nearby_town_id": "town_changan_historical_001",
+    "market_goods": {
+      "grain": 180,
+      "horse": 1,
+      "wheat": 80,
+      "leather": 18
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_changan_historical_001",
+        "speed_bonus": 1.3
+      },
+      {
+        "to": "town_hanzhong_historical_001",
+        "speed_bonus": 1.1
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "战场",
+      "北伐",
+      "军屯",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：五丈原以村舍、田垄、山路和地方特产为主视觉，地貌参考关中原野。后续可替换为专属村庄背景图。",
+    "text_background": "五丈原。关中西南的原野与军屯节点，适合后续北伐事件。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_bowangpo_historical_001",
+    "name": "博望坡",
+    "type": "village",
+    "description": "南阳南部道路节点，连接宛城与襄阳。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      755,
+      585
+    ],
+    "visible": false,
+    "discovery_radius": 130,
+    "sort_order": 156,
+    "households": 130,
+    "market_gold": 250,
+    "garrison": 18,
+    "grain": 320,
+    "detail": {
+      "terrain": "丘陵官道",
+      "specialty": [
+        "木材",
+        "草药",
+        "护送契约"
+      ],
+      "public_order": "偏低",
+      "build_power": 34,
+      "note": "博望坡适合伏击、火攻和商队护送事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "南阳",
+    "owner_family_id": "",
+    "nearby_town_id": "town_wancheng_historical_001",
+    "market_goods": {
+      "timber": 70,
+      "herb": 40,
+      "escort_contract": 5,
+      "grain": 100
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_wancheng_historical_001",
+        "speed_bonus": 1.4
+      },
+      {
+        "to": "town_xiangyang_historical_001",
+        "speed_bonus": 1.3
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "伏击",
+      "南阳",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：博望坡以村舍、田垄、山路和地方特产为主视觉，地貌参考丘陵官道。后续可替换为专属村庄背景图。",
+    "text_background": "博望坡。南阳南部道路节点，连接宛城与襄阳。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_xiaopei_historical_001",
+    "name": "小沛",
+    "type": "village",
+    "description": "徐州附近城邑，适合承载刘备早期流离和徐州事件。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      1055,
+      510
+    ],
+    "visible": false,
+    "discovery_radius": 130,
+    "sort_order": 157,
+    "households": 190,
+    "market_gold": 340,
+    "garrison": 25,
+    "grain": 520,
+    "detail": {
+      "terrain": "徐州田邑",
+      "specialty": [
+        "麦",
+        "皮革",
+        "护送契约"
+      ],
+      "public_order": "动荡",
+      "build_power": 42,
+      "note": "小沛用于徐州家族、过户、招揽和流亡事件。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "徐州",
+    "owner_family_id": "",
+    "nearby_town_id": "town_xiapi_historical_001",
+    "market_goods": {
+      "wheat": 140,
+      "leather": 35,
+      "escort_contract": 5,
+      "grain": 160
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_xiapi_historical_001",
+        "speed_bonus": 1.4
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "徐州",
+      "流亡",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：小沛以村舍、田垄、山路和地方特产为主视觉，地貌参考徐州田邑。后续可替换为专属村庄背景图。",
+    "text_background": "小沛。徐州附近城邑，适合承载刘备早期流离和徐州事件。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_maicheng_historical_001",
+    "name": "麦城",
+    "type": "village",
+    "description": "荆州南部道路节点，适合承载荆州失守和家族危机事件。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      835,
+      670
+    ],
+    "visible": false,
+    "discovery_radius": 130,
+    "sort_order": 158,
+    "households": 150,
+    "market_gold": 260,
+    "garrison": 26,
+    "grain": 360,
+    "detail": {
+      "terrain": "江汉道路",
+      "specialty": [
+        "稻米",
+        "木材",
+        "金疮药"
+      ],
+      "public_order": "紧张",
+      "build_power": 36,
+      "note": "麦城适合触发荆州危局、商队断路和高风险护送。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "荆州",
+    "owner_family_id": "",
+    "nearby_town_id": "town_jiangling_historical_001",
+    "market_goods": {
+      "rice": 130,
+      "timber": 60,
+      "wound_medicine": 6,
+      "grain": 100
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_jiangling_historical_001",
+        "speed_bonus": 1.2
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "荆州",
+      "危局",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：麦城以村舍、田垄、山路和地方特产为主视觉，地貌参考江汉道路。后续可替换为专属村庄背景图。",
+    "text_background": "麦城。荆州南部道路节点，适合承载荆州失守和家族危机事件。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  },
+  {
+    "id": "village_yiling_historical_001",
+    "name": "夷陵",
+    "type": "village",
+    "description": "三峡东口与长江要地，适合承载夷陵战役和水陆商路事件。",
+    "background": "res://assets/scenes/village_background.png",
+    "icon": "res://assets/locations/village_icon.png",
+    "position": [
+      760,
+      720
+    ],
+    "visible": false,
+    "discovery_radius": 130,
+    "sort_order": 159,
+    "households": 170,
+    "market_gold": 300,
+    "garrison": 38,
+    "grain": 420,
+    "detail": {
+      "terrain": "江峡要道",
+      "specialty": [
+        "木材",
+        "草药",
+        "水运契票"
+      ],
+      "public_order": "偏低",
+      "build_power": 38,
+      "note": "夷陵用于长江峡道、火攻、战后恢复和商队风险。"
+    },
+    "kingdom_id": "",
+    "kingdom_name": "荆州西口",
+    "owner_family_id": "",
+    "nearby_town_id": "town_jiangling_historical_001",
+    "market_goods": {
+      "timber": 120,
+      "herb": 50,
+      "river_freight_token": 5,
+      "grain": 110
+    },
+    "prices": {},
+    "auction_goods": {},
+    "auction_prices": {},
+    "roads": [
+      {
+        "to": "town_jiangling_historical_001",
+        "speed_bonus": 1.2
+      },
+      {
+        "to": "town_chengdu_historical_001",
+        "speed_bonus": 1.0
+      }
+    ],
+    "tags": [
+      "历史村落",
+      "夷陵",
+      "长江",
+      "战场",
+      "历史地名"
+    ],
+    "image_notes": "文字背景：夷陵以村舍、田垄、山路和地方特产为主视觉，地貌参考江峡要道。后续可替换为专属村庄背景图。",
+    "text_background": "夷陵。三峡东口与长江要地，适合承载夷陵战役和水陆商路事件。",
+    "map_note": "已按1672×941三国大地图底图重新落点：城镇贴合中原、河北、关中、荆州、益州、江东等视觉区域，村庄围绕所属城镇分布。"
+  }
+]

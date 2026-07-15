@@ -1,0 +1,33 @@
+{
+  "system_id": "location",
+  "feature_id": "stay",
+  "full_id": "location.stay",
+  "id": "location.stay",
+  "system": "location",
+  "feature": "stay",
+  "name": "地点停留",
+  "description": "从地点小场景开始停留，回到大地图后时间继续流逝，并在地点标记旁显示停止停留。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "minimum",
+  "command_only": true,
+  "page_id": "feature_stub",
+  "route": "location.stay",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "entry_sources": ["location.scene", "location.stay_card"],
+  "service_files": ["res://scripts/location/location_stay_service.gd"],
+  "ui_files": [
+    "res://scripts/ui/pages/location_scene_page.gd",
+    "res://scripts/ui/controllers/main_map_controller.gd"
+  ],
+  "design_doc": "res://data/foundation/features/location/stay/DESIGN.md",
+  "acceptance_criteria": [
+    "地点小场景停留卡片能开始停留",
+    "开始后回到大地图并让时间流逝",
+    "停留地点旁显示停止停留按钮",
+    "点击停止停留后状态清除"
+  ],
+  "display_name": "地点停留"
+}

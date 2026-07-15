@@ -1,0 +1,44 @@
+{
+  "system_id": "kingdom",
+  "feature_id": "official_caravan",
+  "full_id": "kingdom.official_caravan",
+  "name": "王国官商",
+  "category": "王国系统",
+  "summary": "从王国系统进入官商管理。",
+  "description": "王国官商入口归 Kingdom，底层商队逻辑复用 Economy 商队页面。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "partial",
+  "page_id": "caravan",
+  "route": "kingdom.official_caravan",
+  "required_context": [
+    "kingdom_id"
+  ],
+  "permission_rule": "",
+  "entry_sources": [
+    "kingdom.info"
+  ],
+  "service_files": [
+    "res://scripts/economy/caravan/caravan_service.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/caravan_page.gd",
+    "res://scenes/ui/pages/caravan_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/kingdom/official_caravan/DESIGN.md",
+  "player_help": {
+    "how_to_open": "进入王国页面后打开官商入口。",
+    "what_it_does": "查看王国官商商队。",
+    "requirements": [
+      "需要 kingdom_id"
+    ]
+  },
+  "acceptance_criteria": [
+    "缺少 kingdom_id 时进入 FeatureStub",
+    "page_id 已注册",
+    "概念百科能显示"
+  ],
+  "display_name": "王国官商"
+}

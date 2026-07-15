@@ -1,0 +1,40 @@
+{
+  "system_id": "military",
+  "feature_id": "soldier_recruit",
+  "full_id": "military.soldier_recruit",
+  "name": "士兵招募",
+  "category": "军事系统",
+  "summary": "进入士兵招募相关界面或兜底信息。",
+  "description": "用于从军事系统入口进入士兵招募流程，当前复用军事调动页面承接上下文。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "partial",
+  "page_id": "military_transfer",
+  "route": "military.soldier_recruit",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "intel.soldier_recruit"
+  ],
+  "service_files": [
+    "res://scripts/military/soldiers/soldier_roster_service.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/military_transfer_page.gd",
+    "res://scenes/ui/pages/military_transfer_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/military/soldier_recruit/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从情报页或军事入口选择士兵招募。",
+    "what_it_does": "查看并进入士兵招募相关操作。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "route 已登记",
+    "可通过 Foundation 打开",
+    "缺少后续业务时不无响应"
+  ],
+  "display_name": "士兵招募"
+}

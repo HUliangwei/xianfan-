@@ -1,0 +1,1748 @@
+[
+  {
+    "id": "npc_steward_xu_001",
+    "name": "许伯",
+    "role": "家族管家",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_player_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 56,
+    "gender": "男",
+    "character_sprite_id": "elder_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/steward-xu/prop.png",
+    "model": "res://assets/models2d/characters/extracted/steward-xu/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_steward_xu_001/prop.png",
+    "residence": "平原城·许氏家宅管家室",
+    "biography": "许氏旧仆，擅长账册、产业与风险判断。",
+    "personality": [
+      "谨慎",
+      "务实",
+      "忠诚"
+    ],
+    "goals": [
+      "维持家族现金流"
+    ],
+    "relation_to_player": 75,
+    "stats": {
+      "martial": 22,
+      "wisdom": 71,
+      "cultivation": 0,
+      "command": 35,
+      "charm": 48
+    },
+    "dialogue": [
+      "家主，乱世做事先看粮，再看钱。",
+      "若要兴家，先立一份稳产业。"
+    ],
+    "dialogue_options": [
+      "请你评估家族产业",
+      "谈谈平原局势",
+      "以后再说"
+    ],
+    "tags": [
+      "管家",
+      "产业建议"
+    ],
+    "story_background": "许伯是家族管家，常驻或活动于平原城·许氏家宅管家室。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "book",
+      "paper",
+      "spirit_jade"
+    ],
+    "gift_dislikes": [
+      "wine"
+    ]
+  },
+  {
+    "id": "npc_merchant_lu_001",
+    "name": "陆承",
+    "role": "行商",
+    "location_id": "town_pingyuan_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 34,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/merchant-lu/prop.png",
+    "model": "res://assets/models2d/characters/extracted/merchant-lu/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_merchant_lu_001/prop.png",
+    "residence": "平原城·南市客舍",
+    "biography": "常年往返平原与青溪，熟悉商路风险。",
+    "personality": [
+      "圆滑",
+      "精明"
+    ],
+    "goals": [
+      "扩大商路"
+    ],
+    "relation_to_player": 10,
+    "stats": {
+      "martial": 28,
+      "wisdom": 66,
+      "cultivation": 0,
+      "command": 32,
+      "charm": 61
+    },
+    "dialogue": [
+      "做生意最怕路不太平。",
+      "你若有护卫，我倒有几条商路可谈。"
+    ],
+    "dialogue_options": [
+      "询问商路",
+      "请他介绍生意",
+      "离开"
+    ],
+    "tags": [
+      "商人",
+      "流浪者",
+      "酒馆NPC"
+    ],
+    "story_background": "陆承是行商，常驻或活动于平原城·南市客舍。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "paper",
+      "trade_good",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "raw_material"
+    ]
+  },
+  {
+    "id": "npc_villager_lin_001",
+    "name": "林阿青",
+    "role": "青溪猎户",
+    "location_id": "village_qingxi_001",
+    "family_id": "family_common_heyang_001",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 28,
+    "gender": "男",
+    "character_sprite_id": "adult_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "青溪村·山脚猎户屋",
+    "biography": "熟悉青溪山道，曾在夜里看见山中异光。",
+    "personality": [
+      "直率",
+      "胆大"
+    ],
+    "goals": [
+      "保护村民"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 54,
+      "wisdom": 39,
+      "cultivation": 0,
+      "command": 25,
+      "charm": 42
+    },
+    "dialogue": [
+      "山里有些路，白天看着寻常，夜里就不一样了。"
+    ],
+    "dialogue_options": [
+      "询问异光",
+      "请他带路",
+      "离开"
+    ],
+    "tags": [
+      "猎户",
+      "灵脉线索"
+    ],
+    "story_background": "林阿青是青溪猎户，常驻或活动于青溪村·山脚猎户屋。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_villager_lin_001/prop.png",
+    "gift_likes": [
+      "armor",
+      "weapon",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "paper"
+    ]
+  },
+  {
+    "id": "npc_clerk_zheng_001",
+    "name": "郑主簿",
+    "role": "平原主簿",
+    "location_id": "town_pingyuan_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 42,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/clerk-zheng/prop.png",
+    "model": "res://assets/models2d/characters/extracted/clerk-zheng/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_clerk_zheng_001/prop.png",
+    "residence": "平原城·官署后院",
+    "biography": "地方主簿，关心税粮、治安与家族动向。",
+    "personality": [
+      "守规矩",
+      "谨慎"
+    ],
+    "goals": [
+      "维持地方秩序"
+    ],
+    "relation_to_player": 5,
+    "stats": {
+      "martial": 18,
+      "wisdom": 62,
+      "cultivation": 0,
+      "command": 45,
+      "charm": 50
+    },
+    "dialogue": [
+      "平原城不怕穷，就怕乱。",
+      "新兴家族若守规矩，官府自然看得见。"
+    ],
+    "dialogue_options": [
+      "询问官府任务",
+      "请求通融税粮",
+      "离开"
+    ],
+    "tags": [
+      "官府"
+    ],
+    "story_background": "郑主簿是平原主簿，常驻或活动于平原城·官署后院。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "book",
+      "paper",
+      "spirit_jade"
+    ],
+    "gift_dislikes": [
+      "wine"
+    ]
+  },
+  {
+    "id": "npc_mysterious_taoist_001",
+    "name": "青袍道人",
+    "role": "神秘散修",
+    "location_id": "village_qingxi_001",
+    "family_id": "",
+    "kingdom_id": "",
+    "age": 80,
+    "gender": "男",
+    "character_sprite_id": "elder_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/taoist-qingpao/prop.png",
+    "model": "res://assets/models2d/characters/extracted/taoist-qingpao/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_mysterious_taoist_001/prop.png",
+    "residence": "青溪村外·临时草庐",
+    "biography": "来历不明，似乎懂得修仙法门。",
+    "personality": [
+      "冷淡",
+      "观察入微"
+    ],
+    "goals": [
+      "观察灵脉变化"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 30,
+      "wisdom": 78,
+      "cultivation": 35,
+      "command": 20,
+      "charm": 44
+    },
+    "dialogue": [
+      "凡人问仙，多半先问错了问题。",
+      "你若只求富贵，莫要进山。"
+    ],
+    "dialogue_options": [
+      "询问修仙门路",
+      "奉上礼物",
+      "离开"
+    ],
+    "tags": [
+      "修仙线索",
+      "散修"
+    ],
+    "story_background": "青袍道人是神秘散修，常驻或活动于青溪村外·临时草庐。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_tavern_boss_pingyuan_001",
+    "name": "杜三娘",
+    "role": "酒馆老板",
+    "location_id": "town_pingyuan_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 37,
+    "gender": "女",
+    "character_sprite_id": "adult_female_1",
+    "portrait": "res://assets/models2d/characters/extracted/tavern-boss-du/prop.png",
+    "model": "res://assets/models2d/characters/extracted/tavern-boss-du/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_tavern_boss_pingyuan_001/prop.png",
+    "residence": "平原城·酒馆",
+    "biography": "平原城酒馆老板，消息灵通，知道谁缺钱、谁缺人、谁缺靠山。",
+    "personality": [
+      "爽利",
+      "会看人"
+    ],
+    "goals": [
+      "经营酒馆"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 20,
+      "wisdom": 58,
+      "cultivation": 0,
+      "command": 24,
+      "charm": 70
+    },
+    "dialogue": [
+      "客官是住宿，还是找点乐子？"
+    ],
+    "dialogue_options": [
+      "住宿",
+      "娱乐",
+      "打听消息"
+    ],
+    "tags": [
+      "酒馆老板"
+    ],
+    "story_background": "杜三娘是酒馆老板，常驻或活动于平原城·酒馆。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_wanderer_yue_001",
+    "name": "岳离",
+    "role": "流浪剑客",
+    "location_id": "town_pingyuan_001",
+    "family_id": "",
+    "kingdom_id": "",
+    "age": 26,
+    "gender": "女",
+    "character_sprite_id": "adult_female_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "无固定住宅",
+    "biography": "无家族流浪者，剑术不错，正在寻找能供她立足的地方。",
+    "personality": [
+      "孤傲",
+      "重承诺"
+    ],
+    "goals": [
+      "寻找容身之所"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 68,
+      "wisdom": 44,
+      "cultivation": 0,
+      "command": 30,
+      "charm": 55
+    },
+    "dialogue": [
+      "我不卖命，只认值得追随的人。"
+    ],
+    "dialogue_options": [
+      "邀请过户",
+      "切磋武力",
+      "离开"
+    ],
+    "tags": [
+      "流浪者",
+      "可过户"
+    ],
+    "story_background": "岳离是流浪剑客，常驻或活动于无固定住宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_wanderer_yue_001/prop.png",
+    "gift_likes": [
+      "armor",
+      "weapon",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "paper"
+    ]
+  },
+  {
+    "id": "npc_pingyuan_lord_001",
+    "name": "刘景",
+    "role": "平原国相",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_ruler_pingyuan_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 48,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "平原城·国相府",
+    "biography": "平原国实际掌权者，重视秩序与税粮。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 41,
+      "wisdom": 72,
+      "cultivation": 0,
+      "command": 76,
+      "charm": 64
+    },
+    "dialogue": [
+      "乱世守土，比开疆更难。"
+    ],
+    "dialogue_options": [
+      "拜见国相",
+      "询问王国政策",
+      "离开"
+    ],
+    "tags": [
+      "统治者"
+    ],
+    "story_background": "刘景是平原国相，常驻或活动于平原城·国相府。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_pingyuan_lord_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_pingyuan_madam_001",
+    "name": "韩夫人",
+    "role": "国相夫人",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_ruler_pingyuan_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 43,
+    "gender": "女",
+    "character_sprite_id": "adult_female_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "平原城·国相府",
+    "biography": "擅长家族内务和士族往来。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 12,
+      "wisdom": 65,
+      "cultivation": 0,
+      "command": 38,
+      "charm": 72
+    },
+    "dialogue": [
+      "家族兴衰，常在席间言笑。"
+    ],
+    "dialogue_options": [
+      "请教家族经营",
+      "赠礼",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "韩夫人是国相夫人，常驻或活动于平原城·国相府。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_pingyuan_madam_001/prop.png",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_pingyuan_child_001",
+    "name": "刘琰",
+    "role": "国相之子",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_ruler_pingyuan_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 19,
+    "gender": "男",
+    "character_sprite_id": "youth_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "平原城·国相府",
+    "biography": "年轻气盛，偏好军务。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 61,
+      "wisdom": 39,
+      "cultivation": 0,
+      "command": 55,
+      "charm": 45
+    },
+    "dialogue": [
+      "若天下不乱，男儿何处立功？"
+    ],
+    "dialogue_options": [
+      "切磋武力",
+      "谈论军务",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "刘琰是国相之子，常驻或活动于平原城·国相府。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_pingyuan_child_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_chen_head_001",
+    "name": "陈绍",
+    "role": "陈氏族长",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_common_pingyuan_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 24,
+    "gender": "男",
+    "character_sprite_id": "youth_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "平原城·陈氏宅院",
+    "biography": "平原旧族年轻族长，视玩家家族为竞争者。",
+    "relation_to_player": -20,
+    "stats": {
+      "martial": 49,
+      "wisdom": 46,
+      "cultivation": 0,
+      "command": 52,
+      "charm": 38
+    },
+    "dialogue": [
+      "平原城的生意，不是谁来都能分一杯羹。"
+    ],
+    "dialogue_options": [
+      "缓和关系",
+      "切磋智谋",
+      "离开"
+    ],
+    "tags": [
+      "竞争家族"
+    ],
+    "story_background": "陈绍是陈氏族长，常驻或活动于平原城·陈氏宅院。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_chen_head_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_chen_madam_001",
+    "name": "顾氏",
+    "role": "陈氏夫人",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_common_pingyuan_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 23,
+    "gender": "女",
+    "character_sprite_id": "youth_female_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "平原城·陈氏宅院",
+    "biography": "出身商户，熟悉布行账目。",
+    "relation_to_player": -5,
+    "stats": {
+      "martial": 10,
+      "wisdom": 57,
+      "cultivation": 0,
+      "command": 24,
+      "charm": 66
+    },
+    "dialogue": [
+      "生意场上，笑脸未必是真心。"
+    ],
+    "dialogue_options": [
+      "谈论布行",
+      "赠礼",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "顾氏是陈氏夫人，常驻或活动于平原城·陈氏宅院。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_chen_madam_001/prop.png",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_chen_child_001",
+    "name": "陈衡",
+    "role": "陈氏之子",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_common_pingyuan_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 6,
+    "gender": "男",
+    "character_sprite_id": "youth_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "平原城·陈氏宅院",
+    "biography": "陈氏幼子。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 3,
+      "wisdom": 8,
+      "cultivation": 0,
+      "command": 1,
+      "charm": 20
+    },
+    "dialogue": [
+      "父亲说外人都不可信。"
+    ],
+    "dialogue_options": [
+      "逗他说话",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "陈衡是陈氏之子，常驻或活动于平原城·陈氏宅院。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_chen_child_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_heyang_lord_001",
+    "name": "赵端",
+    "role": "河阳国主",
+    "location_id": "village_heyang_001",
+    "family_id": "family_ruler_heyang_001",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 50,
+    "gender": "男",
+    "character_sprite_id": "adult_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "河阳村·赵氏大宅",
+    "biography": "河阳统治者，重粮仓与水运。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 35,
+      "wisdom": 68,
+      "cultivation": 0,
+      "command": 61,
+      "charm": 59
+    },
+    "dialogue": [
+      "河阳有粮，便不惧乱世。"
+    ],
+    "dialogue_options": [
+      "拜见国主",
+      "询问粮价",
+      "离开"
+    ],
+    "tags": [
+      "统治者"
+    ],
+    "story_background": "赵端是河阳国主，常驻或活动于河阳村·赵氏大宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_heyang_lord_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_heyang_madam_001",
+    "name": "赵夫人",
+    "role": "河阳夫人",
+    "location_id": "village_heyang_001",
+    "family_id": "family_ruler_heyang_001",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 45,
+    "gender": "女",
+    "character_sprite_id": "adult_female_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "河阳村·赵氏大宅",
+    "biography": "掌管内库与粮曹事务。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 8,
+      "wisdom": 73,
+      "cultivation": 0,
+      "command": 42,
+      "charm": 62
+    },
+    "dialogue": [
+      "粮食比金子更懂人心。"
+    ],
+    "dialogue_options": [
+      "请教粮务",
+      "赠礼",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "赵夫人是河阳夫人，常驻或活动于河阳村·赵氏大宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_heyang_madam_001/prop.png",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_heyang_child_001",
+    "name": "赵瑛",
+    "role": "赵氏之女",
+    "location_id": "village_heyang_001",
+    "family_id": "family_ruler_heyang_001",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 18,
+    "gender": "女",
+    "character_sprite_id": "youth_female_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "河阳村·赵氏大宅",
+    "biography": "喜骑射，常巡视河岸。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 57,
+      "wisdom": 45,
+      "cultivation": 0,
+      "command": 48,
+      "charm": 58
+    },
+    "dialogue": [
+      "河岸风大，但能看见人心浮动。"
+    ],
+    "dialogue_options": [
+      "切磋武力",
+      "谈论河阳",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "赵瑛是赵氏之女，常驻或活动于河阳村·赵氏大宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_heyang_child_001/prop.png",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_lin_head_001",
+    "name": "林啸",
+    "role": "林氏族长",
+    "location_id": "village_qingxi_001",
+    "family_id": "family_common_heyang_001",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 41,
+    "gender": "男",
+    "character_sprite_id": "adult_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "青溪村·林氏宅",
+    "biography": "山村族长，熟悉山林与草药。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 47,
+      "wisdom": 52,
+      "cultivation": 0,
+      "command": 40,
+      "charm": 49
+    },
+    "dialogue": [
+      "青溪村穷，但山不会骗人。"
+    ],
+    "dialogue_options": [
+      "询问草药",
+      "询问山路",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "林啸是林氏族长，常驻或活动于青溪村·林氏宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_lin_head_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_lin_madam_001",
+    "name": "林夫人",
+    "role": "林氏夫人",
+    "location_id": "village_qingxi_001",
+    "family_id": "family_common_heyang_001",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 38,
+    "gender": "女",
+    "character_sprite_id": "adult_female_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "青溪村·林氏宅",
+    "biography": "管理村中草药晾晒与分配。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 16,
+      "wisdom": 54,
+      "cultivation": 0,
+      "command": 31,
+      "charm": 57
+    },
+    "dialogue": [
+      "草药也认时辰，采早采晚都不一样。"
+    ],
+    "dialogue_options": [
+      "请教草药",
+      "购买药材",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "林夫人是林氏夫人，常驻或活动于青溪村·林氏宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_lin_madam_001/prop.png",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_lin_child_001",
+    "name": "林小满",
+    "role": "林氏之女",
+    "location_id": "village_qingxi_001",
+    "family_id": "family_common_heyang_001",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 12,
+    "gender": "女",
+    "character_sprite_id": "youth_female_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "青溪村·林氏宅",
+    "biography": "常在山脚玩耍，知道许多大人忽略的小路。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 8,
+      "wisdom": 31,
+      "cultivation": 0,
+      "command": 3,
+      "charm": 36
+    },
+    "dialogue": [
+      "我知道一条小路，但娘不让我说。"
+    ],
+    "dialogue_options": [
+      "询问小路",
+      "给她糖果",
+      "离开"
+    ],
+    "tags": [
+      "家族成员",
+      "线索"
+    ],
+    "story_background": "林小满是林氏之女，常驻或活动于青溪村·林氏宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_lin_child_001/prop.png",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "player_001",
+    "name": "许玄",
+    "role": "许氏族长",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_player_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 22,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/player-xu-xuan/prop.png",
+    "model": "res://assets/models2d/characters/extracted/player-xu-xuan/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/player_001/prop.png",
+    "residence": "平原城·许氏住宅",
+    "biography": "玩家角色，许氏家族的新任族长。",
+    "relation_to_player": 100,
+    "stats": {
+      "martial": 35,
+      "wisdom": 45,
+      "cultivation": 0,
+      "command": 38,
+      "charm": 50
+    },
+    "dialogue": [
+      "这是我的家业，也是我的起点。"
+    ],
+    "dialogue_options": [
+      "查看自身",
+      "离开"
+    ],
+    "tags": [
+      "玩家"
+    ],
+    "story_background": "许玄是许氏族长，常驻或活动于平原城·许氏住宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ],
+    "spouse_id": "npc_player_spouse_001",
+    "children": [
+      "npc_player_child_001"
+    ]
+  },
+  {
+    "id": "npc_player_spouse_001",
+    "name": "沈氏",
+    "role": "族长夫人",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_player_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 21,
+    "gender": "女",
+    "character_sprite_id": "adult_female_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_player_spouse_001/prop.png",
+    "residence": "平原城·许氏住宅",
+    "biography": "许氏族长夫人，负责家中内务。",
+    "relation_to_player": 60,
+    "stats": {
+      "martial": 12,
+      "wisdom": 48,
+      "cultivation": 0,
+      "command": 22,
+      "charm": 62
+    },
+    "dialogue": [
+      "家中账册，我会替你看着。"
+    ],
+    "dialogue_options": [
+      "谈论家事",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "沈氏是族长夫人，常驻或活动于平原城·许氏住宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ],
+    "spouse_id": "player_001",
+    "children": [
+      "npc_player_child_001"
+    ]
+  },
+  {
+    "id": "npc_player_child_001",
+    "name": "许安",
+    "role": "许氏幼子",
+    "location_id": "town_pingyuan_001",
+    "family_id": "family_player_001",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 3,
+    "gender": "男",
+    "character_sprite_id": "youth_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "平原城·许氏住宅",
+    "biography": "许氏幼子，家族未来的继承可能。",
+    "relation_to_player": 80,
+    "stats": {
+      "martial": 1,
+      "wisdom": 3,
+      "cultivation": 0,
+      "command": 1,
+      "charm": 20
+    },
+    "dialogue": [
+      "父亲。"
+    ],
+    "dialogue_options": [
+      "陪他说话",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "许安是许氏幼子，常驻或活动于平原城·许氏住宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_player_child_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ],
+    "parents": [
+      "player_001",
+      "npc_player_spouse_001"
+    ]
+  },
+  {
+    "id": "npc_wang_head_001",
+    "name": "王泊",
+    "role": "王氏族长",
+    "location_id": "town_heyang_001",
+    "family_id": "family_common_heyang_002",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 39,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "河阳城·王氏宅",
+    "biography": "王氏族长，靠水运和脚行积累家业。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 32,
+      "wisdom": 59,
+      "cultivation": 0,
+      "command": 41,
+      "charm": 52
+    },
+    "dialogue": [
+      "河阳的水路，比陆路更会藏消息。"
+    ],
+    "dialogue_options": [
+      "询问水运",
+      "谈生意",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "王泊是王氏族长，常驻或活动于河阳城·王氏宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_wang_head_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_wang_madam_001",
+    "name": "王夫人",
+    "role": "王氏夫人",
+    "location_id": "town_heyang_001",
+    "family_id": "family_common_heyang_002",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 35,
+    "gender": "女",
+    "character_sprite_id": "adult_female_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "residence": "河阳城·王氏宅",
+    "biography": "王氏夫人，掌管雇工和船账。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 10,
+      "wisdom": 61,
+      "cultivation": 0,
+      "command": 36,
+      "charm": 57
+    },
+    "dialogue": [
+      "船账若错一笔，整条河都要赔进去。"
+    ],
+    "dialogue_options": [
+      "请教账务",
+      "赠礼",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "王夫人是王氏夫人，常驻或活动于河阳城·王氏宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_wang_madam_001/prop.png",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_wang_child_001",
+    "name": "王澈",
+    "role": "王氏之子",
+    "location_id": "town_heyang_001",
+    "family_id": "family_common_heyang_002",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 15,
+    "gender": "男",
+    "character_sprite_id": "youth_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "河阳城·王氏宅",
+    "biography": "王氏少子，常在码头看船。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 24,
+      "wisdom": 34,
+      "cultivation": 0,
+      "command": 18,
+      "charm": 38
+    },
+    "dialogue": [
+      "我以后也要有自己的船队。"
+    ],
+    "dialogue_options": [
+      "鼓励他",
+      "离开"
+    ],
+    "tags": [
+      "家族成员"
+    ],
+    "story_background": "王澈是王氏之子，常驻或活动于河阳城·王氏宅。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_wang_child_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_smith_ge_001",
+    "name": "葛铁生",
+    "role": "平原铁匠",
+    "location_id": "town_pingyuan_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 46,
+    "gender": "男",
+    "character_sprite_id": "adult_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_smith_ge_001/prop.png",
+    "residence": "平原城·铁匠铺后院",
+    "biography": "平原城老铁匠，能判断铁矿、木炭和兵器行情，也知道官府何时征用军械。",
+    "personality": [
+      "直硬",
+      "重信誉"
+    ],
+    "goals": [
+      "守住铁匠铺",
+      "避开官府过度征用"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 38,
+      "wisdom": 55,
+      "cultivation": 0,
+      "command": 30,
+      "charm": 37
+    },
+    "dialogue": [
+      "刀要卖得出去，先要打得让护卫放心。"
+    ],
+    "dialogue_options": [
+      "询问兵器行情",
+      "请教铁匠铺投资",
+      "离开"
+    ],
+    "tags": [
+      "铁匠",
+      "产业线索",
+      "市场NPC"
+    ],
+    "story_background": "葛铁生是平原铁匠，常驻或活动于平原城·铁匠铺后院。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "charcoal",
+      "iron_ore",
+      "weapon"
+    ],
+    "gift_dislikes": [
+      "silk_cloth"
+    ]
+  },
+  {
+    "id": "npc_doctor_hua_001",
+    "name": "华娘子",
+    "role": "游医药师",
+    "location_id": "town_pingyuan_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 31,
+    "gender": "女",
+    "character_sprite_id": "adult_female_1",
+    "portrait": "res://assets/models2d/characters/extracted/doctor-hua/prop.png",
+    "model": "res://assets/models2d/characters/extracted/doctor-hua/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_doctor_hua_001/prop.png",
+    "residence": "平原城·南市药棚",
+    "biography": "行医四方的药师，擅长金疮药和草药辨识，对青溪山中的异草很感兴趣。",
+    "personality": [
+      "冷静",
+      "仁心",
+      "警觉"
+    ],
+    "goals": [
+      "收集好药材",
+      "寻找异常灵草"
+    ],
+    "relation_to_player": 5,
+    "stats": {
+      "martial": 12,
+      "wisdom": 70,
+      "cultivation": 5,
+      "command": 18,
+      "charm": 58
+    },
+    "dialogue": [
+      "草药救人，也会引来不该来的眼睛。"
+    ],
+    "dialogue_options": [
+      "询问药材行情",
+      "请她鉴定灵草传闻",
+      "购买金疮药"
+    ],
+    "tags": [
+      "药师",
+      "灵草线索",
+      "市场NPC"
+    ],
+    "story_background": "华娘子是游医药师，常驻或活动于平原城·南市药棚。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "herb",
+      "medicine",
+      "spirit_jade"
+    ],
+    "gift_dislikes": [
+      "weapon"
+    ]
+  },
+  {
+    "id": "npc_escort_broker_ma_001",
+    "name": "马庆",
+    "role": "镖局牙人",
+    "location_id": "town_pingyuan_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 39,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "平原城·南市脚店",
+    "biography": "替商旅撮合护卫、车马和路线的牙人，消息多但要价精。",
+    "personality": [
+      "会算账",
+      "怕担责"
+    ],
+    "goals": [
+      "扩大护送契约来源"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 30,
+      "wisdom": 63,
+      "cultivation": 0,
+      "command": 42,
+      "charm": 56
+    },
+    "dialogue": [
+      "镖局赚的是胆气，也是账面上的信用。"
+    ],
+    "dialogue_options": [
+      "询问护送契约",
+      "雇佣护卫",
+      "打听山贼"
+    ],
+    "tags": [
+      "镖局",
+      "商路",
+      "市场NPC"
+    ],
+    "story_background": "马庆是镖局牙人，常驻或活动于平原城·南市脚店。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_escort_broker_ma_001/prop.png",
+    "gift_likes": [
+      "paper",
+      "trade_good",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "raw_material"
+    ]
+  },
+  {
+    "id": "npc_boatman_wang_001",
+    "name": "王老艄",
+    "role": "河阳船户头目",
+    "location_id": "town_heyang_001",
+    "family_id": "family_common_heyang_002",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 52,
+    "gender": "男",
+    "character_sprite_id": "elder_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "河阳城·东码头",
+    "biography": "王氏倚重的老船户，熟悉河道水情和水运契票的实际价值。",
+    "personality": [
+      "老练",
+      "谨慎"
+    ],
+    "goals": [
+      "保住码头船户饭碗"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 29,
+      "wisdom": 64,
+      "cultivation": 0,
+      "command": 58,
+      "charm": 47
+    },
+    "dialogue": [
+      "陆路看脚程，水路看风和人心。"
+    ],
+    "dialogue_options": [
+      "询问水运行情",
+      "购买水运契票",
+      "离开"
+    ],
+    "tags": [
+      "水运",
+      "商队",
+      "市场NPC"
+    ],
+    "story_background": "王老艄是河阳船户头目，常驻或活动于河阳城·东码头。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_boatman_wang_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_weaver_su_001",
+    "name": "苏织娘",
+    "role": "河阳织娘",
+    "location_id": "town_heyang_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_heyang_001",
+    "age": 27,
+    "gender": "女",
+    "character_sprite_id": "adult_female_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_weaver_su_001/prop.png",
+    "residence": "河阳城·织坊巷",
+    "biography": "年轻织娘，能把生丝织成绢帛，也熟悉士族馈赠的门道。",
+    "personality": [
+      "细致",
+      "要强"
+    ],
+    "goals": [
+      "开自己的织坊"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 8,
+      "wisdom": 59,
+      "cultivation": 0,
+      "command": 26,
+      "charm": 61
+    },
+    "dialogue": [
+      "绢帛轻，价却重，坏一匹就是半月辛苦。"
+    ],
+    "dialogue_options": [
+      "询问绢帛价格",
+      "请教织坊投资",
+      "离开"
+    ],
+    "tags": [
+      "绢帛",
+      "轻货",
+      "市场NPC"
+    ],
+    "story_background": "苏织娘是河阳织娘，常驻或活动于河阳城·织坊巷。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "silk_cloth",
+      "spirit_jade",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "iron_ore"
+    ]
+  },
+  {
+    "id": "npc_bandit_scout_zhu_001",
+    "name": "朱瘸子",
+    "role": "山路线人",
+    "location_id": "village_qingxi_001",
+    "family_id": "",
+    "kingdom_id": "kingdom_pingyuan_001",
+    "age": 33,
+    "gender": "男",
+    "character_sprite_id": "adult_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "青溪村·破庙",
+    "biography": "曾替山贼探路，后来瘸了一条腿。知道山路、镖局风险和雾隐谷外缘的怪事。",
+    "personality": [
+      "油滑",
+      "胆小"
+    ],
+    "goals": [
+      "用消息换活路"
+    ],
+    "relation_to_player": -5,
+    "stats": {
+      "martial": 34,
+      "wisdom": 49,
+      "cultivation": 0,
+      "command": 20,
+      "charm": 35
+    },
+    "dialogue": [
+      "山道上丢的货，多半不是山吃了。"
+    ],
+    "dialogue_options": [
+      "打听山贼",
+      "询问雾隐谷",
+      "给他封口钱"
+    ],
+    "tags": [
+      "山贼线索",
+      "镖局风险",
+      "灵脉线索"
+    ],
+    "story_background": "朱瘸子是山路线人，常驻或活动于青溪村·破庙。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "model_2d": "res://assets/models2d/characters/generated/npc_bandit_scout_zhu_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_qingyun_attendant_001",
+    "name": "青云童子",
+    "role": "仙门接引童子",
+    "location_id": "sect_qingyun_gate_001",
+    "family_id": "",
+    "kingdom_id": "",
+    "age": 16,
+    "gender": "男",
+    "character_sprite_id": "youth_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/taoist-qingpao/prop.png",
+    "model": "res://assets/models2d/characters/extracted/taoist-qingpao/prop.png",
+    "model_2d": "res://assets/models2d/characters/generated/npc_qingyun_attendant_001/prop.png",
+    "residence": "青云山门·外门石阶",
+    "biography": "青云山门外门接引童子，负责观察凡人机缘和递送最基础的入门讯息。",
+    "personality": [
+      "淡漠",
+      "守规矩"
+    ],
+    "goals": [
+      "筛出有缘者"
+    ],
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 22,
+      "wisdom": 61,
+      "cultivation": 25,
+      "command": 18,
+      "charm": 40
+    },
+    "dialogue": [
+      "能看见山门，不代表能入山门。"
+    ],
+    "dialogue_options": [
+      "请求入门试炼",
+      "询问练气功法",
+      "离开"
+    ],
+    "tags": [
+      "仙门",
+      "接引",
+      "修仙线索"
+    ],
+    "story_background": "青云童子是仙门接引童子，常驻或活动于青云山门·外门石阶。其个人目标、家族处境和所在地局势共同决定了可触发的对话、任务和关系变化。",
+    "historical_context": "当前为本作原创或半原创人物，用于承接家族经营、市场交易、地方政治和修仙线索。",
+    "gift_likes": [
+      "herb",
+      "pet",
+      "spirit_jade"
+    ],
+    "gift_dislikes": [
+      "wine"
+    ]
+  },
+  {
+    "id": "npc_historical_caocao_001",
+    "name": "曹操",
+    "role": "曹魏奠基者",
+    "location_id": "town_xuchang_historical_001",
+    "family_id": "",
+    "kingdom_id": "",
+    "age": 46,
+    "gender": "男",
+    "character_sprite_id": "adult_male_2",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "许昌·司空府",
+    "biography": "挟天子以令诸侯的中原强人，重视屯田、军械和官府调度。",
+    "story_background": "曹操代表北方政权化、军需化和官府经济。玩家若进入中原商路，军粮、兵器和政策都绕不开他的体系。",
+    "historical_context": "历史人物原型，用于后续魏地政策、军需征用和中原外交事件。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 72,
+      "wisdom": 91,
+      "cultivation": 0,
+      "command": 96,
+      "charm": 82
+    },
+    "dialogue": [
+      "乱世中，粮道比刀锋更先决定胜负。"
+    ],
+    "dialogue_options": [
+      "谈论军粮",
+      "谈论官府政策",
+      "离开"
+    ],
+    "tags": [
+      "历史NPC",
+      "魏地",
+      "统治者"
+    ],
+    "model_2d": "res://assets/models2d/characters/generated/npc_historical_caocao_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_historical_liubei_001",
+    "name": "刘备",
+    "role": "汉室宗亲",
+    "location_id": "town_luoyang_historical_001",
+    "family_id": "",
+    "kingdom_id": "",
+    "age": 45,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "洛阳·旧臣客舍",
+    "biography": "以仁义和宗亲名望聚人，擅长在弱势中寻找立足之地。",
+    "story_background": "刘备代表名望、结义和流亡势力。玩家家族若走人脉和名声路线，可以从他的故事线获得家族声望和义军任务。",
+    "historical_context": "历史人物原型，用于后续蜀汉、人望、义军和流亡家族事件。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 65,
+      "wisdom": 78,
+      "cultivation": 0,
+      "command": 86,
+      "charm": 90
+    },
+    "dialogue": [
+      "人心散了，城池再坚也守不住。"
+    ],
+    "dialogue_options": [
+      "谈论仁义",
+      "谈论家族名望",
+      "离开"
+    ],
+    "tags": [
+      "历史NPC",
+      "蜀汉",
+      "宗亲"
+    ],
+    "model_2d": "res://assets/models2d/characters/generated/npc_historical_liubei_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  },
+  {
+    "id": "npc_historical_xunyu_001",
+    "name": "荀彧",
+    "role": "王佐谋臣",
+    "location_id": "town_xuchang_historical_001",
+    "family_id": "",
+    "kingdom_id": "",
+    "age": 40,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "许昌·尚书台",
+    "biography": "善于制度、粮政和人才举荐，是中原官府体系的重要谋臣。",
+    "story_background": "荀彧代表政策、官职和人才网络。玩家若发展家族仕途，需要通过他理解王国职位和政策代价。",
+    "historical_context": "历史人物原型，用于后续官职、政策卡和人才推荐事件。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 20,
+      "wisdom": 94,
+      "cultivation": 0,
+      "command": 76,
+      "charm": 84
+    },
+    "dialogue": [
+      "一地之治，不在一时勇怯，而在制度能否长久。"
+    ],
+    "dialogue_options": [
+      "询问官职",
+      "询问政策",
+      "离开"
+    ],
+    "tags": [
+      "历史NPC",
+      "谋臣",
+      "政策"
+    ],
+    "model_2d": "res://assets/models2d/characters/generated/npc_historical_xunyu_001/prop.png",
+    "gift_likes": [
+      "book",
+      "paper",
+      "spirit_jade"
+    ],
+    "gift_dislikes": [
+      "wine"
+    ]
+  },
+  {
+    "id": "npc_historical_zhugeliang_001",
+    "name": "诸葛亮",
+    "role": "卧龙先生",
+    "location_id": "town_wancheng_historical_001",
+    "family_id": "",
+    "kingdom_id": "",
+    "age": 27,
+    "gender": "男",
+    "character_sprite_id": "adult_male_1",
+    "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+    "residence": "南阳·草庐",
+    "biography": "隐居南阳，通晓政略、农桑和军机。",
+    "story_background": "诸葛亮代表长期经营、农业、机关和战略规划。玩家若想让家族从地方小族变成区域势力，需要接触他的战略线。",
+    "historical_context": "历史人物原型，用于后续蜀汉战略、农政、机关和仙凡交界传闻。",
+    "relation_to_player": 0,
+    "stats": {
+      "martial": 35,
+      "wisdom": 98,
+      "cultivation": 5,
+      "command": 88,
+      "charm": 86
+    },
+    "dialogue": [
+      "先定根本，再谈远图。"
+    ],
+    "dialogue_options": [
+      "请教家族战略",
+      "请教农政",
+      "离开"
+    ],
+    "tags": [
+      "历史NPC",
+      "谋臣",
+      "南阳"
+    ],
+    "model_2d": "res://assets/models2d/characters/generated/npc_historical_zhugeliang_001/prop.png",
+    "gift_likes": [
+      "grain",
+      "wine"
+    ],
+    "gift_dislikes": [
+      "charcoal"
+    ]
+  }
+]

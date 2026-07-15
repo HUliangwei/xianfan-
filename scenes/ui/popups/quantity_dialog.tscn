@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/popups/base_popup.tscn" id="1_base"]
+
+[node name="QuantityDialog" instance=ExtResource("1_base")]
+popup_title = "选择数量"
+popup_message = "请输入本次操作数量。"
+accept_text = "确定"
+cancel_text = "取消"
+

@@ -1,0 +1,197 @@
+{
+  "description": "仙凡三国 头像-立绘映射表。每个条目包含 portrait(头像) 和 model(立绘) 路径，以及对应的年龄段、性别、体型标签。",
+  "entries": [
+    {
+      "id": "youth_male_1",
+      "age_group": "youth",
+      "gender": "male",
+      "label": "少年男1",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "少年",
+        "男性",
+        "温润",
+        "修仙",
+        "玉簪",
+        "蓝白"
+      ]
+    },
+    {
+      "id": "youth_male_2",
+      "age_group": "youth",
+      "gender": "male",
+      "label": "少年男2",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "少年",
+        "男性",
+        "英武",
+        "战袍",
+        "红巾",
+        "深绿"
+      ]
+    },
+    {
+      "id": "youth_female_1",
+      "age_group": "youth",
+      "gender": "female",
+      "label": "少年女1",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "少年",
+        "女性",
+        "甜美",
+        "襦裙",
+        "双丫髻",
+        "粉白"
+      ]
+    },
+    {
+      "id": "youth_female_2",
+      "age_group": "youth",
+      "gender": "female",
+      "label": "少年女2",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "少年",
+        "女性",
+        "飒爽",
+        "侠客",
+        "高马尾",
+        "青金"
+      ]
+    },
+    {
+      "id": "adult_male_1",
+      "age_group": "adult",
+      "gender": "male",
+      "label": "成年男1",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "成年",
+        "男性",
+        "威严",
+        "仙君",
+        "龙纹道袍",
+        "白金"
+      ]
+    },
+    {
+      "id": "adult_male_2",
+      "age_group": "adult",
+      "gender": "male",
+      "label": "成年男2",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "成年",
+        "男性",
+        "铁血",
+        "猛将",
+        "重甲",
+        "红黑"
+      ]
+    },
+    {
+      "id": "adult_female_1",
+      "age_group": "adult",
+      "gender": "female",
+      "label": "成年女1",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "成年",
+        "女性",
+        "优雅",
+        "神秘",
+        "凤凰汉服",
+        "紫银"
+      ]
+    },
+    {
+      "id": "adult_female_2",
+      "age_group": "adult",
+      "gender": "female",
+      "label": "成年女2",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "成年",
+        "女性",
+        "英豪",
+        "战甲",
+        "战士辫",
+        "红金"
+      ]
+    },
+    {
+      "id": "elder_male_1",
+      "age_group": "elder",
+      "gender": "male",
+      "label": "老年男1",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "老年",
+        "男性",
+        "慈祥",
+        "仙师",
+        "太极纹",
+        "灰蓝"
+      ]
+    },
+    {
+      "id": "elder_male_2",
+      "age_group": "elder",
+      "gender": "male",
+      "label": "老年男2",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "老年",
+        "男性",
+        "百战",
+        "老将军",
+        "古铜重甲",
+        "灰发"
+      ]
+    },
+    {
+      "id": "elder_female_1",
+      "age_group": "elder",
+      "gender": "female",
+      "label": "老年女1",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "老年",
+        "女性",
+        "威严",
+        "主母",
+        "金鹤礼服",
+        "墨绿"
+      ]
+    },
+    {
+      "id": "elder_female_2",
+      "age_group": "elder",
+      "gender": "female",
+      "label": "老年女2",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "老年",
+        "女性",
+        "和蔼",
+        "药婆",
+        "药农服",
+        "棕橙"
+      ]
+    }
+  ]
+}

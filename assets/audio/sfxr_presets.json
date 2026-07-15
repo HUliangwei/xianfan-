@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ui_click_soft",
+    "file": "res://assets/audio/ui_click_soft.ogg",
+    "sfxr_category": "Click",
+    "design": "短、轻、低音量，像木质按钮或竹简轻触。Envelope attack 0，sustain 很短，decay 0.06-0.10；Square 或 Sine；少量 high-pass，避免低频轰。",
+    "use": "所有普通按钮点击"
+  },
+  {
+    "id": "ui_confirm_trade",
+    "file": "res://assets/audio/ui_confirm_trade.ogg",
+    "sfxr_category": "Pickup/coin",
+    "design": "两段轻铜钱声，明亮但不刺耳。Sustain 0.06，decay 0.18 左右，frequency sweep 略上扬。",
+    "use": "市场成交、拍卖买入"
+  },
+  {
+    "id": "ui_cancel",
+    "file": "res://assets/audio/ui_cancel.ogg",
+    "sfxr_category": "Blip/select",
+    "design": "短促下行音，像收起界面。Decay 0.10-0.16，frequency sweep 下滑，音量比点击更低。",
+    "use": "退出、不成交、返回上一级"
+  },
+  {
+    "id": "map_target_set",
+    "file": "res://assets/audio/map_target_set.ogg",
+    "sfxr_category": "Blip/select",
+    "design": "清晰定位音，略带上扬，提示玩家目标已设置。Decay 0.18-0.25。",
+    "use": "大地图点击移动、情报商队定位"
+  },
+  {
+    "id": "tavern_step_exit",
+    "file": "res://assets/audio/tavern_step_exit.ogg",
+    "sfxr_category": "Click",
+    "design": "较低、短促的木门/脚步提示。Noise 波形可少量混入，decay 0.12。",
+    "use": "酒馆点击出入口开始离开"
+  },
+  {
+    "id": "ui_error",
+    "file": "res://assets/audio/ui_error.ogg",
+    "sfxr_category": "Hit/hurt",
+    "design": "很轻的错误提示，不要尖锐。低频短音，decay 0.18，音量低。",
+    "use": "金币不足、无法操作、未发现"
+  }
+]

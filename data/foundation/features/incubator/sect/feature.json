@@ -1,0 +1,30 @@
+{
+  "id": "incubator.sect",
+  "system": "incubator",
+  "feature": "sect",
+  "name": "仙门",
+  "description": "修仙系统中的仙门功能（尚未接入）。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": false,
+  "implementation_status": "planned",
+  "page_id": "",
+  "route": "incubator.sect",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [],
+  "entry_points": [],
+  "service_files": [],
+  "ui_files": [],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/incubator/sect/DESIGN.md",
+  "player_help": {
+    "how_to_open": "该功能尚未接入。",
+    "what_it_does": "修仙系统中的仙门功能。",
+    "requirements": [
+      "待定"
+    ]
+  },
+  "acceptance_criteria": [],
+  "display_name": "仙门"
+}

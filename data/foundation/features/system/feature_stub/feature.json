@@ -1,0 +1,41 @@
+{
+  "id": "system.feature_stub",
+  "system": "system",
+  "feature": "feature_stub",
+  "name": "功能未接入提示",
+  "description": "当功能无法正常打开时，显示兜底提示页面。",
+  "visible_in_concept": false,
+  "visible_to_player": false,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "feature_stub",
+  "route": "system.feature_stub",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "FeatureGateway"
+  ],
+  "entry_points": [
+    "自动"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/feature_stub_page.tscn",
+    "res://scripts/ui/pages/feature_stub_page.gd"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/system/feature_stub/DESIGN.md",
+  "player_help": {
+    "how_to_open": "由系统自动打开，无需手动操作。",
+    "what_it_does": "显示功能未接入、缺少参数或权限不足的提示。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "功能未接入时显示明确提示",
+    "缺少参数时显示缺失字段",
+    "权限不足时显示无权访问",
+    "开发者模式显示调试信息",
+    "返回按钮能正常工作"
+  ],
+  "display_name": "功能未接入提示"
+}

@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/popups/base_popup.tscn" id="1_base"]
+
+[node name="ConfirmDialog" instance=ExtResource("1_base")]
+popup_title = "确认操作"
+popup_message = "是否继续执行此操作？"
+accept_text = "确认"
+cancel_text = "取消"
+

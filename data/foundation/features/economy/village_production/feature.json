@@ -1,0 +1,51 @@
+{
+  "system_id": "economy",
+  "feature_id": "village_production",
+  "full_id": "economy.village_production",
+  "id": "economy.village_production",
+  "system": "economy",
+  "feature": "village_production",
+  "name": "村庄资源点",
+  "category": "经济系统",
+  "summary": "查看村庄资源点与生产概况。",
+  "description": "村庄资源点属于 Economy 系统，由地点场景的资源卡片进入地点服务资源子面板。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "location_service",
+  "route": "economy.village_production",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "default_context": {
+    "mode": "office",
+    "sub_panel": "village_production"
+  },
+  "entry_sources": [
+    "location.scene",
+    "location.office"
+  ],
+  "service_files": [
+    "res://scripts/economy/village_production_system.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/location_service_page.gd",
+    "res://scenes/ui/pages/location_service_page.tscn"
+  ],
+  "data_files": [
+    "res://data/locations/locations_base.json"
+  ],
+  "design_doc": "res://data/foundation/features/economy/village_production/DESIGN.md",
+  "player_help": {
+    "how_to_open": "进入村庄地点场景后点击资源。",
+    "what_it_does": "查看资源点配置和生产概况。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "村庄资源卡片打开 location_service",
+    "页面自动显示 village_production 子面板",
+    "缺 location_id 时进入 FeatureStub",
+    "不再从资源卡片打开 intel 页面"
+  ],
+  "display_name": "村庄资源点"
+}

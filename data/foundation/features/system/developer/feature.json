@@ -1,0 +1,34 @@
+{
+  "id": "system.developer",
+  "system": "system",
+  "feature": "developer",
+  "name": "开发者模式",
+  "description": "开发者工具和调试面板，包含功能审计等高级功能。",
+  "visible_in_concept": false,
+  "visible_to_player": false,
+  "implemented": false,
+  "implementation_status": "planned",
+  "page_id": "system",
+  "route": "system.developer",
+  "required_context": [],
+  "permission_rule": "developer_only",
+  "entry_sources": [],
+  "entry_points": [],
+  "service_files": [],
+  "ui_files": [],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/system/developer/DESIGN.md",
+  "player_help": {
+    "how_to_open": "仅在开发模式下可用。",
+    "what_it_does": "提供调试工具、功能审计、测试命令等。",
+    "requirements": [
+      "开发模式"
+    ]
+  },
+  "acceptance_criteria": [
+    "开发者模式下可打开",
+    "包含功能审计按钮",
+    "审计结果能显示"
+  ],
+  "display_name": "开发者模式"
+}

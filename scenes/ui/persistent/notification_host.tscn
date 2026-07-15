@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/persistent/notification_host.gd" id="1_notice"]
+
+[node name="NotificationHost" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_notice")
+
+[node name="MessagePanel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 390.0
+offset_top = 82.0
+offset_right = -390.0
+offset_bottom = 130.0
+grow_horizontal = 2
+
+[node name="MessageLabel" type="Label" parent="MessagePanel"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "通知"
+horizontal_alignment = 1
+vertical_alignment = 1

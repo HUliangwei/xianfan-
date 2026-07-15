@@ -1,0 +1,14 @@
+{
+  "id": "team",
+  "name": "队伍",
+  "system_id": "player",
+  "description": "玩家队伍成员与同行者管理界面。",
+  "route": "player.team",
+  "permissions": ["all"],
+  "dependencies": [],
+  "ui": {
+    "page_id": "team",
+    "title": "队伍"
+  },
+  "status": "implemented"
+}

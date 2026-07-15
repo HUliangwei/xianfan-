@@ -1,0 +1,20 @@
+{
+  "asset": {"version": "2.0", "generator": "Codex placeholder humanoid"},
+  "scene": 0,
+  "scenes": [{"nodes": [0]}],
+  "nodes": [
+    {"name": "NpcTaoistPlaceholder", "children": [1, 2, 3, 4, 5, 6, 7]},
+    {"name": "Robe", "mesh": 0, "translation": [0, 1.05, 0], "scale": [0.5, 0.78, 0.28]},
+    {"name": "Head", "mesh": 0, "translation": [0, 2.02, 0], "scale": [0.3, 0.3, 0.3]},
+    {"name": "LeftSleeve", "mesh": 0, "translation": [-0.58, 1.2, 0], "scale": [0.17, 0.55, 0.15]},
+    {"name": "RightSleeve", "mesh": 0, "translation": [0.58, 1.2, 0], "scale": [0.17, 0.55, 0.15]},
+    {"name": "LeftLeg", "mesh": 0, "translation": [-0.16, 0.28, 0], "scale": [0.14, 0.42, 0.14]},
+    {"name": "RightLeg", "mesh": 0, "translation": [0.16, 0.28, 0], "scale": [0.14, 0.42, 0.14]},
+    {"name": "HairCrown", "mesh": 0, "translation": [0, 2.35, 0], "scale": [0.12, 0.12, 0.12]}
+  ],
+  "materials": [{"name": "taoist_cyan", "pbrMetallicRoughness": {"baseColorFactor": [0.16, 0.35, 0.38, 1.0], "metallicFactor": 0.0, "roughnessFactor": 0.88}}],
+  "meshes": [{"name": "UnitCube", "primitives": [{"attributes": {"POSITION": 0}, "indices": 1, "material": 0, "mode": 4}]}],
+  "buffers": [{"uri": "data:application/octet-stream;base64,AAAAvwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAPwAAAD8AAAC/AAAAvwAAAD8AAAC/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAA/AAAAPwAAAD8AAAA/AAAAvwAAAD8AAAA/AAABAAIAAAACAAMABAAGAAUABAAHAAYAAAAEAAUAAAAFAAEAAQAFAAYAAQAGAAIAAgAGAAcAAgAHAAMAAwAHAAQAAwAEAAAA", "byteLength": 168}],
+  "bufferViews": [{"buffer": 0, "byteOffset": 0, "byteLength": 96, "target": 34962}, {"buffer": 0, "byteOffset": 96, "byteLength": 72, "target": 34963}],
+  "accessors": [{"bufferView": 0, "componentType": 5126, "count": 8, "type": "VEC3", "min": [-0.5, -0.5, -0.5], "max": [0.5, 0.5, 0.5]}, {"bufferView": 1, "componentType": 5123, "count": 36, "type": "SCALAR"}]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "pet_yellow_dog",
+    "category": "pet",
+    "name": "黄犬",
+    "rank": "凡兽",
+    "discovered_by_default": true,
+    "image": "res://assets/codex/pets/yellow_dog.png",
+    "description": "村镇常见犬，能看家、随行示警，也能提升商队夜宿安全。",
+    "effects": {
+      "guard": 2,
+      "alert": 1
+    },
+    "source": "平原城、青溪村",
+    "is_rideable": false
+  },
+  {
+    "id": "pet_mountain_cat",
+    "category": "pet",
+    "name": "山猫",
+    "rank": "凡兽",
+    "discovered_by_default": false,
+    "image": "res://assets/codex/pets/yellow_dog.png",
+    "description": "山村猎户偶尔驯养的山猫，行动灵敏，能帮助玩家发现兽迹和草药。",
+    "effects": {
+      "scout": 2,
+      "agility": 1
+    },
+    "source": "青溪村、河阳村抓宠",
+    "is_rideable": false
+  },
+  {
+    "id": "pet_green_fox",
+    "category": "pet",
+    "name": "青狐",
+    "rank": "灵兽幼体",
+    "discovered_by_default": false,
+    "image": "res://assets/codex/pets/green_fox.png",
+    "description": "传闻出没于雾隐谷边缘，嗅觉敏锐，能发现草药和灵物线索。",
+    "effects": {
+      "herb_find": 2,
+      "spirit_sense": 1
+    },
+    "source": "雾隐谷奇遇",
+    "is_rideable": false
+  },
+  {
+    "id": "pet_crane_chick",
+    "category": "pet",
+    "name": "白鹤雏",
+    "rank": "灵禽",
+    "discovered_by_default": false,
+    "image": "res://assets/codex/pets/crane_chick.png",
+    "description": "仙门外偶见的灵禽幼体，善辨方向，适合远行商队。",
+    "effects": {
+      "travel": 2,
+      "auspicious": 1
+    },
+    "source": "青云山门外缘",
+    "is_rideable": false
+  },
+  {
+    "id": "mount_qingcong",
+    "category": "pet",
+    "name": "青骢",
+    "rank": "良驹",
+    "discovered_by_default": false,
+    "image": "res://assets/items/horse.png",
+    "description": "毛色青白的良马，比驽马更快，适合商旅和信使。可骑乘，速度受骑术属性影响。",
+    "effects": {
+      "speed": 3,
+      "carry": 52,
+      "endurance": 1
+    },
+    "source": "村庄抓宠、市场购买",
+    "is_rideable": true
+  },
+  {
+    "id": "mount_wuzhui",
+    "category": "pet",
+    "name": "乌骓",
+    "rank": "神驹",
+    "discovered_by_default": false,
+    "image": "res://assets/items/war_horse.png",
+    "description": "黑鬃烈马，速度与追击能力极强，乱世中极为罕见。可骑乘，速度受骑术属性影响。",
+    "effects": {
+      "speed": 7,
+      "carry": 68,
+      "pursuit": 3
+    },
+    "source": "林影抓宠（灵脉传闻区域）",
+    "is_rideable": true
+  },
+  {
+    "id": "mount_spirit_deer",
+    "category": "pet",
+    "name": "灵鹿",
+    "rank": "灵兽",
+    "discovered_by_default": false,
+    "image": "res://assets/items/horse.png",
+    "description": "传闻只在灵气浓处现身的灵鹿，适合秘境探索和修仙机缘。可骑乘，速度受骑术属性影响。",
+    "effects": {
+      "speed": 4,
+      "spirit_sense": 3,
+      "travel": 2
+    },
+    "source": "溪边抓宠（灵脉传闻区域）",
+    "is_rideable": true
+  },
+  {
+    "id": "spell_body_forging",
+    "category": "spell",
+    "name": "导引炼体诀",
+    "rank": "凡阶",
+    "discovered_by_default": true,
+    "image": "res://assets/codex/spells/body_forging.png",
+    "description": "最基础的吐纳导引，可缓慢提升体力与耐力，是凡人接触修行前的入门法。",
+    "effects": {
+      "stamina": 5,
+      "endurance": 3
+    },
+    "source": "青袍道人或酒馆传闻"
+  },
+  {
+    "id": "spell_minor_heal",
+    "category": "spell",
+    "name": "回春术",
+    "rank": "练气",
+    "discovered_by_default": false,
+    "image": "res://assets/codex/spells/minor_heal.png",
+    "description": "消耗灵力处理外伤，能降低商队护卫损耗。",
+    "effects": {
+      "heal": 8,
+      "wound_risk": -1
+    },
+    "source": "青云山门、游医线索"
+  },
+  {
+    "id": "spell_fire_talisman",
+    "category": "spell",
+    "name": "火符术",
+    "rank": "练气",
+    "discovered_by_default": false,
+    "image": "res://assets/codex/spells/fire_talisman.png",
+    "description": "以麻纸与朱砂承载火行灵力，战斗和驱散野兽时都有用途。",
+    "effects": {
+      "attack": 10,
+      "paper_need": 1
+    },
+    "source": "符箓交易、仙门任务"
+  }
+]

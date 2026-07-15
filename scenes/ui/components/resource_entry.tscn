@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://ddtfrdlnr2qqy"]
+
+[ext_resource type="Script" path="res://scripts/ui/components/resource_entry.gd" id="1_resourceentry"]
+
+[node name="ResourceEntry" type="HBoxContainer"]
+custom_minimum_size = Vector2(0, 36)
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+script = ExtResource("1_resourceentry")
+
+[node name="IconTexture" type="TextureRect" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "资源"
+
+[node name="ValueLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+text = "0"
+horizontal_alignment = 2
+
+[node name="ChangeLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "+0"

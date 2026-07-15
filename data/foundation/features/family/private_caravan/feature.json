@@ -1,0 +1,44 @@
+{
+  "system_id": "family",
+  "feature_id": "private_caravan",
+  "full_id": "family.private_caravan",
+  "name": "家族私商",
+  "category": "家族系统",
+  "summary": "从家族系统进入私商管理。",
+  "description": "家族私商入口归 Family，底层商队逻辑复用 Economy 商队页面。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "partial",
+  "page_id": "caravan",
+  "route": "family.private_caravan",
+  "required_context": [
+    "family_id"
+  ],
+  "permission_rule": "",
+  "entry_sources": [
+    "family.info"
+  ],
+  "service_files": [
+    "res://scripts/economy/caravan/caravan_service.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/caravan_page.gd",
+    "res://scenes/ui/pages/caravan_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/family/private_caravan/DESIGN.md",
+  "player_help": {
+    "how_to_open": "进入家族页面后打开私商入口。",
+    "what_it_does": "查看家族私商商队。",
+    "requirements": [
+      "需要 family_id"
+    ]
+  },
+  "acceptance_criteria": [
+    "缺少 family_id 时进入 FeatureStub",
+    "page_id 已注册",
+    "概念百科能显示"
+  ],
+  "display_name": "家族私商"
+}

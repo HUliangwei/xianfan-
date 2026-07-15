@@ -1,0 +1,15 @@
+{
+  "id": "military.caravan_guard",
+  "system": "military",
+  "feature": "caravan_guard",
+  "name": "商队护卫调整",
+  "description": "调整官商/私商护卫数量，从玩家队伍或驻军调入护卫。",
+  "implemented": true,
+  "page_id": "military_transfer",
+  "route": "military.caravan_guard",
+  "entry_points": [
+    "官商管理",
+    "私商管理"
+  ],
+  "display_name": "商队护卫调整"
+}

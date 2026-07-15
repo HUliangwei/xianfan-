@@ -1,0 +1,42 @@
+{
+  "id": "economy.family_caravan",
+  "system": "economy",
+  "feature": "family_caravan",
+  "name": "家族私商",
+  "description": "管理家族私人商队，进行独立贸易。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "caravan",
+  "route": "economy.family_caravan",
+  "required_context": [
+    "family_id"
+  ],
+  "permission_rule": "",
+  "entry_sources": [
+    "family.info"
+  ],
+  "entry_points": [
+    "家族信息"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/caravan_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/economy/family_caravan/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从家族信息界面点击\"私商\"按钮。",
+    "what_it_does": "管理家族私人商队，进行独立贸易。",
+    "requirements": [
+      "需要 family_id"
+    ]
+  },
+  "acceptance_criteria": [
+    "能从家族信息打开私商",
+    "能显示商队列表",
+    "缺少 family_id 时进入 FeatureStub"
+  ],
+  "display_name": "家族私商"
+}

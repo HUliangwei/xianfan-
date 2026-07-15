@@ -1,0 +1,96 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/shell/game_shell.gd" id="1_shell"]
+[ext_resource type="PackedScene" path="res://scenes/main/main.tscn" id="2_legacy"]
+[ext_resource type="PackedScene" path="res://scenes/ui/persistent/top_hud.tscn" id="3_hud"]
+[ext_resource type="PackedScene" path="res://scenes/ui/persistent/context_panel.tscn" id="4_context"]
+[ext_resource type="PackedScene" path="res://scenes/ui/persistent/bottom_navigation.tscn" id="5_nav"]
+[ext_resource type="PackedScene" path="res://scenes/ui/persistent/notification_host.tscn" id="6_notice"]
+[ext_resource type="Script" path="res://scripts/ui/popups/popup_host.gd" id="7_popup"]
+[ext_resource type="Script" path="res://scripts/ui/navigation/ui_router.gd" id="8_router"]
+
+[node name="GameShell" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_shell")
+
+[node name="WorldLayer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScreenHost" type="Control" parent="WorldLayer"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LegacyMain" parent="WorldLayer/ScreenHost" instance=ExtResource("2_legacy")]
+unique_name_in_owner = true
+layout_mode = 1
+
+[node name="SpatialSceneHost" type="Control" parent="WorldLayer/ScreenHost"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HudLayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="TopHud" parent="HudLayer" instance=ExtResource("3_hud")]
+
+[node name="ContextPanel" parent="HudLayer" instance=ExtResource("4_context")]
+
+[node name="BottomNavigation" parent="HudLayer" instance=ExtResource("5_nav")]
+unique_name_in_owner = true
+offset_top = 658.0
+offset_bottom = 710.0
+
+[node name="PageLayer" type="CanvasLayer" parent="."]
+layer = 20
+
+[node name="PageHost" type="Control" parent="PageLayer"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PopupLayer" type="CanvasLayer" parent="."]
+layer = 30
+
+[node name="PopupHost" type="Control" parent="PopupLayer"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("7_popup")
+
+[node name="NotificationLayer" type="CanvasLayer" parent="."]
+layer = 40
+
+[node name="NotificationHost" parent="NotificationLayer" instance=ExtResource("6_notice")]
+unique_name_in_owner = true
+
+[node name="UiRouter" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("8_router")

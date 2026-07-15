@@ -1,0 +1,16 @@
+{
+  "id": "military.transfer",
+  "system": "military",
+  "feature": "transfer",
+  "name": "士兵调整",
+  "description": "统一士兵调动界面，支持玩家队伍、地点驻军、商队护卫之间的士兵转移和解散。",
+  "implemented": true,
+  "page_id": "military_transfer",
+  "route": "military.transfer",
+  "entry_points": [
+    "大地图队伍",
+    "地点驻军",
+    "商队护卫"
+  ],
+  "display_name": "士兵调整"
+}

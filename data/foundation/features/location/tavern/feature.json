@@ -1,0 +1,31 @@
+{
+  "id": "location.tavern",
+  "system": "location",
+  "feature": "tavern",
+  "name": "酒馆场景",
+  "description": "从地点小场景进入酒馆互动场景，支持离开返回当前地点，并保留后续 NPC 与老板互动入口。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "minimum",
+  "page_id": "tavern",
+  "route": "location.tavern",
+  "required_context": ["location_id"],
+  "permission_rule": "",
+  "entry_sources": ["location.scene", "location.tavern_card"],
+  "service_files": [],
+  "ui_files": [
+    "res://scripts/ui/pages/tavern_page.gd",
+    "res://scenes/location/tavern_page.tscn",
+    "res://scenes/tavern/tavern_scene.tscn",
+    "res://scripts/ui/tavern_scene.gd"
+  ],
+  "design_doc": "res://data/foundation/features/location/tavern/DESIGN.md",
+  "acceptance_criteria": [
+    "地点小场景酒馆卡片通过 location.tavern 打开",
+    "酒馆页面要求 location_id",
+    "离开酒馆返回 location.scene",
+    "关闭请求带 from_location_scene 时回到当前地点"
+  ],
+  "display_name": "酒馆场景"
+}

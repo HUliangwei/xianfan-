@@ -1,0 +1,229 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/pages/save_load_page.gd" id="1_saveload"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/backpack.png" id="2_icon"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFrame"]
+bg_color = Color(0.13, 0.086, 0.059, 0.95)
+border_color = Color(0.608, 0.427, 0.208, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 24.0
+content_margin_top = 20.0
+content_margin_right = 24.0
+content_margin_bottom = 20.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxButton"]
+bg_color = Color(0.208, 0.133, 0.086, 0.9)
+border_color = Color(0.463, 0.314, 0.169, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxButtonHover"]
+bg_color = Color(0.286, 0.188, 0.114, 0.95)
+border_color = Color(0.82, 0.604, 0.294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxRow"]
+bg_color = Color(0.208, 0.133, 0.086, 0.6)
+border_color = Color(0.463, 0.314, 0.169, 0.5)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 14.0
+content_margin_top = 10.0
+content_margin_right = 14.0
+content_margin_bottom = 10.0
+
+[node name="SaveLoadPage" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_saveload")
+
+[node name="Dim" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035, 0.027, 0.021, 0.88)
+
+[node name="Frame" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -380.0
+offset_top = -320.0
+offset_right = 380.0
+offset_bottom = 320.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFrame")
+
+[node name="Margin" type="MarginContainer" parent="Frame"]
+layout_mode = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
+
+[node name="Layout" type="VBoxContainer" parent="Frame/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Header" type="HBoxContainer" parent="Frame/Margin/Layout"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="Frame/Margin/Layout/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(0.82, 0.604, 0.294, 1)
+text = "存读档"
+
+[node name="CloseButton" type="Button" parent="Frame/Margin/Layout/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(100, 40)
+theme_override_font_sizes/font_size = 14
+text = "关闭"
+
+[node name="TabBar" type="TabBar" parent="Frame/Margin/Layout"]
+unique_name_in_owner = true
+layout_mode = 2
+tab_count = 2
+tab_0/title = "保存游戏"
+tab_1/title = "读取游戏"
+
+[node name="Divider" type="HSeparator" parent="Frame/Margin/Layout"]
+layout_mode = 2
+
+[node name="SaveSection" type="VBoxContainer" parent="Frame/Margin/Layout"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="SaveInputLabel" type="Label" parent="Frame/Margin/Layout/SaveSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.784, 0.722, 0.588, 1)
+text = "存档名称"
+
+[node name="SaveNameInput" type="LineEdit" parent="Frame/Margin/Layout/SaveSection"]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "输入存档名称..."
+theme_override_font_sizes/font_size = 16
+
+[node name="SaveButtonRow" type="HBoxContainer" parent="Frame/Margin/Layout/SaveSection"]
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 12
+
+[node name="SaveButton" type="Button" parent="Frame/Margin/Layout/SaveSection/SaveButtonRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 44)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxButton")
+theme_override_styles/hover = SubResource("StyleBoxButtonHover")
+theme_override_styles/pressed = SubResource("StyleBoxButton")
+theme_override_font_sizes/font_size = 16
+text = "保存"
+
+[node name="SaveListLabel" type="Label" parent="Frame/Margin/Layout/SaveSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.784, 0.722, 0.588, 1)
+text = "已有存档"
+
+[node name="SaveScroll" type="ScrollContainer" parent="Frame/Margin/Layout/SaveSection"]
+layout_mode = 2
+size_flags_vertical = 3
+vertical_scroll_mode = 0
+
+[node name="SaveList" type="VBoxContainer" parent="Frame/Margin/Layout/SaveSection/SaveScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EmptySave" type="Label" parent="Frame/Margin/Layout/SaveSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.55, 0.5, 0.44, 1)
+horizontal_alignment = 1
+text = "暂无存档"
+
+[node name="LoadSection" type="VBoxContainer" parent="Frame/Margin/Layout"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="LoadListLabel" type="Label" parent="Frame/Margin/Layout/LoadSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.784, 0.722, 0.588, 1)
+text = "选择存档读取"
+
+[node name="LoadScroll" type="ScrollContainer" parent="Frame/Margin/Layout/LoadSection"]
+layout_mode = 2
+size_flags_vertical = 3
+vertical_scroll_mode = 0
+
+[node name="LoadList" type="VBoxContainer" parent="Frame/Margin/Layout/LoadSection/LoadScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="EmptyLoad" type="Label" parent="Frame/Margin/Layout/LoadSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.55, 0.5, 0.44, 1)
+horizontal_alignment = 1
+text = "暂无存档"

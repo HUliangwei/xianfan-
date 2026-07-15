@@ -1,0 +1,40 @@
+{
+  "id": "economy.auction",
+  "system": "economy",
+  "feature": "auction",
+  "name": "拍卖行",
+  "description": "在拍卖行中竞拍和出售物品。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "auction",
+  "route": "economy.auction",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "底栏",
+    "系统页面"
+  ],
+  "entry_points": [
+    "底部导航",
+    "拍卖行按钮"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/auction_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/economy/auction/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从底部导航栏点击\"拍卖行\"。",
+    "what_it_does": "在拍卖行中竞拍和出售物品。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能从底部导航打开拍卖行",
+    "能显示拍卖物品列表",
+    "能进行竞拍和出售操作"
+  ],
+  "display_name": "拍卖行"
+}

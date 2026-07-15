@@ -1,0 +1,14 @@
+{
+  "id": "inventory",
+  "name": "背包",
+  "system_id": "player",
+  "description": "玩家背包与装备管理界面。",
+  "route": "player.inventory",
+  "permissions": ["all"],
+  "dependencies": [],
+  "ui": {
+    "page_id": "inventory",
+    "title": "背包"
+  },
+  "status": "implemented"
+}

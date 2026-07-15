@@ -1,0 +1,40 @@
+{
+  "id": "economy.market",
+  "system": "economy",
+  "feature": "market",
+  "name": "市场交易",
+  "description": "在市场中买卖商品。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "market",
+  "route": "economy.market",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "底栏",
+    "系统页面"
+  ],
+  "entry_points": [
+    "底部导航",
+    "市场按钮"
+  ],
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/market_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/economy/market/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从底部导航栏点击\"市场\"。",
+    "what_it_does": "买卖商品，查看价格。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能从底部导航打开市场",
+    "能显示商品列表",
+    "能进行买卖操作"
+  ],
+  "display_name": "市场交易"
+}

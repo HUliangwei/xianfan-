@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/popups/base_popup.tscn" id="1_base"]
+
+[node name="RewardDialog" instance=ExtResource("1_base")]
+popup_title = "获得奖励"
+popup_message = "本次行动获得以下奖励。"
+accept_text = "收下"
+cancel_text = "稍后"
+

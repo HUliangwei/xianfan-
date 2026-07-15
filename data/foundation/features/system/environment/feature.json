@@ -1,0 +1,48 @@
+{
+  "system_id": "system",
+  "feature_id": "environment",
+  "full_id": "system.environment",
+  "name": "游戏环境参数",
+  "category": "基础系统",
+  "summary": "查看和调整游戏默认参数的运行时覆盖值。",
+  "description": "集中展示世界、经济、军事、角色、事件和修仙相关参数。可编辑参数保存为用户覆盖，不修改默认数据文件。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "implemented",
+  "page_id": "game_environment_page",
+  "route": "system.environment",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "system.settings",
+    "system.menu"
+  ],
+  "service_files": [
+    "res://scripts/foundation/core_features/environment/game_param_service.gd",
+    "res://scripts/foundation/core_features/environment/game_param_registry.gd",
+    "res://scripts/foundation/core_features/environment/game_param_schema.gd"
+  ],
+  "ui_files": [
+    "res://scripts/ui/pages/game_environment_page.gd",
+    "res://scenes/ui/pages/game_environment_page.tscn"
+  ],
+  "data_files": [
+    "res://data/foundation/game_params/default_game_params.json",
+    "res://data/foundation/game_params/game_param_schema.json"
+  ],
+  "design_doc": "res://data/foundation/features/system/environment/DESIGN.md",
+  "player_help": {
+    "how_to_open": "打开系统菜单，选择“游戏环境参数”。也可以从设置中的“游戏环境参数”进入。",
+    "what_it_does": "查看参数默认值、当前值、是否可编辑，并修改或重置可编辑参数。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "system.environment 能通过 Foundation 打开",
+    "页面能读取 default_game_params.json",
+    "页面能显示参数 key、当前值、默认值和说明",
+    "可编辑参数能修改和重置",
+    "概念百科能显示该功能"
+  ],
+  "display_name": "游戏环境参数"
+}

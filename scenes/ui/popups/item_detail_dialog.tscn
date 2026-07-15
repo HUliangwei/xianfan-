@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/popups/base_popup.tscn" id="1_base"]
+
+[node name="ItemDetailDialog" instance=ExtResource("1_base")]
+popup_title = "物品详情"
+popup_message = "查看物品属性、来源和可执行操作。"
+accept_text = "关闭"
+cancel_text = "返回"
+

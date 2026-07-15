@@ -1,0 +1,40 @@
+# Godot 生成缓存
+.godot/
+.import/
+.mono/
+
+# 导出凭据，不可提交
+export_credentials.cfg
+
+# 本地导出游戏
+build/
+builds/
+export/
+exports/
+dist/
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件和日志
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Python 测试缓存
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# 环境变量和密钥
+.env
+.env.*
+*.key
+*.pem

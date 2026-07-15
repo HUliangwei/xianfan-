@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://itemrow001"]
+
+[ext_resource type="Script" path="res://scripts/ui/components/item_row.gd" id="1_itemrow"]
+[ext_resource type="Texture2D" path="res://assets/items/grain.png" id="2_fallback"]
+
+[node name="ItemRow" type="Button"]
+custom_minimum_size = Vector2(0, 64)
+size_flags_horizontal = 3
+mouse_filter = 1
+script = ExtResource("1_itemrow")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="Layout" type="HBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="IconTexture" type="TextureRect" parent="Margin/Layout"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("2_fallback")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Info" type="VBoxContainer" parent="Margin/Layout"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+
+[node name="NameRow" type="HBoxContainer" parent="Margin/Layout/Info"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="NameLabel" type="Label" parent="Margin/Layout/Info/NameRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "物品名称"
+
+[node name="RarityLabel" type="Label" parent="Margin/Layout/Info/NameRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "普通"
+
+[node name="MetaRow" type="HBoxContainer" parent="Margin/Layout/Info"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CountLabel" type="Label" parent="Margin/Layout/Info/MetaRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "×1"
+
+[node name="PriceLabel" type="Label" parent="Margin/Layout/Info/MetaRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "100 金"
+
+[node name="ActionButton" type="Button" parent="Margin/Layout"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(72, 36)
+layout_mode = 2
+size_flags_vertical = 4
+text = "操作"

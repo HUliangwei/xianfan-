@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "description": "Character portrait and model preset mappings. Each preset has a portrait (1024x1024 headshot) and a full-body model (864x1152).",
+  "presets": [
+    {
+      "id": "youth_male_01",
+      "name": "少年书生",
+      "age_group": "少年",
+      "gender": "男",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "scholar",
+        "gentle",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "youth_male_02",
+      "name": "少年侠客",
+      "age_group": "少年",
+      "gender": "男",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "adventurer",
+        "energetic",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "youth_female_01",
+      "name": "少女仙子",
+      "age_group": "少年",
+      "gender": "女",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "maiden",
+        "gentle",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "youth_female_02",
+      "name": "少女灵童",
+      "age_group": "少年",
+      "gender": "女",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "playful",
+        "cheerful",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "adult_male_01",
+      "name": "成年武将",
+      "age_group": "成年",
+      "gender": "男",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "warrior",
+        "authoritative",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "adult_male_02",
+      "name": "成年将军",
+      "age_group": "成年",
+      "gender": "男",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "general",
+        "battle-hardened",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "adult_female_01",
+      "name": "成年贵妇",
+      "age_group": "成年",
+      "gender": "女",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "lady",
+        "elegant",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "adult_female_02",
+      "name": "成年剑仙",
+      "age_group": "成年",
+      "gender": "女",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "swordswoman",
+        "disciplined",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "elder_male_01",
+      "name": "老年道长",
+      "age_group": "老年",
+      "gender": "男",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "sage",
+        "wise",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "elder_male_02",
+      "name": "老年宗师",
+      "age_group": "老年",
+      "gender": "男",
+      "portrait": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-male/prop.png",
+      "tags": [
+        "grandmaster",
+        "unyielding",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "elder_female_01",
+      "name": "老年夫人",
+      "age_group": "老年",
+      "gender": "女",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "matriarch",
+        "nurturing",
+        "cultivator"
+      ]
+    },
+    {
+      "id": "elder_female_02",
+      "name": "老年仙姑",
+      "age_group": "老年",
+      "gender": "女",
+      "portrait": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "model": "res://assets/models2d/characters/extracted/generic-female/prop.png",
+      "tags": [
+        "hermit",
+        "ethereal",
+        "cultivator"
+      ]
+    }
+  ]
+}

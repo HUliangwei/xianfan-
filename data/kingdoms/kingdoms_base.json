@@ -1,0 +1,38 @@
+[
+  {
+    "id": "kingdom_pingyuan_001",
+    "name": "平原国",
+    "capital_location_id": "town_pingyuan_001",
+    "ruler_family_id": "family_ruler_pingyuan_001",
+    "ruler_npc_id": "npc_pingyuan_lord_001",
+    "cities": ["town_pingyuan_001"],
+    "villages": ["village_qingxi_001"],
+    "resources": {"treasury": 12000, "grain": 8500, "troops": 2400},
+    "positions": [
+      {"title": "国相", "npc_id": "npc_pingyuan_lord_001"},
+      {"title": "主簿", "npc_id": "npc_clerk_zheng_001"},
+      {"title": "都尉", "npc_id": "npc_pingyuan_child_001"}
+    ],
+    "economy": {"tax_rate": 0.12, "trade_policy": "鼓励城内手工业，严格登记兵器和盐粮。", "main_exports": ["浊酒", "环首刀", "金疮药", "护送契约"], "main_imports": ["稻米", "盐", "生丝", "战马"]},
+    "politics": {"stability": 58, "public_order": 52, "military_pressure": 64, "current_goal": "稳住平原城商路，防止黄巾余部和地方豪族失控。"},
+    "description": "平原国由刘氏平原宗控制平原城而成立，陈氏等地方家族依附其下。"
+  },
+  {
+    "id": "kingdom_heyang_001",
+    "name": "河阳国",
+    "capital_location_id": "town_heyang_001",
+    "ruler_family_id": "family_ruler_heyang_001",
+    "ruler_npc_id": "npc_heyang_lord_001",
+    "cities": ["town_heyang_001"],
+    "villages": ["village_heyang_001"],
+    "resources": {"treasury": 7600, "grain": 11300, "troops": 1650},
+    "positions": [
+      {"title": "国主", "npc_id": "npc_heyang_lord_001"},
+      {"title": "粮曹", "npc_id": "npc_heyang_madam_001"},
+      {"title": "骑督", "npc_id": "npc_heyang_child_001"}
+    ],
+    "economy": {"tax_rate": 0.09, "trade_policy": "保护粮仓和水运，愿意用低粮价换取兵器、护卫和纸契。", "main_exports": ["稻米", "盐", "粗茶", "绢帛", "水运契票", "战马"], "main_imports": ["环首刀", "皮甲", "金疮药", "木炭"]},
+    "politics": {"stability": 66, "public_order": 61, "military_pressure": 42, "current_goal": "保持河港和粮仓通畅，在乱世中以粮换兵。"},
+    "description": "河阳国由赵氏河阳宗控制河阳城而成立，粮多兵少，重视水运。"
+  }
+]

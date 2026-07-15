@@ -1,0 +1,41 @@
+{
+  "id": "economy.industry_blueprints",
+  "system": "economy",
+  "feature": "industry_blueprints",
+  "name": "产业蓝图",
+  "description": "查看和管理产业蓝图。",
+  "visible_in_concept": true,
+  "visible_to_player": true,
+  "implemented": true,
+  "implementation_status": "done",
+  "page_id": "industry",
+  "route": "economy.industry_blueprints",
+  "required_context": [],
+  "permission_rule": "",
+  "entry_sources": [
+    "economy.industry"
+  ],
+  "entry_points": [
+    "产业管理"
+  ],
+  "default_context": {
+    "action": "blueprints"
+  },
+  "service_files": [],
+  "ui_files": [
+    "res://scenes/ui/pages/industry_page.tscn"
+  ],
+  "data_files": [],
+  "design_doc": "res://data/foundation/features/economy/industry_blueprints/DESIGN.md",
+  "player_help": {
+    "how_to_open": "从产业管理界面点击\"蓝图\"标签。",
+    "what_it_does": "查看和管理产业蓝图。",
+    "requirements": []
+  },
+  "acceptance_criteria": [
+    "能从产业管理打开蓝图",
+    "能显示蓝图列表",
+    "能管理蓝图"
+  ],
+  "display_name": "产业蓝图"
+}

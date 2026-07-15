@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://military_roster_panel"]
+
+[ext_resource type="Script" path="res://scripts/ui/components/military_roster_panel.gd" id="1"]
+
+[node name="MilitaryRosterPanel" type="Control"]
+custom_minimum_size = Vector2(180, 0)
+script = ExtResource("1")

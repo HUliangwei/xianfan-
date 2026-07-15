@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/popups/base_popup.tscn" id="1_base"]
+
+[node name="NpcDetailDialog" instance=ExtResource("1_base")]
+popup_title = "人物详情"
+popup_message = "查看人物身份、关系、情报和互动入口。"
+accept_text = "互动"
+cancel_text = "返回"
+

@@ -1,0 +1,14 @@
+{
+  "id": "codex",
+  "name": "图鉴",
+  "system_id": "player",
+  "description": "装备、宠物、仙术与概念图鉴界面。",
+  "route": "player.codex",
+  "permissions": ["all"],
+  "dependencies": [],
+  "ui": {
+    "page_id": "codex",
+    "title": "图鉴"
+  },
+  "status": "implemented"
+}
